@@ -1,0 +1,41 @@
+# Re-run outputs (compare against results/ instead of committing)
+code/out/
+code/out_poly/
+code/out_seed_*/
+code/out_llm/
+code/out_llm_cli/
+code/scored.json
+out/
+out_poly/
+out_seed_*/
+out_llm*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (no dependencies are used; keep it that way)
+node_modules/
+package-lock.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local Claude state
+.env
+.env.*
+.claude/settings.local.json
+
+# Manuscript and submission documents never belong here (see CLAUDE.md)
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.xlsx
+manuscript/
+submission/
