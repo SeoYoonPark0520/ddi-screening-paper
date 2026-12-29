@@ -3,7 +3,7 @@
 Reference implementation, synthetic datasets, results and figures for the manuscript
 *An Ontology-Linked Decision Framework with an Abstention Gate for Screening Prohibited Concomitant Medications in Clinical Trials Under Polypharmacy: Design and In-Silico Verification on Synthetic Medication Lists* (Seoyoon Park, 2026).
 
-All data are synthetic. No patient data are included.
+All medication lists and evaluation strings are synthetic. No patient data are included. The one exception to synthetic content is `data/external/`, a public drug register (Korean MFDS DUR product information) used by the v1.1 reference implementation.
 
 ## Layout
 | Path | Content |
@@ -17,6 +17,10 @@ All data are synthetic. No patient data are included.
 | `data/` | Generated datasets (JSONL) and LLM-arm evaluation sets (813 strings, 70 adversarial strings) |
 | `results/` | Result files behind every table and figure, seed repeats, LLM-arm runs (raw responses, scores) |
 | `figures/` | Figures 1-3 (Korean originals and English `_EN` versions) |
+| `code/platform/ddi-engine.js`, `code/platform_adapter.js` | v1.1 reference implementation and its connection to the v1.0 generator and evaluator |
+| `code/run_v11.js`, `code/summarize_v11.js` | v1.1 runs (all configurations) and summary table |
+| `data/external/` | Drug register used by v1.1 (source and terms in its README) |
+| `results/v1.1/` | v1.1 results by configuration; `results/` outside this folder is v1.0 |
 
 ## Reproduce
 Requirements: Node.js >= 18 (no packages), Python >= 3.10 (LLM arm only).
@@ -32,8 +36,16 @@ node score_llm_runs.js out_llm/main out_llm/adv scored.json
 ```
 Outputs are deterministic for a given seed; the files in `results/` reproduce byte-for-byte.
 
+v1.1 (platform engine as reference, see `results/v1.1/README.md`):
+```bash
+cd code
+node run_v11.js              # -> out_v11/<config>/
+node summarize_v11.js        # -> ../results/v1.1/SUMMARY.md
+```
+
 ## Licenses
 Code: MIT (see `LICENSE`). Ontology, datasets, results and figures: CC BY 4.0.
+`data/external/` is not covered by these: the source register is published on data.go.kr without usage restriction (see `data/external/README.md`).
 Mechanism grades follow the US FDA table of examples of drugs that interact with CYP enzymes (content current as of 29 May 2026); brand names are used descriptively.
 
 ## Citation
