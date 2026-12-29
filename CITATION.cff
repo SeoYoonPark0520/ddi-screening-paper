@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this repository."
+title: "Ontology-linked decision framework with an abstention gate for screening prohibited concomitant medications"
+authors:
+  - family-names: Park
+    given-names: Seoyoon
+    affiliation: "Seoul School of Integrated Sciences and Technologies (aSSIST); Clinical Trials Center, Asan Medical Center"
+version: 1.0-submission
+date-released: 2026-10-26
+license: MIT

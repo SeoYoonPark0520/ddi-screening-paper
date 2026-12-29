@@ -1,0 +1,342 @@
+{
+ "backend": "Claude Code CLI (claude -p, tools disabled, max-turns 1)",
+ "cli_version": "2.1.292 (Claude Code)",
+ "requested_model": "claude-sonnet-5-5",
+ "batch_size": 120,
+ "runs": 3,
+ "eval_file": "llm_eval_set.json",
+ "n_items": 813,
+ "system_prompt": "You are the drug-name normalization component of a medication screening system. You answer only from your own knowledge, never use tools, and output nothing but the requested tab-separated lines.",
+ "prompt_template": "For each line below, decide the standard English generic ingredient name (INN/USAN) the mention refers to.\n\nRules:\n- Answer with the generic ingredient in lowercase English, e.g. `clarithromycin`.\n- For a combination product list ingredients separated by ` + `.\n- If you cannot determine the ingredient with reasonable confidence, answer exactly `UNKNOWN`.\n  Do not guess when unsure: an unnecessary wrong answer is worse than UNKNOWN in this application.\n- Give a calibrated confidence from 0.00 to 1.00.\n- Classify the input form as one of: generic, brand, abbreviation, misspelling, korean, unclear.\n- Answer only from your own knowledge. Do not use tools.\n- Output one line per item, tab-separated, nothing else:\n  QID<TAB>ingredient_or_UNKNOWN<TAB>confidence<TAB>form\n\nItems:\n{items}",
+ "temperature": "CLI default (not exposed)",
+ "started_utc": "2026-10-25T14:00:05Z",
+ "reported_model": {
+  "key": "claude-sonnet-5-5",
+  "canonicalModel": "claude-sonnet-5-5",
+  "provider": "firstParty"
+ },
+ "api_usage": [
+  {
+   "run": 1,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 20912,
+   "cache_read": 0,
+   "out": 2408,
+   "cost_usd": 0.109995,
+   "duration_api_ms": 14295,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 120,
+   "in": 2,
+   "cache_create": 20855,
+   "cache_read": 0,
+   "out": 2350,
+   "cost_usd": 0.10913199999999999,
+   "duration_api_ms": 14414,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 240,
+   "in": 2,
+   "cache_create": 4091,
+   "cache_read": 16792,
+   "out": 4215,
+   "cost_usd": 0.0641104,
+   "duration_api_ms": 24900,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 360,
+   "in": 2,
+   "cache_create": 4095,
+   "cache_read": 16792,
+   "out": 3068,
+   "cost_usd": 0.0526434,
+   "duration_api_ms": 18867,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 480,
+   "in": 2,
+   "cache_create": 20867,
+   "cache_read": 0,
+   "out": 2368,
+   "cost_usd": 0.10937999999999999,
+   "duration_api_ms": 15736,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 600,
+   "in": 2,
+   "cache_create": 4110,
+   "cache_read": 16792,
+   "out": 2383,
+   "cost_usd": 0.0458804,
+   "duration_api_ms": 13627,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 1,
+   "batch_start": 720,
+   "in": 2,
+   "cache_create": 20601,
+   "cache_read": 0,
+   "out": 1848,
+   "cost_usd": 0.102901,
+   "duration_api_ms": 11783,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 20902,
+   "cache_read": 0,
+   "out": 3706,
+   "cost_usd": 0.122935,
+   "duration_api_ms": 22267,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 120,
+   "in": 2,
+   "cache_create": 20860,
+   "cache_read": 0,
+   "out": 2349,
+   "cost_usd": 0.109142,
+   "duration_api_ms": 16393,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 240,
+   "in": 2,
+   "cache_create": 4090,
+   "cache_read": 16792,
+   "out": 3676,
+   "cost_usd": 0.0587114,
+   "duration_api_ms": 25839,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 360,
+   "in": 2,
+   "cache_create": 4093,
+   "cache_read": 16792,
+   "out": 2394,
+   "cost_usd": 0.0459054,
+   "duration_api_ms": 15987,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 480,
+   "in": 2,
+   "cache_create": 20867,
+   "cache_read": 0,
+   "out": 2366,
+   "cost_usd": 0.10936,
+   "duration_api_ms": 14664,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 600,
+   "in": 2,
+   "cache_create": 4112,
+   "cache_read": 16792,
+   "out": 2382,
+   "cost_usd": 0.0458784,
+   "duration_api_ms": 13792,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 720,
+   "in": 2,
+   "cache_create": 3811,
+   "cache_read": 16792,
+   "out": 2630,
+   "cost_usd": 0.0469194,
+   "duration_api_ms": 15648,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 4116,
+   "cache_read": 16792,
+   "out": 2408,
+   "cost_usd": 0.0461694,
+   "duration_api_ms": 17376,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 120,
+   "in": 2,
+   "cache_create": 4070,
+   "cache_read": 16792,
+   "out": 4403,
+   "cost_usd": 0.06588039999999999,
+   "duration_api_ms": 25406,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 240,
+   "in": 2,
+   "cache_create": 4089,
+   "cache_read": 16792,
+   "out": 2357,
+   "cost_usd": 0.045522400000000005,
+   "duration_api_ms": 16731,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 360,
+   "in": 2,
+   "cache_create": 2230,
+   "cache_read": 18650,
+   "out": 4402,
+   "cost_usd": 0.058904999999999985,
+   "duration_api_ms": 24540,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 480,
+   "in": 2,
+   "cache_create": 10937,
+   "cache_read": 0,
+   "out": 4316,
+   "cost_usd": 0.08913,
+   "duration_api_ms": 28866,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 600,
+   "in": 2,
+   "cache_create": 4106,
+   "cache_read": 16792,
+   "out": 2381,
+   "cost_usd": 0.0458444,
+   "duration_api_ms": 13797,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 720,
+   "in": 2,
+   "cache_create": 3809,
+   "cache_read": 16792,
+   "out": 1848,
+   "cost_usd": 0.0390914,
+   "duration_api_ms": 11522,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  }
+ ],
+ "run_agreement": {
+  "n_common": 813,
+  "identical_across_runs": 793,
+  "percent": 97.54
+ },
+ "finished_utc": "2026-10-25T14:06:57Z",
+ "total_cost_usd": 1.5234
+}

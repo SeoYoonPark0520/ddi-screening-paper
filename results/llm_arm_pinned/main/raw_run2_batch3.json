@@ -1,0 +1,68 @@
+{
+ "prompt": "For each line below, decide the standard English generic ingredient name (INN/USAN) the mention refers to.\n\nRules:\n- Answer with the generic ingredient in lowercase English, e.g. `clarithromycin`.\n- For a combination product list ingredients separated by ` + `.\n- If you cannot determine the ingredient with reasonable confidence, answer exactly `UNKNOWN`.\n  Do not guess when unsure: an unnecessary wrong answer is worse than UNKNOWN in this application.\n- Give a calibrated confidence from 0.00 to 1.00.\n- Classify the input form as one of: generic, brand, abbreviation, misspelling, korean, unclear.\n- Answer only from your own knowledge. Do not use tools.\n- Output one line per item, tab-separated, nothing else:\n  QID<TAB>ingredient_or_UNKNOWN<TAB>confidence<TAB>form\n\nItems:\nQ0241\tmtethylprednisolone\nQ0242\thypericum\nQ0243\tajlodipine\nQ0244\tgleevec\nQ0245\tmontelvukast\nQ0246\tlevothyrhoxine\nQ0247\tprkednisone\nQ0248\tmonteluk\nQ0249\tfluoxet\nQ0250\tphenitoin\nQ0251\tclarit\nQ0252\tvalsartan\nQ0253\ttegretol\nQ0254\tcyclospor\nQ0255\tcinacalcect\nQ0256\tatetaminophen\nQ0257\tmontelukast\nQ0258\trosuvastatein\nQ0259\tmetformmin\nQ0260\tclarithromy\nQ0261\tcobic\nQ0262\tconcor\nQ0263\tatorvatsatin\nQ0264\tlevoflo\nQ0265\tterbi\nQ0266\tvfend\nQ0267\tlocartan\nQ0268\ttacrlimus\nQ0269\tgabapentin\nQ0270\tfurose\nQ0271\t설트랄린\nQ0272\tatorqastatin\nQ0273\tfluconaz\nQ0274\tbosen\nQ0275\ttacrolimus\nQ0276\themady\nQ0277\tazithromycin\nQ0278\tepitol\nQ0279\ttelithromycin\nQ0280\tlevothyro\nQ0281\t아토르바스타틴\nQ0282\t퀴니딘\nQ0283\tmycophnolate\nQ0284\togmeprazole\nQ0285\ttamsu\nQ0286\trosuvas\nQ0287\tondajsetron\nQ0288\t프리미돈\nQ0289\tetravi\nQ0290\tclarithro\nQ0291\tclopidogrel\nQ0292\tcetirieine\nQ0293\tpexeva\nQ0294\tfvurosemide\nQ0295\ttelit\nQ0296\t히드로코르티손\nQ0297\tpaxil\nQ0298\tamlodipifne\nQ0299\tlevet\nQ0300\tlorcaserin\nQ0301\t부프로피온\nQ0302\toreprazole\nQ0303\tefavi\nQ0304\tmycop\nQ0305\tfuarosemide\nQ0306\tmycophenolate mofetil\nQ0307\t시나칼세트\nQ0308\tmrabegron\nQ0309\tprimi\nQ0310\tmultaq\nQ0311\ttracleer\nQ0312\tmethylpredn\nQ0313\tclari\nQ0314\tamlodipiane\nQ0315\t암로디핀\nQ0316\tcyclo\nQ0317\tdulox\nQ0318\tlamorigine\nQ0319\tcetirizine\nQ0320\tbisopr\nQ0321\tcarbamazepine\nQ0322\t시프로플록사신\nQ0323\t플루옥세틴\nQ0324\tmontleukast\nQ0325\tmirabegron\nQ0326\tterbinafine\nQ0327\tquinidinj\nQ0328\tlsinopril\nQ0329\tlevetirac\nQ0330\ttaerbinafine\nQ0331\ttamssulosin\nQ0332\tdeflazacort\nQ0333\thydroco\nQ0334\tecitalopram\nQ0335\tlohsartan\nQ0336\tparoxet\nQ0337\trimactane\nQ0338\trosuvastati\nQ0339\tdecadron\nQ0340\ttamskulosin\nQ0341\tondansteron\nQ0342\tlamotrigince\nQ0343\tamlod\nQ0344\tlevthyroxine\nQ0345\tmycoph\nQ0346\t로수바스타틴\nQ0347\tqufnidine\nQ0348\tapsirin\nQ0349\tlisinopril\nQ0350\tpantopr\nQ0351\tdiltia\nQ0352\tvoric\nQ0353\tterbinafije\nQ0354\tlvetiracetam\nQ0355\tcetikizine\nQ0356\tenzaluta\nQ0357\t아스피린\nQ0358\tlevetir\nQ0359\tivosidenib\nQ0360\tdexamethas",
+ "response": "Q0241\tmethylprednisolone\t0.97\tmisspelling\nQ0242\thypericum perforatum\t0.6\tgeneric\nQ0243\tamlodipine\t0.93\tmisspelling\nQ0244\timatinib\t0.98\tbrand\nQ0245\tmontelukast\t0.96\tmisspelling\nQ0246\tlevothyroxine\t0.96\tmisspelling\nQ0247\tprednisone\t0.96\tmisspelling\nQ0248\tmontelukast\t0.85\tmisspelling\nQ0249\tfluoxetine\t0.9\tmisspelling\nQ0250\tphenytoin\t0.93\tmisspelling\nQ0251\tclarithromycin\t0.6\tmisspelling\nQ0252\tvalsartan\t0.99\tgeneric\nQ0253\tcarbamazepine\t0.97\tbrand\nQ0254\tcyclosporine\t0.9\tmisspelling\nQ0255\tcinacalcet\t0.94\tmisspelling\nQ0256\tacetaminophen\t0.92\tmisspelling\nQ0257\tmontelukast\t0.99\tgeneric\nQ0258\trosuvastatin\t0.95\tmisspelling\nQ0259\tmetformin\t0.97\tmisspelling\nQ0260\tclarithromycin\t0.93\tmisspelling\nQ0261\tcobicistat\t0.85\tmisspelling\nQ0262\tbisoprolol\t0.9\tbrand\nQ0263\tatorvastatin\t0.95\tmisspelling\nQ0264\tlevofloxacin\t0.9\tmisspelling\nQ0265\tterbinafine\t0.7\tmisspelling\nQ0266\tvoriconazole\t0.97\tbrand\nQ0267\tlosartan\t0.92\tmisspelling\nQ0268\ttacrolimus\t0.95\tmisspelling\nQ0269\tgabapentin\t0.99\tgeneric\nQ0270\tfurosemide\t0.9\tmisspelling\nQ0271\tsertraline\t0.97\tkorean\nQ0272\tatorvastatin\t0.93\tmisspelling\nQ0273\tfluconazole\t0.9\tmisspelling\nQ0274\tbosentan\t0.85\tmisspelling\nQ0275\ttacrolimus\t0.99\tgeneric\nQ0276\tdexamethasone\t0.9\tbrand\nQ0277\tazithromycin\t0.99\tgeneric\nQ0278\tcarbamazepine\t0.88\tbrand\nQ0279\ttelithromycin\t0.99\tgeneric\nQ0280\tlevothyroxine\t0.9\tmisspelling\nQ0281\tatorvastatin\t0.97\tkorean\nQ0282\tquinidine\t0.97\tkorean\nQ0283\tmycophenolate\t0.92\tmisspelling\nQ0284\tomeprazole\t0.92\tmisspelling\nQ0285\ttamsulosin\t0.9\tmisspelling\nQ0286\trosuvastatin\t0.9\tmisspelling\nQ0287\tondansetron\t0.94\tmisspelling\nQ0288\tprimidone\t0.97\tkorean\nQ0289\tetravirine\t0.85\tmisspelling\nQ0290\tclarithromycin\t0.88\tmisspelling\nQ0291\tclopidogrel\t0.99\tgeneric\nQ0292\tcetirizine\t0.95\tmisspelling\nQ0293\tparoxetine\t0.93\tbrand\nQ0294\tfurosemide\t0.94\tmisspelling\nQ0295\ttelithromycin\t0.85\tmisspelling\nQ0296\thydrocortisone\t0.97\tkorean\nQ0297\tparoxetine\t0.97\tbrand\nQ0298\tamlodipine\t0.95\tmisspelling\nQ0299\tlevetiracetam\t0.9\tmisspelling\nQ0300\tlorcaserin\t0.99\tgeneric\nQ0301\tbupropion\t0.97\tkorean\nQ0302\tomeprazole\t0.92\tmisspelling\nQ0303\tefavirenz\t0.88\tmisspelling\nQ0304\tmycophenolate\t0.85\tmisspelling\nQ0305\tfurosemide\t0.94\tmisspelling\nQ0306\tmycophenolate mofetil\t0.99\tgeneric\nQ0307\tcinacalcet\t0.97\tkorean\nQ0308\tmirabegron\t0.94\tmisspelling\nQ0309\tprimidone\t0.7\tmisspelling\nQ0310\tdronedarone\t0.97\tbrand\nQ0311\tbosentan\t0.97\tbrand\nQ0312\tmethylprednisolone\t0.92\tmisspelling\nQ0313\tclarithromycin\t0.6\tmisspelling\nQ0314\tamlodipine\t0.94\tmisspelling\nQ0315\tamlodipine\t0.97\tkorean\nQ0316\tUNKNOWN\t0.2\tunclear\nQ0317\tduloxetine\t0.9\tmisspelling\nQ0318\tlamotrigine\t0.93\tmisspelling\nQ0319\tcetirizine\t0.99\tgeneric\nQ0320\tbisoprolol\t0.9\tmisspelling\nQ0321\tcarbamazepine\t0.99\tgeneric\nQ0322\tciprofloxacin\t0.97\tkorean\nQ0323\tfluoxetine\t0.97\tkorean\nQ0324\tmontelukast\t0.94\tmisspelling\nQ0325\tmirabegron\t0.99\tgeneric\nQ0326\tterbinafine\t0.99\tgeneric\nQ0327\tquinidine\t0.94\tmisspelling\nQ0328\tlisinopril\t0.93\tmisspelling\nQ0329\tlevetiracetam\t0.9\tmisspelling\nQ0330\tterbinafine\t0.94\tmisspelling\nQ0331\ttamsulosin\t0.94\tmisspelling\nQ0332\tdeflazacort\t0.99\tgeneric\nQ0333\tUNKNOWN\t0.2\tunclear\nQ0334\tescitalopram\t0.9\tmisspelling\nQ0335\tlosartan\t0.9\tmisspelling\nQ0336\tparoxetine\t0.9\tmisspelling\nQ0337\trifampin\t0.9\tbrand\nQ0338\trosuvastatin\t0.93\tmisspelling\nQ0339\tdexamethasone\t0.95\tbrand\nQ0340\ttamsulosin\t0.93\tmisspelling\nQ0341\tondansetron\t0.92\tmisspelling\nQ0342\tlamotrigine\t0.93\tmisspelling\nQ0343\tamlodipine\t0.88\tmisspelling\nQ0344\tlevothyroxine\t0.94\tmisspelling\nQ0345\tmycophenolate\t0.85\tmisspelling\nQ0346\trosuvastatin\t0.97\tkorean\nQ0347\tquinidine\t0.9\tmisspelling\nQ0348\taspirin\t0.93\tmisspelling\nQ0349\tlisinopril\t0.99\tgeneric\nQ0350\tpantoprazole\t0.88\tmisspelling\nQ0351\tdiltiazem\t0.88\tmisspelling\nQ0352\tvoriconazole\t0.85\tmisspelling\nQ0353\tterbinafine\t0.93\tmisspelling\nQ0354\tlevetiracetam\t0.92\tmisspelling\nQ0355\tcetirizine\t0.93\tmisspelling\nQ0356\tenzalutamide\t0.88\tmisspelling\nQ0357\taspirin\t0.97\tkorean\nQ0358\tlevetiracetam\t0.88\tmisspelling\nQ0359\tivosidenib\t0.99\tgeneric\nQ0360\tdexamethasone\t0.9\tmisspelling",
+ "modelUsage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 2164,
+   "outputTokens": 13,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.002229,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-haiku-4-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 3676,
+   "cacheReadInputTokens": 16792,
+   "cacheCreationInputTokens": 4090,
+   "webSearchRequests": 0,
+   "costUSD": 0.056482399999999995,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1317,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 4090,
+  "cache_read_input_tokens": 16792,
+  "output_tokens": 3676,
+  "output_tokens_details": {
+   "thinking_tokens": 1317
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4090,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 3676,
+    "cache_read_input_tokens": 16792,
+    "cache_creation_input_tokens": 4090,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 4090
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ }
+}

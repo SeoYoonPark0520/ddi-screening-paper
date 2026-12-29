@@ -1,0 +1,6506 @@
+[
+{
+"surface": "omeprazomle",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0001"
+},
+{
+"surface": "levaquin",
+"truth": "levofloxacin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 99,
+"qid": "Q0002"
+},
+{
+"surface": "tucatinib",
+"truth": "tucatinib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 2,
+"qid": "Q0003"
+},
+{
+"surface": "ciprofloxacin",
+"truth": "ciprofloxacin",
+"form": "canonical",
+"inLex": true,
+"n": 10,
+"qid": "Q0004"
+},
+{
+"surface": "sertrailne",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0005"
+},
+{
+"surface": "parox",
+"truth": "paroxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0006"
+},
+{
+"surface": "azithromycid",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0007"
+},
+{
+"surface": "lamotrigine",
+"truth": "lamotrigine",
+"form": "canonical",
+"inLex": true,
+"n": 176,
+"qid": "Q0008"
+},
+{
+"surface": "ondan",
+"truth": "ondansetron",
+"form": "abbreviation",
+"inLex": true,
+"n": 24,
+"qid": "Q0009"
+},
+{
+"surface": "cinacylcet",
+"truth": "cinacalcet",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0010"
+},
+{
+"surface": "telithro",
+"truth": "telithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0011"
+},
+{
+"surface": "liminopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0012"
+},
+{
+"surface": "dilctiazem",
+"truth": "diltiazem",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0013"
+},
+{
+"surface": "cetiriz",
+"truth": "cetirizine",
+"form": "abbreviation",
+"inLex": true,
+"n": 27,
+"qid": "Q0014"
+},
+{
+"surface": "tamsulonin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0015"
+},
+{
+"surface": "푸로세미드",
+"truth": "furosemide",
+"form": "korean",
+"inLex": true,
+"n": 95,
+"qid": "Q0016"
+},
+{
+"surface": "gabapen",
+"truth": "gabapentin",
+"form": "abbreviation",
+"inLex": true,
+"n": 28,
+"qid": "Q0017"
+},
+{
+"surface": "cetirizie",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0018"
+},
+{
+"surface": "tamsuolosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0019"
+},
+{
+"surface": "paroxtine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0020"
+},
+{
+"surface": "quinidine",
+"truth": "quinidine",
+"form": "canonical",
+"inLex": true,
+"n": 42,
+"qid": "Q0021"
+},
+{
+"surface": "posacona",
+"truth": "posaconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0022"
+},
+{
+"surface": "ketoconaz",
+"truth": "ketoconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0023"
+},
+{
+"surface": "imatinib",
+"truth": "imatinib",
+"form": "canonical",
+"inLex": true,
+"n": 8,
+"qid": "Q0024"
+},
+{
+"surface": "lvothyroxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0025"
+},
+{
+"surface": "베라파밀",
+"truth": "verapamil",
+"form": "korean",
+"inLex": true,
+"n": 6,
+"qid": "Q0026"
+},
+{
+"surface": "pheny",
+"truth": "phenytoin",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0027"
+},
+{
+"surface": "prednisone",
+"truth": "prednisone",
+"form": "canonical",
+"inLex": true,
+"n": 14,
+"qid": "Q0028"
+},
+{
+"surface": "flucon",
+"truth": "fluconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0029"
+},
+{
+"surface": "furrosemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0030"
+},
+{
+"surface": "pantoprzaole",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0031"
+},
+{
+"surface": "posaconazole",
+"truth": "posaconazole",
+"form": "canonical",
+"inLex": true,
+"n": 6,
+"qid": "Q0032"
+},
+{
+"surface": "dexamet",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0033"
+},
+{
+"surface": "jlamotrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0034"
+},
+{
+"surface": "methylpred",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0035"
+},
+{
+"surface": "kteoconazole",
+"truth": "ketoconazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0036"
+},
+{
+"surface": "mysoline",
+"truth": "primidone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 7,
+"qid": "Q0037"
+},
+{
+"surface": "sertr",
+"truth": "sertraline",
+"form": "abbreviation",
+"inLex": true,
+"n": 36,
+"qid": "Q0038"
+},
+{
+"surface": "로페라미드",
+"truth": "loperamide",
+"form": "korean",
+"inLex": true,
+"n": 80,
+"qid": "Q0039"
+},
+{
+"surface": "가바펜틴",
+"truth": "gabapentin",
+"form": "korean",
+"inLex": true,
+"n": 85,
+"qid": "Q0040"
+},
+{
+"surface": "acetylsalicylic acid",
+"truth": "aspirin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 113,
+"qid": "Q0041"
+},
+{
+"surface": "sitagliptin",
+"truth": "sitagliptin",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 37,
+"qid": "Q0042"
+},
+{
+"surface": "kallopurinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0043"
+},
+{
+"surface": "amlodpine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0044"
+},
+{
+"surface": "클래리트로마이신",
+"truth": "clarithromycin",
+"form": "korean",
+"inLex": true,
+"n": 9,
+"qid": "Q0045"
+},
+{
+"surface": "aithromycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0046"
+},
+{
+"surface": "isavuconzaole",
+"truth": "isavuconazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0047"
+},
+{
+"surface": "lasix",
+"truth": "furosemide",
+"form": "brand_synonym",
+"inLex": true,
+"n": 104,
+"qid": "Q0048"
+},
+{
+"surface": "bisofprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0049"
+},
+{
+"surface": "orapred",
+"truth": "prednisolone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 11,
+"qid": "Q0050"
+},
+{
+"surface": "rouvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0051"
+},
+{
+"surface": "rosduvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0052"
+},
+{
+"surface": "bupropion",
+"truth": "bupropion",
+"form": "canonical",
+"inLex": true,
+"n": 16,
+"qid": "Q0053"
+},
+{
+"surface": "panto",
+"truth": "pantoprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 26,
+"qid": "Q0054"
+},
+{
+"surface": "diltiazem",
+"truth": "diltiazem",
+"form": "canonical",
+"inLex": true,
+"n": 4,
+"qid": "Q0055"
+},
+{
+"surface": "methylpredni",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0056"
+},
+{
+"surface": "acetamiophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0057"
+},
+{
+"surface": "cetirlizine",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0058"
+},
+{
+"surface": "sertra",
+"truth": "sertraline",
+"form": "abbreviation",
+"inLex": true,
+"n": 33,
+"qid": "Q0059"
+},
+{
+"surface": "apalutamide",
+"truth": "apalutamide",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 6,
+"qid": "Q0060"
+},
+{
+"surface": "ciclosporin",
+"truth": "cyclosporine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 4,
+"qid": "Q0061"
+},
+{
+"surface": "azithrom",
+"truth": "azithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 19,
+"qid": "Q0062"
+},
+{
+"surface": "jcetaminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0063"
+},
+{
+"surface": "baisoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0064"
+},
+{
+"surface": "menzalutamide",
+"truth": "enzalutamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0065"
+},
+{
+"surface": "lamodtrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0066"
+},
+{
+"surface": "atorvaotatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0067"
+},
+{
+"surface": "cyclos",
+"truth": "cyclosporine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0068"
+},
+{
+"surface": "라모트리진",
+"truth": "lamotrigine",
+"form": "korean",
+"inLex": true,
+"n": 104,
+"qid": "Q0069"
+},
+{
+"surface": "mirabe",
+"truth": "mirabegron",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0070"
+},
+{
+"surface": "losaratn",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0071"
+},
+{
+"surface": "predniso",
+"truth": "prednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0072"
+},
+{
+"surface": "levetirace",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 13,
+"qid": "Q0073"
+},
+{
+"surface": "vorico",
+"truth": "voriconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0074"
+},
+{
+"surface": "lamotri",
+"truth": "lamotrigine",
+"form": "abbreviation",
+"inLex": true,
+"n": 24,
+"qid": "Q0075"
+},
+{
+"surface": "acltaminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0076"
+},
+{
+"surface": "sertral",
+"truth": "sertraline",
+"form": "abbreviation",
+"inLex": true,
+"n": 30,
+"qid": "Q0077"
+},
+{
+"surface": "bsisoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0078"
+},
+{
+"surface": "leveti",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 21,
+"qid": "Q0079"
+},
+{
+"surface": "norvasc",
+"truth": "amlodipine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 100,
+"qid": "Q0080"
+},
+{
+"surface": "cinac",
+"truth": "cinacalcet",
+"form": "abbreviation",
+"inLex": true,
+"n": 8,
+"qid": "Q0081"
+},
+{
+"surface": "sporanox",
+"truth": "itraconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 7,
+"qid": "Q0082"
+},
+{
+"surface": "methyplrednisolone",
+"truth": "methylprednisolone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0083"
+},
+{
+"surface": "oetformin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0084"
+},
+{
+"surface": "ketocon",
+"truth": "ketoconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0085"
+},
+{
+"surface": "dexamethasone",
+"truth": "dexamethasone",
+"form": "canonical",
+"inLex": true,
+"n": 24,
+"qid": "Q0086"
+},
+{
+"surface": "pregabalin",
+"truth": "pregabalin",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 46,
+"qid": "Q0087"
+},
+{
+"surface": "acetjminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0088"
+},
+{
+"surface": "lpoperamide",
+"truth": "loperamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0089"
+},
+{
+"surface": "sarafem",
+"truth": "fluoxetine",
+"form": "heldout_brand",
+"inLex": true,
+"n": 19,
+"qid": "Q0090"
+},
+{
+"surface": "metfomrmin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0091"
+},
+{
+"surface": "cyclosp",
+"truth": "cyclosporine",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0092"
+},
+{
+"surface": "tacrol",
+"truth": "tacrolimus",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0093"
+},
+{
+"surface": "rifampicin",
+"truth": "rifampin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 2,
+"qid": "Q0094"
+},
+{
+"surface": "predn",
+"truth": "prednisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0095"
+},
+{
+"surface": "omepazole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0096"
+},
+{
+"surface": "metformjn",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0097"
+},
+{
+"surface": "loperamride",
+"truth": "loperamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0098"
+},
+{
+"surface": "pantoprazore",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0099"
+},
+{
+"surface": "vparoxetine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0100"
+},
+{
+"surface": "omepra",
+"truth": "omeprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 36,
+"qid": "Q0101"
+},
+{
+"surface": "metfonrmin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0102"
+},
+{
+"surface": "amlodip",
+"truth": "amlodipine",
+"form": "abbreviation",
+"inLex": true,
+"n": 34,
+"qid": "Q0103"
+},
+{
+"surface": "acetamino",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 13,
+"qid": "Q0104"
+},
+{
+"surface": "levofloxaicn",
+"truth": "levofloxacin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0105"
+},
+{
+"surface": "sertralien",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0106"
+},
+{
+"surface": "liinopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0107"
+},
+{
+"surface": "pagroxetine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0108"
+},
+{
+"surface": "buprop",
+"truth": "bupropion",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0109"
+},
+{
+"surface": "nelqfinavir",
+"truth": "nelfinavir",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0110"
+},
+{
+"surface": "droneda",
+"truth": "dronedarone",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0111"
+},
+{
+"surface": "azithromnycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0112"
+},
+{
+"surface": "mycophenol",
+"truth": "mycophenolate",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0113"
+},
+{
+"surface": "tamsulojsin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0114"
+},
+{
+"surface": "rosuvastitin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0115"
+},
+{
+"surface": "에파비렌즈",
+"truth": "efavirenz",
+"form": "korean",
+"inLex": true,
+"n": 9,
+"qid": "Q0116"
+},
+{
+"surface": "atorva",
+"truth": "atorvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 9,
+"qid": "Q0117"
+},
+{
+"surface": "엔잘루타마이드",
+"truth": "enzalutamide",
+"form": "korean",
+"inLex": true,
+"n": 8,
+"qid": "Q0118"
+},
+{
+"surface": "rosuvast",
+"truth": "rosuvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 17,
+"qid": "Q0119"
+},
+{
+"surface": "isavucon",
+"truth": "isavuconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0120"
+},
+{
+"surface": "omeprazovle",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0121"
+},
+{
+"surface": "efavirenz",
+"truth": "efavirenz",
+"form": "canonical",
+"inLex": true,
+"n": 8,
+"qid": "Q0122"
+},
+{
+"surface": "posaconaz",
+"truth": "posaconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0123"
+},
+{
+"surface": "이트라코나졸",
+"truth": "itraconazole",
+"form": "korean",
+"inLex": true,
+"n": 6,
+"qid": "Q0124"
+},
+{
+"surface": "montealukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0125"
+},
+{
+"surface": "fluox",
+"truth": "fluoxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0126"
+},
+{
+"surface": "myrbetriq",
+"truth": "mirabegron",
+"form": "brand_synonym",
+"inLex": true,
+"n": 20,
+"qid": "Q0127"
+},
+{
+"surface": "escitalopram",
+"truth": "escitalopram",
+"form": "canonical",
+"inLex": true,
+"n": 179,
+"qid": "Q0128"
+},
+{
+"surface": "zestril",
+"truth": "lisinopril",
+"form": "brand_synonym",
+"inLex": true,
+"n": 88,
+"qid": "Q0129"
+},
+{
+"surface": "atorvsatatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 6,
+"qid": "Q0130"
+},
+{
+"surface": "imatiib",
+"truth": "imatinib",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0131"
+},
+{
+"surface": "ciprofloxa",
+"truth": "ciprofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0132"
+},
+{
+"surface": "intelence",
+"truth": "etravirine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 6,
+"qid": "Q0133"
+},
+{
+"surface": "amvodipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0134"
+},
+{
+"surface": "acetaminophen",
+"truth": "acetaminophen",
+"form": "canonical",
+"inLex": true,
+"n": 186,
+"qid": "Q0135"
+},
+{
+"surface": "crestor",
+"truth": "rosuvastatin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 96,
+"qid": "Q0136"
+},
+{
+"surface": "biaxin",
+"truth": "clarithromycin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 16,
+"qid": "Q0137"
+},
+{
+"surface": "rosuavastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0138"
+},
+{
+"surface": "methyl",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0139"
+},
+{
+"surface": "erythro",
+"truth": "erythromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0140"
+},
+{
+"surface": "omepr",
+"truth": "omeprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0141"
+},
+{
+"surface": "loperaride",
+"truth": "loperamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0142"
+},
+{
+"surface": "gabap",
+"truth": "gabapentin",
+"form": "abbreviation",
+"inLex": true,
+"n": 34,
+"qid": "Q0143"
+},
+{
+"surface": "allopur",
+"truth": "allopurinol",
+"form": "abbreviation",
+"inLex": true,
+"n": 24,
+"qid": "Q0144"
+},
+{
+"surface": "보센탄",
+"truth": "bosentan",
+"form": "korean",
+"inLex": true,
+"n": 5,
+"qid": "Q0145"
+},
+{
+"surface": "cyclosporkine",
+"truth": "cyclosporine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0146"
+},
+{
+"surface": "ondanseron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0147"
+},
+{
+"surface": "bisorolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 5,
+"qid": "Q0148"
+},
+{
+"surface": "zoloft",
+"truth": "sertraline",
+"form": "brand_synonym",
+"inLex": true,
+"n": 109,
+"qid": "Q0149"
+},
+{
+"surface": "ondansetrson",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0150"
+},
+{
+"surface": "fluoxe",
+"truth": "fluoxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0151"
+},
+{
+"surface": "alolpurinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0152"
+},
+{
+"surface": "clarith",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0153"
+},
+{
+"surface": "terbina",
+"truth": "terbinafine",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0154"
+},
+{
+"surface": "aspifin",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0155"
+},
+{
+"surface": "atorveastatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0156"
+},
+{
+"surface": "methylpr",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0157"
+},
+{
+"surface": "aspirni",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0158"
+},
+{
+"surface": "ondansetron",
+"truth": "ondansetron",
+"form": "canonical",
+"inLex": true,
+"n": 196,
+"qid": "Q0159"
+},
+{
+"surface": "fluconazole",
+"truth": "fluconazole",
+"form": "canonical",
+"inLex": true,
+"n": 3,
+"qid": "Q0160"
+},
+{
+"surface": "dexame",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0161"
+},
+{
+"surface": "phenytion",
+"truth": "phenytoin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0162"
+},
+{
+"surface": "cinaca",
+"truth": "cinacalcet",
+"form": "abbreviation",
+"inLex": true,
+"n": 10,
+"qid": "Q0163"
+},
+{
+"surface": "gabapentpn",
+"truth": "gabapentin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0164"
+},
+{
+"surface": "zyban",
+"truth": "bupropion",
+"form": "heldout_brand",
+"inLex": true,
+"n": 25,
+"qid": "Q0165"
+},
+{
+"surface": "escitaloram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0166"
+},
+{
+"surface": "miraegron",
+"truth": "mirabegron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0167"
+},
+{
+"surface": "ritona",
+"truth": "ritonavir",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0168"
+},
+{
+"surface": "isavuconaz",
+"truth": "isavuconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0169"
+},
+{
+"surface": "타크로리무스",
+"truth": "tacrolimus",
+"form": "korean",
+"inLex": true,
+"n": 15,
+"qid": "Q0170"
+},
+{
+"surface": "llosartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0171"
+},
+{
+"surface": "nelfi",
+"truth": "nelfinavir",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0172"
+},
+{
+"surface": "zofran",
+"truth": "ondansetron",
+"form": "brand_synonym",
+"inLex": true,
+"n": 101,
+"qid": "Q0173"
+},
+{
+"surface": "levothyroxine",
+"truth": "levothyroxine",
+"form": "canonical",
+"inLex": true,
+"n": 163,
+"qid": "Q0174"
+},
+{
+"surface": "escit",
+"truth": "escitalopram",
+"form": "abbreviation",
+"inLex": true,
+"n": 14,
+"qid": "Q0175"
+},
+{
+"surface": "levolfoxacin",
+"truth": "levofloxacin",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0176"
+},
+{
+"surface": "stocrin",
+"truth": "efavirenz",
+"form": "heldout_brand",
+"inLex": true,
+"n": 1,
+"qid": "Q0177"
+},
+{
+"surface": "tybost",
+"truth": "cobicistat",
+"form": "brand_synonym",
+"inLex": true,
+"n": 5,
+"qid": "Q0178"
+},
+{
+"surface": "판토프라졸",
+"truth": "pantoprazole",
+"form": "korean",
+"inLex": true,
+"n": 90,
+"qid": "Q0179"
+},
+{
+"surface": "itraconaz",
+"truth": "itraconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0180"
+},
+{
+"surface": "onldansetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0181"
+},
+{
+"surface": "ketocona",
+"truth": "ketoconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0182"
+},
+{
+"surface": "levothyroxigne",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0183"
+},
+{
+"surface": "isavunonazole",
+"truth": "isavuconazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0184"
+},
+{
+"surface": "levothyrobine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0185"
+},
+{
+"surface": "primid",
+"truth": "primidone",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0186"
+},
+{
+"surface": "bicsoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0187"
+},
+{
+"surface": "lamotr",
+"truth": "lamotrigine",
+"form": "abbreviation",
+"inLex": true,
+"n": 14,
+"qid": "Q0188"
+},
+{
+"surface": "덱사메타손",
+"truth": "dexamethasone",
+"form": "korean",
+"inLex": true,
+"n": 18,
+"qid": "Q0189"
+},
+{
+"surface": "pediapred",
+"truth": "prednisolone",
+"form": "heldout_brand",
+"inLex": true,
+"n": 5,
+"qid": "Q0190"
+},
+{
+"surface": "페니토인",
+"truth": "phenytoin",
+"form": "korean",
+"inLex": true,
+"n": 5,
+"qid": "Q0191"
+},
+{
+"surface": "cetirizien",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0192"
+},
+{
+"surface": "allopurinoyl",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0193"
+},
+{
+"surface": "phenobarbi",
+"truth": "phenobarbital",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0194"
+},
+{
+"surface": "rosuvstatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0195"
+},
+{
+"surface": "cobiistat",
+"truth": "cobicistat",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0196"
+},
+{
+"surface": "cyclosporine",
+"truth": "cyclosporine",
+"form": "canonical",
+"inLex": true,
+"n": 15,
+"qid": "Q0197"
+},
+{
+"surface": "calan",
+"truth": "verapamil",
+"form": "brand_synonym",
+"inLex": true,
+"n": 8,
+"qid": "Q0198"
+},
+{
+"surface": "verapamil",
+"truth": "verapamil",
+"form": "canonical",
+"inLex": true,
+"n": 4,
+"qid": "Q0199"
+},
+{
+"surface": "drednisone",
+"truth": "prednisone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0200"
+},
+{
+"surface": "fluoxeting",
+"truth": "fluoxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0201"
+},
+{
+"surface": "crizotinib",
+"truth": "crizotinib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 4,
+"qid": "Q0202"
+},
+{
+"surface": "losartan",
+"truth": "losartan",
+"form": "canonical",
+"inLex": true,
+"n": 156,
+"qid": "Q0203"
+},
+{
+"surface": "lexapro",
+"truth": "escitalopram",
+"form": "brand_synonym",
+"inLex": true,
+"n": 107,
+"qid": "Q0204"
+},
+{
+"surface": "etravir",
+"truth": "etravirine",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0205"
+},
+{
+"surface": "escitalop",
+"truth": "escitalopram",
+"form": "abbreviation",
+"inLex": true,
+"n": 22,
+"qid": "Q0206"
+},
+{
+"surface": "levofl",
+"truth": "levofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0207"
+},
+{
+"surface": "aceta",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 10,
+"qid": "Q0208"
+},
+{
+"surface": "tenrbinafine",
+"truth": "terbinafine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0209"
+},
+{
+"surface": "prilosec",
+"truth": "omeprazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 97,
+"qid": "Q0210"
+},
+{
+"surface": "acetamin",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0211"
+},
+{
+"surface": "noxafil",
+"truth": "posaconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 12,
+"qid": "Q0212"
+},
+{
+"surface": "medrol",
+"truth": "methylprednisolone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 15,
+"qid": "Q0213"
+},
+{
+"surface": "montlelukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0214"
+},
+{
+"surface": "ondansetrvon",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0215"
+},
+{
+"surface": "gabapeqtin",
+"truth": "gabapentin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0216"
+},
+{
+"surface": "cipro",
+"truth": "ciprofloxacin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 8,
+"qid": "Q0217"
+},
+{
+"surface": "rifampin",
+"truth": "rifampin",
+"form": "canonical",
+"inLex": true,
+"n": 11,
+"qid": "Q0218"
+},
+{
+"surface": "gabdapentin",
+"truth": "gabapentin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0219"
+},
+{
+"surface": "methylprednis",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0220"
+},
+{
+"surface": "gabapenmtin",
+"truth": "gabapentin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0221"
+},
+{
+"surface": "ondanse",
+"truth": "ondansetron",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0222"
+},
+{
+"surface": "isavucona",
+"truth": "isavuconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0223"
+},
+{
+"surface": "pantopraz",
+"truth": "pantoprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 18,
+"qid": "Q0224"
+},
+{
+"surface": "viracept",
+"truth": "nelfinavir",
+"form": "brand_synonym",
+"inLex": true,
+"n": 4,
+"qid": "Q0225"
+},
+{
+"surface": "코비시스타트",
+"truth": "cobicistat",
+"form": "korean",
+"inLex": true,
+"n": 4,
+"qid": "Q0226"
+},
+{
+"surface": "sensipar",
+"truth": "cinacalcet",
+"form": "brand_synonym",
+"inLex": true,
+"n": 17,
+"qid": "Q0227"
+},
+{
+"surface": "allop",
+"truth": "allopurinol",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0228"
+},
+{
+"surface": "quinidline",
+"truth": "quinidine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0229"
+},
+{
+"surface": "lisinodril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0230"
+},
+{
+"surface": "paracetamol",
+"truth": "acetaminophen",
+"form": "brand_synonym",
+"inLex": true,
+"n": 44,
+"qid": "Q0231"
+},
+{
+"surface": "세티리진",
+"truth": "cetirizine",
+"form": "korean",
+"inLex": true,
+"n": 96,
+"qid": "Q0232"
+},
+{
+"surface": "azihtromycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0233"
+},
+{
+"surface": "cozaar",
+"truth": "losartan",
+"form": "brand_synonym",
+"inLex": true,
+"n": 102,
+"qid": "Q0234"
+},
+{
+"surface": "파록세틴",
+"truth": "paroxetine",
+"form": "korean",
+"inLex": true,
+"n": 23,
+"qid": "Q0235"
+},
+{
+"surface": "lisino",
+"truth": "lisinopril",
+"form": "abbreviation",
+"inLex": true,
+"n": 35,
+"qid": "Q0236"
+},
+{
+"surface": "lorlatinib",
+"truth": "lorlatinib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 2,
+"qid": "Q0237"
+},
+{
+"surface": "tacro",
+"truth": "tacrolimus",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0238"
+},
+{
+"surface": "cobici",
+"truth": "cobicistat",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0239"
+},
+{
+"surface": "tamsulosin",
+"truth": "tamsulosin",
+"form": "canonical",
+"inLex": true,
+"n": 174,
+"qid": "Q0240"
+},
+{
+"surface": "mtethylprednisolone",
+"truth": "methylprednisolone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0241"
+},
+{
+"surface": "hypericum",
+"truth": "st. john's wort",
+"form": "brand_synonym",
+"inLex": true,
+"n": 2,
+"qid": "Q0242"
+},
+{
+"surface": "ajlodipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0243"
+},
+{
+"surface": "gleevec",
+"truth": "imatinib",
+"form": "brand_synonym",
+"inLex": true,
+"n": 8,
+"qid": "Q0244"
+},
+{
+"surface": "montelvukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0245"
+},
+{
+"surface": "levothyrhoxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0246"
+},
+{
+"surface": "prkednisone",
+"truth": "prednisone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0247"
+},
+{
+"surface": "monteluk",
+"truth": "montelukast",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0248"
+},
+{
+"surface": "fluoxet",
+"truth": "fluoxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 8,
+"qid": "Q0249"
+},
+{
+"surface": "phenitoin",
+"truth": "phenytoin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0250"
+},
+{
+"surface": "clarit",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0251"
+},
+{
+"surface": "valsartan",
+"truth": "valsartan",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 45,
+"qid": "Q0252"
+},
+{
+"surface": "tegretol",
+"truth": "carbamazepine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 7,
+"qid": "Q0253"
+},
+{
+"surface": "cyclospor",
+"truth": "cyclosporine",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0254"
+},
+{
+"surface": "cinacalcect",
+"truth": "cinacalcet",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0255"
+},
+{
+"surface": "atetaminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0256"
+},
+{
+"surface": "montelukast",
+"truth": "montelukast",
+"form": "canonical",
+"inLex": true,
+"n": 167,
+"qid": "Q0257"
+},
+{
+"surface": "rosuvastatein",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0258"
+},
+{
+"surface": "metformmin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0259"
+},
+{
+"surface": "clarithromy",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0260"
+},
+{
+"surface": "cobic",
+"truth": "cobicistat",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0261"
+},
+{
+"surface": "concor",
+"truth": "bisoprolol",
+"form": "brand_synonym",
+"inLex": true,
+"n": 110,
+"qid": "Q0262"
+},
+{
+"surface": "atorvatsatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0263"
+},
+{
+"surface": "levoflo",
+"truth": "levofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 13,
+"qid": "Q0264"
+},
+{
+"surface": "terbi",
+"truth": "terbinafine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0265"
+},
+{
+"surface": "vfend",
+"truth": "voriconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 5,
+"qid": "Q0266"
+},
+{
+"surface": "locartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0267"
+},
+{
+"surface": "tacrlimus",
+"truth": "tacrolimus",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0268"
+},
+{
+"surface": "gabapentin",
+"truth": "gabapentin",
+"form": "canonical",
+"inLex": true,
+"n": 190,
+"qid": "Q0269"
+},
+{
+"surface": "furose",
+"truth": "furosemide",
+"form": "abbreviation",
+"inLex": true,
+"n": 38,
+"qid": "Q0270"
+},
+{
+"surface": "설트랄린",
+"truth": "sertraline",
+"form": "korean",
+"inLex": true,
+"n": 101,
+"qid": "Q0271"
+},
+{
+"surface": "atorqastatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0272"
+},
+{
+"surface": "fluconaz",
+"truth": "fluconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0273"
+},
+{
+"surface": "bosen",
+"truth": "bosentan",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0274"
+},
+{
+"surface": "tacrolimus",
+"truth": "tacrolimus",
+"form": "canonical",
+"inLex": true,
+"n": 18,
+"qid": "Q0275"
+},
+{
+"surface": "hemady",
+"truth": "dexamethasone",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0276"
+},
+{
+"surface": "azithromycin",
+"truth": "azithromycin",
+"form": "canonical",
+"inLex": true,
+"n": 175,
+"qid": "Q0277"
+},
+{
+"surface": "epitol",
+"truth": "carbamazepine",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0278"
+},
+{
+"surface": "telithromycin",
+"truth": "telithromycin",
+"form": "canonical",
+"inLex": true,
+"n": 19,
+"qid": "Q0279"
+},
+{
+"surface": "levothyro",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 15,
+"qid": "Q0280"
+},
+{
+"surface": "아토르바스타틴",
+"truth": "atorvastatin",
+"form": "korean",
+"inLex": true,
+"n": 101,
+"qid": "Q0281"
+},
+{
+"surface": "퀴니딘",
+"truth": "quinidine",
+"form": "korean",
+"inLex": true,
+"n": 26,
+"qid": "Q0282"
+},
+{
+"surface": "mycophnolate",
+"truth": "mycophenolate",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0283"
+},
+{
+"surface": "ogmeprazole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0284"
+},
+{
+"surface": "tamsu",
+"truth": "tamsulosin",
+"form": "abbreviation",
+"inLex": true,
+"n": 42,
+"qid": "Q0285"
+},
+{
+"surface": "rosuvas",
+"truth": "rosuvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 19,
+"qid": "Q0286"
+},
+{
+"surface": "ondajsetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0287"
+},
+{
+"surface": "프리미돈",
+"truth": "primidone",
+"form": "korean",
+"inLex": true,
+"n": 11,
+"qid": "Q0288"
+},
+{
+"surface": "etravi",
+"truth": "etravirine",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0289"
+},
+{
+"surface": "clarithro",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0290"
+},
+{
+"surface": "clopidogrel",
+"truth": "clopidogrel",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 47,
+"qid": "Q0291"
+},
+{
+"surface": "cetirieine",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0292"
+},
+{
+"surface": "pexeva",
+"truth": "paroxetine",
+"form": "heldout_brand",
+"inLex": true,
+"n": 28,
+"qid": "Q0293"
+},
+{
+"surface": "fvurosemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0294"
+},
+{
+"surface": "telit",
+"truth": "telithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0295"
+},
+{
+"surface": "히드로코르티손",
+"truth": "hydrocortisone",
+"form": "korean",
+"inLex": true,
+"n": 14,
+"qid": "Q0296"
+},
+{
+"surface": "paxil",
+"truth": "paroxetine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 22,
+"qid": "Q0297"
+},
+{
+"surface": "amlodipifne",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0298"
+},
+{
+"surface": "levet",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 15,
+"qid": "Q0299"
+},
+{
+"surface": "lorcaserin",
+"truth": "lorcaserin",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 7,
+"qid": "Q0300"
+},
+{
+"surface": "부프로피온",
+"truth": "bupropion",
+"form": "korean",
+"inLex": true,
+"n": 17,
+"qid": "Q0301"
+},
+{
+"surface": "oreprazole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0302"
+},
+{
+"surface": "efavi",
+"truth": "efavirenz",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0303"
+},
+{
+"surface": "mycop",
+"truth": "mycophenolate",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0304"
+},
+{
+"surface": "fuarosemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0305"
+},
+{
+"surface": "mycophenolate mofetil",
+"truth": "mycophenolate",
+"form": "brand_synonym",
+"inLex": true,
+"n": 1,
+"qid": "Q0306"
+},
+{
+"surface": "시나칼세트",
+"truth": "cinacalcet",
+"form": "korean",
+"inLex": true,
+"n": 18,
+"qid": "Q0307"
+},
+{
+"surface": "mrabegron",
+"truth": "mirabegron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0308"
+},
+{
+"surface": "primi",
+"truth": "primidone",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0309"
+},
+{
+"surface": "multaq",
+"truth": "dronedarone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 6,
+"qid": "Q0310"
+},
+{
+"surface": "tracleer",
+"truth": "bosentan",
+"form": "brand_synonym",
+"inLex": true,
+"n": 2,
+"qid": "Q0311"
+},
+{
+"surface": "methylpredn",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0312"
+},
+{
+"surface": "clari",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0313"
+},
+{
+"surface": "amlodipiane",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0314"
+},
+{
+"surface": "암로디핀",
+"truth": "amlodipine",
+"form": "korean",
+"inLex": true,
+"n": 81,
+"qid": "Q0315"
+},
+{
+"surface": "cyclo",
+"truth": "cyclosporine",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0316"
+},
+{
+"surface": "dulox",
+"truth": "duloxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 9,
+"qid": "Q0317"
+},
+{
+"surface": "lamorigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0318"
+},
+{
+"surface": "cetirizine",
+"truth": "cetirizine",
+"form": "canonical",
+"inLex": true,
+"n": 172,
+"qid": "Q0319"
+},
+{
+"surface": "bisopr",
+"truth": "bisoprolol",
+"form": "abbreviation",
+"inLex": true,
+"n": 27,
+"qid": "Q0320"
+},
+{
+"surface": "carbamazepine",
+"truth": "carbamazepine",
+"form": "canonical",
+"inLex": true,
+"n": 7,
+"qid": "Q0321"
+},
+{
+"surface": "시프로플록사신",
+"truth": "ciprofloxacin",
+"form": "korean",
+"inLex": true,
+"n": 6,
+"qid": "Q0322"
+},
+{
+"surface": "플루옥세틴",
+"truth": "fluoxetine",
+"form": "korean",
+"inLex": true,
+"n": 25,
+"qid": "Q0323"
+},
+{
+"surface": "montleukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0324"
+},
+{
+"surface": "mirabegron",
+"truth": "mirabegron",
+"form": "canonical",
+"inLex": true,
+"n": 36,
+"qid": "Q0325"
+},
+{
+"surface": "terbinafine",
+"truth": "terbinafine",
+"form": "canonical",
+"inLex": true,
+"n": 22,
+"qid": "Q0326"
+},
+{
+"surface": "quinidinj",
+"truth": "quinidine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0327"
+},
+{
+"surface": "lsinopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0328"
+},
+{
+"surface": "levetirac",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0329"
+},
+{
+"surface": "taerbinafine",
+"truth": "terbinafine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0330"
+},
+{
+"surface": "tamssulosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0331"
+},
+{
+"surface": "deflazacort",
+"truth": "deflazacort",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 13,
+"qid": "Q0332"
+},
+{
+"surface": "hydroco",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0333"
+},
+{
+"surface": "ecitalopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0334"
+},
+{
+"surface": "lohsartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0335"
+},
+{
+"surface": "paroxet",
+"truth": "paroxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0336"
+},
+{
+"surface": "rimactane",
+"truth": "rifampin",
+"form": "heldout_brand",
+"inLex": true,
+"n": 2,
+"qid": "Q0337"
+},
+{
+"surface": "rosuvastati",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0338"
+},
+{
+"surface": "decadron",
+"truth": "dexamethasone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 12,
+"qid": "Q0339"
+},
+{
+"surface": "tamskulosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0340"
+},
+{
+"surface": "ondansteron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0341"
+},
+{
+"surface": "lamotrigince",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0342"
+},
+{
+"surface": "amlod",
+"truth": "amlodipine",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0343"
+},
+{
+"surface": "levthyroxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0344"
+},
+{
+"surface": "mycoph",
+"truth": "mycophenolate",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0345"
+},
+{
+"surface": "로수바스타틴",
+"truth": "rosuvastatin",
+"form": "korean",
+"inLex": true,
+"n": 92,
+"qid": "Q0346"
+},
+{
+"surface": "qufnidine",
+"truth": "quinidine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0347"
+},
+{
+"surface": "apsirin",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 5,
+"qid": "Q0348"
+},
+{
+"surface": "lisinopril",
+"truth": "lisinopril",
+"form": "canonical",
+"inLex": true,
+"n": 170,
+"qid": "Q0349"
+},
+{
+"surface": "pantopr",
+"truth": "pantoprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 22,
+"qid": "Q0350"
+},
+{
+"surface": "diltia",
+"truth": "diltiazem",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0351"
+},
+{
+"surface": "voric",
+"truth": "voriconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0352"
+},
+{
+"surface": "terbinafije",
+"truth": "terbinafine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0353"
+},
+{
+"surface": "lvetiracetam",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0354"
+},
+{
+"surface": "cetikizine",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0355"
+},
+{
+"surface": "enzaluta",
+"truth": "enzalutamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0356"
+},
+{
+"surface": "아스피린",
+"truth": "aspirin",
+"form": "korean",
+"inLex": true,
+"n": 96,
+"qid": "Q0357"
+},
+{
+"surface": "levetir",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 18,
+"qid": "Q0358"
+},
+{
+"surface": "ivosidenib",
+"truth": "ivosidenib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 4,
+"qid": "Q0359"
+},
+{
+"surface": "dexamethas",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0360"
+},
+{
+"surface": "aprepitant",
+"truth": "aprepitant",
+"form": "canonical",
+"inLex": true,
+"n": 11,
+"qid": "Q0361"
+},
+{
+"surface": "methylpredniso",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0362"
+},
+{
+"surface": "luminal",
+"truth": "phenobarbital",
+"form": "brand_synonym",
+"inLex": true,
+"n": 1,
+"qid": "Q0363"
+},
+{
+"surface": "cetiri",
+"truth": "cetirizine",
+"form": "abbreviation",
+"inLex": true,
+"n": 39,
+"qid": "Q0364"
+},
+{
+"surface": "furosemide",
+"truth": "furosemide",
+"form": "canonical",
+"inLex": true,
+"n": 178,
+"qid": "Q0365"
+},
+{
+"surface": "monte",
+"truth": "montelukast",
+"form": "abbreviation",
+"inLex": true,
+"n": 24,
+"qid": "Q0366"
+},
+{
+"surface": "mitotane",
+"truth": "mitotane",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 4,
+"qid": "Q0367"
+},
+{
+"surface": "donepezil",
+"truth": "donepezil",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 49,
+"qid": "Q0368"
+},
+{
+"surface": "tacroli",
+"truth": "tacrolimus",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0369"
+},
+{
+"surface": "ftorvastatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0370"
+},
+{
+"surface": "bisopro",
+"truth": "bisoprolol",
+"form": "abbreviation",
+"inLex": true,
+"n": 35,
+"qid": "Q0371"
+},
+{
+"surface": "phenobarbitone",
+"truth": "phenobarbital",
+"form": "brand_synonym",
+"inLex": true,
+"n": 2,
+"qid": "Q0372"
+},
+{
+"surface": "cobicistat",
+"truth": "cobicistat",
+"form": "canonical",
+"inLex": true,
+"n": 11,
+"qid": "Q0373"
+},
+{
+"surface": "erythrocin",
+"truth": "erythromycin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 7,
+"qid": "Q0374"
+},
+{
+"surface": "cresemba",
+"truth": "isavuconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 9,
+"qid": "Q0375"
+},
+{
+"surface": "etrav",
+"truth": "etravirine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0376"
+},
+{
+"surface": "atorvacstatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0377"
+},
+{
+"surface": "loszartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0378"
+},
+{
+"surface": "onmel",
+"truth": "itraconazole",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0379"
+},
+{
+"surface": "telithromy",
+"truth": "telithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0380"
+},
+{
+"surface": "methylprednsolone",
+"truth": "methylprednisolone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0381"
+},
+{
+"surface": "posaco",
+"truth": "posaconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0382"
+},
+{
+"surface": "posacon",
+"truth": "posaconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0383"
+},
+{
+"surface": "synthroid",
+"truth": "levothyroxine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 111,
+"qid": "Q0384"
+},
+{
+"surface": "posac",
+"truth": "posaconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0385"
+},
+{
+"surface": "cenobamate",
+"truth": "cenobamate",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 8,
+"qid": "Q0386"
+},
+{
+"surface": "erythrom",
+"truth": "erythromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0387"
+},
+{
+"surface": "dexamethaosne",
+"truth": "dexamethasone",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0388"
+},
+{
+"surface": "metformiln",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0389"
+},
+{
+"surface": "hydrocortisone",
+"truth": "hydrocortisone",
+"form": "canonical",
+"inLex": true,
+"n": 19,
+"qid": "Q0390"
+},
+{
+"surface": "alendronate",
+"truth": "alendronate",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 30,
+"qid": "Q0391"
+},
+{
+"surface": "motnelukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0392"
+},
+{
+"surface": "zithromax",
+"truth": "azithromycin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 95,
+"qid": "Q0393"
+},
+{
+"surface": "fluoxetine",
+"truth": "fluoxetine",
+"form": "canonical",
+"inLex": true,
+"n": 19,
+"qid": "Q0394"
+},
+{
+"surface": "cetirizpine",
+"truth": "cetirizine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0395"
+},
+{
+"surface": "pjroxetine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0396"
+},
+{
+"surface": "rifam",
+"truth": "rifampin",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0397"
+},
+{
+"surface": "ondanset",
+"truth": "ondansetron",
+"form": "abbreviation",
+"inLex": true,
+"n": 32,
+"qid": "Q0398"
+},
+{
+"surface": "dronedar",
+"truth": "dronedarone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0399"
+},
+{
+"surface": "flucoanzole",
+"truth": "fluconazole",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0400"
+},
+{
+"surface": "myfortic",
+"truth": "mycophenolate",
+"form": "heldout_brand",
+"inLex": true,
+"n": 10,
+"qid": "Q0401"
+},
+{
+"surface": "rifadin",
+"truth": "rifampin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 4,
+"qid": "Q0402"
+},
+{
+"surface": "ondagnsetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0403"
+},
+{
+"surface": "escitalopraxm",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0404"
+},
+{
+"surface": "boesntan",
+"truth": "bosentan",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0405"
+},
+{
+"surface": "levot",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 17,
+"qid": "Q0406"
+},
+{
+"surface": "sgrtraline",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0407"
+},
+{
+"surface": "lipitor",
+"truth": "atorvastatin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 99,
+"qid": "Q0408"
+},
+{
+"surface": "tamsul",
+"truth": "tamsulosin",
+"form": "abbreviation",
+"inLex": true,
+"n": 22,
+"qid": "Q0409"
+},
+{
+"surface": "tramadol",
+"truth": "tramadol",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 40,
+"qid": "Q0410"
+},
+{
+"surface": "hydrocor",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0411"
+},
+{
+"surface": "telith",
+"truth": "telithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0412"
+},
+{
+"surface": "lislinopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0413"
+},
+{
+"surface": "levothy",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0414"
+},
+{
+"surface": "mirlabegron",
+"truth": "mirabegron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0415"
+},
+{
+"surface": "리토나비르",
+"truth": "ritonavir",
+"form": "korean",
+"inLex": true,
+"n": 8,
+"qid": "Q0416"
+},
+{
+"surface": "monteludkast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0417"
+},
+{
+"surface": "amqodipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0418"
+},
+{
+"surface": "rtonavir",
+"truth": "ritonavir",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0419"
+},
+{
+"surface": "aprep",
+"truth": "aprepitant",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0420"
+},
+{
+"surface": "metormin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0421"
+},
+{
+"surface": "levofloxacifn",
+"truth": "levofloxacin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0422"
+},
+{
+"surface": "klaricid",
+"truth": "clarithromycin",
+"form": "heldout_brand",
+"inLex": true,
+"n": 4,
+"qid": "Q0423"
+},
+{
+"surface": "omeprazolfe",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0424"
+},
+{
+"surface": "prograf",
+"truth": "tacrolimus",
+"form": "brand_synonym",
+"inLex": true,
+"n": 16,
+"qid": "Q0425"
+},
+{
+"surface": "telithrom",
+"truth": "telithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0426"
+},
+{
+"surface": "ondansetroh",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0427"
+},
+{
+"surface": "amldoipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0428"
+},
+{
+"surface": "레보티록신",
+"truth": "levothyroxine",
+"form": "korean",
+"inLex": true,
+"n": 87,
+"qid": "Q0429"
+},
+{
+"surface": "glucophage",
+"truth": "metformin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 107,
+"qid": "Q0430"
+},
+{
+"surface": "nizoral",
+"truth": "ketoconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 12,
+"qid": "Q0431"
+},
+{
+"surface": "hydrocortis",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0432"
+},
+{
+"surface": "imatinwb",
+"truth": "imatinib",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0433"
+},
+{
+"surface": "tsmsulosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0434"
+},
+{
+"surface": "st. john's wort",
+"truth": "st. john's wort",
+"form": "canonical",
+"inLex": true,
+"n": 29,
+"qid": "Q0435"
+},
+{
+"surface": "levetiraceam",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0436"
+},
+{
+"surface": "tamsurlosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0437"
+},
+{
+"surface": "telihromycin",
+"truth": "telithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0438"
+},
+{
+"surface": "levothyr",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0439"
+},
+{
+"surface": "levotyhyroxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0440"
+},
+{
+"surface": "metbformin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0441"
+},
+{
+"surface": "levetiracetak",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0442"
+},
+{
+"surface": "omeprazqle",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0443"
+},
+{
+"surface": "methylp",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0444"
+},
+{
+"surface": "포사코나졸",
+"truth": "posaconazole",
+"form": "korean",
+"inLex": true,
+"n": 8,
+"qid": "Q0445"
+},
+{
+"surface": "levetiracetal",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0446"
+},
+{
+"surface": "mrtformin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0447"
+},
+{
+"surface": "bosuvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0448"
+},
+{
+"surface": "levetiracetm",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0449"
+},
+{
+"surface": "dexamethasooe",
+"truth": "dexamethasone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0450"
+},
+{
+"surface": "moutelukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0451"
+},
+{
+"surface": "betmiga",
+"truth": "mirabegron",
+"form": "heldout_brand",
+"inLex": true,
+"n": 8,
+"qid": "Q0452"
+},
+{
+"surface": "lamictal",
+"truth": "lamotrigine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 92,
+"qid": "Q0453"
+},
+{
+"surface": "bitoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0454"
+},
+{
+"surface": "acetaminop",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0455"
+},
+{
+"surface": "atorvastatin",
+"truth": "atorvastatin",
+"form": "canonical",
+"inLex": true,
+"n": 189,
+"qid": "Q0456"
+},
+{
+"surface": "omepraz",
+"truth": "omeprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 32,
+"qid": "Q0457"
+},
+{
+"surface": "cymbalta",
+"truth": "duloxetine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 21,
+"qid": "Q0458"
+},
+{
+"surface": "escitaloprma",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0459"
+},
+{
+"surface": "escital",
+"truth": "escitalopram",
+"form": "abbreviation",
+"inLex": true,
+"n": 28,
+"qid": "Q0460"
+},
+{
+"surface": "allopurbinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0461"
+},
+{
+"surface": "voricona",
+"truth": "voriconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0462"
+},
+{
+"surface": "escitalo",
+"truth": "escitalopram",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0463"
+},
+{
+"surface": "azithromy",
+"truth": "azithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 23,
+"qid": "Q0464"
+},
+{
+"surface": "atorvas",
+"truth": "atorvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 15,
+"qid": "Q0465"
+},
+{
+"surface": "azith",
+"truth": "azithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 18,
+"qid": "Q0466"
+},
+{
+"surface": "amlodipaine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0467"
+},
+{
+"surface": "lisinoprigl",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0468"
+},
+{
+"surface": "둘록세틴",
+"truth": "duloxetine",
+"form": "korean",
+"inLex": true,
+"n": 18,
+"qid": "Q0469"
+},
+{
+"surface": "acpirin",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0470"
+},
+{
+"surface": "dexameth",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0471"
+},
+{
+"surface": "gabapehtin",
+"truth": "gabapentin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0472"
+},
+{
+"surface": "keppra",
+"truth": "levetiracetam",
+"form": "brand_synonym",
+"inLex": true,
+"n": 103,
+"qid": "Q0473"
+},
+{
+"surface": "azihromycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 6,
+"qid": "Q0474"
+},
+{
+"surface": "carbamaz",
+"truth": "carbamazepine",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0475"
+},
+{
+"surface": "quini",
+"truth": "quinidine",
+"form": "abbreviation",
+"inLex": true,
+"n": 13,
+"qid": "Q0476"
+},
+{
+"surface": "amlohipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0477"
+},
+{
+"surface": "사이클로스포린",
+"truth": "cyclosporine",
+"form": "korean",
+"inLex": true,
+"n": 18,
+"qid": "Q0478"
+},
+{
+"surface": "metfobmin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0479"
+},
+{
+"surface": "pfantoprazole",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0480"
+},
+{
+"surface": "pantopra",
+"truth": "pantoprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0481"
+},
+{
+"surface": "lisibnopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0482"
+},
+{
+"surface": "dronedarone",
+"truth": "dronedarone",
+"form": "canonical",
+"inLex": true,
+"n": 11,
+"qid": "Q0483"
+},
+{
+"surface": "omeprazole",
+"truth": "omeprazole",
+"form": "canonical",
+"inLex": true,
+"n": 183,
+"qid": "Q0484"
+},
+{
+"surface": "zyrtec",
+"truth": "cetirizine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 108,
+"qid": "Q0485"
+},
+{
+"surface": "bisop",
+"truth": "bisoprolol",
+"form": "abbreviation",
+"inLex": true,
+"n": 37,
+"qid": "Q0486"
+},
+{
+"surface": "hydrocortsione",
+"truth": "hydrocortisone",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0487"
+},
+{
+"surface": "riton",
+"truth": "ritonavir",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0488"
+},
+{
+"surface": "cardizem",
+"truth": "diltiazem",
+"form": "brand_synonym",
+"inLex": true,
+"n": 3,
+"qid": "Q0489"
+},
+{
+"surface": "irtonavir",
+"truth": "ritonavir",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0490"
+},
+{
+"surface": "카르바마제핀",
+"truth": "carbamazepine",
+"form": "korean",
+"inLex": true,
+"n": 10,
+"qid": "Q0491"
+},
+{
+"surface": "onbansetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0492"
+},
+{
+"surface": "esciatlopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0493"
+},
+{
+"surface": "predinsone",
+"truth": "prednisone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0494"
+},
+{
+"surface": "xtandi",
+"truth": "enzalutamide",
+"form": "brand_synonym",
+"inLex": true,
+"n": 7,
+"qid": "Q0495"
+},
+{
+"surface": "hydro",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0496"
+},
+{
+"surface": "atorv",
+"truth": "atorvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 19,
+"qid": "Q0497"
+},
+{
+"surface": "sustiva",
+"truth": "efavirenz",
+"form": "brand_synonym",
+"inLex": true,
+"n": 5,
+"qid": "Q0498"
+},
+{
+"surface": "amloeipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0499"
+},
+{
+"surface": "furosem",
+"truth": "furosemide",
+"form": "abbreviation",
+"inLex": true,
+"n": 36,
+"qid": "Q0500"
+},
+{
+"surface": "escitaltopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0501"
+},
+{
+"surface": "ceritinib",
+"truth": "ceritinib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 3,
+"qid": "Q0502"
+},
+{
+"surface": "aspirln",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0503"
+},
+{
+"surface": "ondans",
+"truth": "ondansetron",
+"form": "abbreviation",
+"inLex": true,
+"n": 23,
+"qid": "Q0504"
+},
+{
+"surface": "emend",
+"truth": "aprepitant",
+"form": "brand_synonym",
+"inLex": true,
+"n": 4,
+"qid": "Q0505"
+},
+{
+"surface": "escitalofram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0506"
+},
+{
+"surface": "drone",
+"truth": "dronedarone",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0507"
+},
+{
+"surface": "lopera",
+"truth": "loperamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 31,
+"qid": "Q0508"
+},
+{
+"surface": "escitaloprxm",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0509"
+},
+{
+"surface": "azithdromycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0510"
+},
+{
+"surface": "terbinaf",
+"truth": "terbinafine",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0511"
+},
+{
+"surface": "idelalisib",
+"truth": "idelalisib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 4,
+"qid": "Q0512"
+},
+{
+"surface": "amqlodipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0513"
+},
+{
+"surface": "gengraf",
+"truth": "cyclosporine",
+"form": "heldout_brand",
+"inLex": true,
+"n": 3,
+"qid": "Q0514"
+},
+{
+"surface": "tylenol",
+"truth": "acetaminophen",
+"form": "brand_synonym",
+"inLex": true,
+"n": 57,
+"qid": "Q0515"
+},
+{
+"surface": "droned",
+"truth": "dronedarone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0516"
+},
+{
+"surface": "lisihopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0517"
+},
+{
+"surface": "fursoemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0518"
+},
+{
+"surface": "empagliflozin",
+"truth": "empagliflozin",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 40,
+"qid": "Q0519"
+},
+{
+"surface": "furoslemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0520"
+},
+{
+"surface": "protonix",
+"truth": "pantoprazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 110,
+"qid": "Q0521"
+},
+{
+"surface": "famotidine",
+"truth": "famotidine",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 42,
+"qid": "Q0522"
+},
+{
+"surface": "acetam",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 28,
+"qid": "Q0523"
+},
+{
+"surface": "deltasone",
+"truth": "prednisone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 16,
+"qid": "Q0524"
+},
+{
+"surface": "allocpurinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0525"
+},
+{
+"surface": "montel",
+"truth": "montelukast",
+"form": "abbreviation",
+"inLex": true,
+"n": 17,
+"qid": "Q0526"
+},
+{
+"surface": "mosapride",
+"truth": "mosapride",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 37,
+"qid": "Q0527"
+},
+{
+"surface": "efcitalopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0528"
+},
+{
+"surface": "norvir",
+"truth": "ritonavir",
+"form": "brand_synonym",
+"inLex": true,
+"n": 14,
+"qid": "Q0529"
+},
+{
+"surface": "lamotrig",
+"truth": "lamotrigine",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0530"
+},
+{
+"surface": "테르비나핀",
+"truth": "terbinafine",
+"form": "korean",
+"inLex": true,
+"n": 22,
+"qid": "Q0531"
+},
+{
+"surface": "levofloxa",
+"truth": "levofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 14,
+"qid": "Q0532"
+},
+{
+"surface": "pantoprazole",
+"truth": "pantoprazole",
+"form": "canonical",
+"inLex": true,
+"n": 194,
+"qid": "Q0533"
+},
+{
+"surface": "levathyroxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0534"
+},
+{
+"surface": "amlodipine",
+"truth": "amlodipine",
+"form": "canonical",
+"inLex": true,
+"n": 156,
+"qid": "Q0535"
+},
+{
+"surface": "아지트로마이신",
+"truth": "azithromycin",
+"form": "korean",
+"inLex": true,
+"n": 101,
+"qid": "Q0536"
+},
+{
+"surface": "losaartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0537"
+},
+{
+"surface": "dilti",
+"truth": "diltiazem",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0538"
+},
+{
+"surface": "allopurinol",
+"truth": "allopurinol",
+"form": "canonical",
+"inLex": true,
+"n": 185,
+"qid": "Q0539"
+},
+{
+"surface": "tamsulousin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0540"
+},
+{
+"surface": "fluoxetige",
+"truth": "fluoxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0541"
+},
+{
+"surface": "cinacal",
+"truth": "cinacalcet",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0542"
+},
+{
+"surface": "tacrolimues",
+"truth": "tacrolimus",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0543"
+},
+{
+"surface": "duloxetine",
+"truth": "duloxetine",
+"form": "canonical",
+"inLex": true,
+"n": 27,
+"qid": "Q0544"
+},
+{
+"surface": "넬피나비르",
+"truth": "nelfinavir",
+"form": "korean",
+"inLex": true,
+"n": 8,
+"qid": "Q0545"
+},
+{
+"surface": "레비티라세탐",
+"truth": "levetiracetam",
+"form": "korean",
+"inLex": true,
+"n": 99,
+"qid": "Q0546"
+},
+{
+"surface": "메틸프레드니솔론",
+"truth": "methylprednisolone",
+"form": "korean",
+"inLex": true,
+"n": 11,
+"qid": "Q0547"
+},
+{
+"surface": "lbsartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0548"
+},
+{
+"surface": "isavuco",
+"truth": "isavuconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0549"
+},
+{
+"surface": "allopu",
+"truth": "allopurinol",
+"form": "abbreviation",
+"inLex": true,
+"n": 21,
+"qid": "Q0550"
+},
+{
+"surface": "rosuvastaitn",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0551"
+},
+{
+"surface": "enzal",
+"truth": "enzalutamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0552"
+},
+{
+"surface": "프레드니손",
+"truth": "prednisone",
+"form": "korean",
+"inLex": true,
+"n": 19,
+"qid": "Q0553"
+},
+{
+"surface": "carbamaze",
+"truth": "carbamazepine",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0554"
+},
+{
+"surface": "lisin",
+"truth": "lisinopril",
+"form": "abbreviation",
+"inLex": true,
+"n": 27,
+"qid": "Q0555"
+},
+{
+"surface": "리시노프릴",
+"truth": "lisinopril",
+"form": "korean",
+"inLex": true,
+"n": 99,
+"qid": "Q0556"
+},
+{
+"surface": "lamotrigkne",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0557"
+},
+{
+"surface": "amlodipiie",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0558"
+},
+{
+"surface": "phenyt",
+"truth": "phenytoin",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0559"
+},
+{
+"surface": "erythromy",
+"truth": "erythromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0560"
+},
+{
+"surface": "로사르탄",
+"truth": "losartan",
+"form": "korean",
+"inLex": true,
+"n": 85,
+"qid": "Q0561"
+},
+{
+"surface": "xluoxetine",
+"truth": "fluoxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0562"
+},
+{
+"surface": "itraconazole",
+"truth": "itraconazole",
+"form": "canonical",
+"inLex": true,
+"n": 9,
+"qid": "Q0563"
+},
+{
+"surface": "acrtaminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0564"
+},
+{
+"surface": "edscitalopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0565"
+},
+{
+"surface": "furoswemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0566"
+},
+{
+"surface": "rayos",
+"truth": "prednisone",
+"form": "heldout_brand",
+"inLex": true,
+"n": 2,
+"qid": "Q0567"
+},
+{
+"surface": "sretraline",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0568"
+},
+{
+"surface": "losarta",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0569"
+},
+{
+"surface": "methylprednisol",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0570"
+},
+{
+"surface": "atrvastatin",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0571"
+},
+{
+"surface": "escita",
+"truth": "escitalopram",
+"form": "abbreviation",
+"inLex": true,
+"n": 18,
+"qid": "Q0572"
+},
+{
+"surface": "paroketine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0573"
+},
+{
+"surface": "imati",
+"truth": "imatinib",
+"form": "abbreviation",
+"inLex": true,
+"n": 9,
+"qid": "Q0574"
+},
+{
+"surface": "dexametha",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0575"
+},
+{
+"surface": "lofsartan",
+"truth": "losartan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0576"
+},
+{
+"surface": "allopurnol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0577"
+},
+{
+"surface": "gabape",
+"truth": "gabapentin",
+"form": "abbreviation",
+"inLex": true,
+"n": 32,
+"qid": "Q0578"
+},
+{
+"surface": "케토코나졸",
+"truth": "ketoconazole",
+"form": "korean",
+"inLex": true,
+"n": 13,
+"qid": "Q0579"
+},
+{
+"surface": "levoflox",
+"truth": "levofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 23,
+"qid": "Q0580"
+},
+{
+"surface": "loperam",
+"truth": "loperamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0581"
+},
+{
+"surface": "glivec",
+"truth": "imatinib",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0582"
+},
+{
+"surface": "conivaptan",
+"truth": "conivaptan",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 5,
+"qid": "Q0583"
+},
+{
+"surface": "atorvastaitn",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0584"
+},
+{
+"surface": "tamsbulosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0585"
+},
+{
+"surface": "voriconaz",
+"truth": "voriconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0586"
+},
+{
+"surface": "hydrocort",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0587"
+},
+{
+"surface": "carbam",
+"truth": "carbamazepine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0588"
+},
+{
+"surface": "neurontin",
+"truth": "gabapentin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 101,
+"qid": "Q0589"
+},
+{
+"surface": "omeprazoel",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0590"
+},
+{
+"surface": "aspirin",
+"truth": "aspirin",
+"form": "canonical",
+"inLex": true,
+"n": 242,
+"qid": "Q0591"
+},
+{
+"surface": "singulair",
+"truth": "montelukast",
+"form": "brand_synonym",
+"inLex": true,
+"n": 93,
+"qid": "Q0592"
+},
+{
+"surface": "frosemide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0593"
+},
+{
+"surface": "이매티닙",
+"truth": "imatinib",
+"form": "korean",
+"inLex": true,
+"n": 5,
+"qid": "Q0594"
+},
+{
+"surface": "mirabeg",
+"truth": "mirabegron",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0595"
+},
+{
+"surface": "atorvast",
+"truth": "atorvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 30,
+"qid": "Q0596"
+},
+{
+"surface": "omeprayole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0597"
+},
+{
+"surface": "딜티아젬",
+"truth": "diltiazem",
+"form": "korean",
+"inLex": true,
+"n": 7,
+"qid": "Q0598"
+},
+{
+"surface": "dilantin",
+"truth": "phenytoin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 8,
+"qid": "Q0599"
+},
+{
+"surface": "bosentan",
+"truth": "bosentan",
+"form": "canonical",
+"inLex": true,
+"n": 5,
+"qid": "Q0600"
+},
+{
+"surface": "cobicis",
+"truth": "cobicistat",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0601"
+},
+{
+"surface": "tamsulo",
+"truth": "tamsulosin",
+"form": "abbreviation",
+"inLex": true,
+"n": 33,
+"qid": "Q0602"
+},
+{
+"surface": "드로네다론",
+"truth": "dronedarone",
+"form": "korean",
+"inLex": true,
+"n": 3,
+"qid": "Q0603"
+},
+{
+"surface": "prozac",
+"truth": "fluoxetine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 16,
+"qid": "Q0604"
+},
+{
+"surface": "mirab",
+"truth": "mirabegron",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0605"
+},
+{
+"surface": "terbin",
+"truth": "terbinafine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0606"
+},
+{
+"surface": "nelfin",
+"truth": "nelfinavir",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0607"
+},
+{
+"surface": "mcophenolate",
+"truth": "mycophenolate",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0608"
+},
+{
+"surface": "nefazodone",
+"truth": "nefazodone",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 3,
+"qid": "Q0609"
+},
+{
+"surface": "nelfinavir",
+"truth": "nelfinavir",
+"form": "canonical",
+"inLex": true,
+"n": 12,
+"qid": "Q0610"
+},
+{
+"surface": "tamshlosin",
+"truth": "tamsulosin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0611"
+},
+{
+"surface": "wellbutrin",
+"truth": "bupropion",
+"form": "brand_synonym",
+"inLex": true,
+"n": 18,
+"qid": "Q0612"
+},
+{
+"surface": "mycophen",
+"truth": "mycophenolate",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0613"
+},
+{
+"surface": "mehtformin",
+"truth": "metformin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0614"
+},
+{
+"surface": "onwansetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0615"
+},
+{
+"surface": "metfo",
+"truth": "metformin",
+"form": "abbreviation",
+"inLex": true,
+"n": 62,
+"qid": "Q0616"
+},
+{
+"surface": "luisinopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0617"
+},
+{
+"surface": "voriconaszole",
+"truth": "voriconazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0618"
+},
+{
+"surface": "sirolimus",
+"truth": "sirolimus",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 4,
+"qid": "Q0619"
+},
+{
+"surface": "prednisol",
+"truth": "prednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0620"
+},
+{
+"surface": "escitalopracm",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0621"
+},
+{
+"surface": "zyloprim",
+"truth": "allopurinol",
+"form": "brand_synonym",
+"inLex": true,
+"n": 107,
+"qid": "Q0622"
+},
+{
+"surface": "allopurginol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0623"
+},
+{
+"surface": "atorvastattn",
+"truth": "atorvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0624"
+},
+{
+"surface": "furosemidoe",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0625"
+},
+{
+"surface": "미코페놀레이트",
+"truth": "mycophenolate",
+"form": "korean",
+"inLex": true,
+"n": 18,
+"qid": "Q0626"
+},
+{
+"surface": "abiraterone",
+"truth": "abiraterone",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 10,
+"qid": "Q0627"
+},
+{
+"surface": "nelfina",
+"truth": "nelfinavir",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0628"
+},
+{
+"surface": "bupro",
+"truth": "bupropion",
+"form": "abbreviation",
+"inLex": true,
+"n": 6,
+"qid": "Q0629"
+},
+{
+"surface": "pantopraozle",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0630"
+},
+{
+"surface": "탐스로신",
+"truth": "tamsulosin",
+"form": "korean",
+"inLex": true,
+"n": 88,
+"qid": "Q0631"
+},
+{
+"surface": "neljfinavir",
+"truth": "nelfinavir",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0632"
+},
+{
+"surface": "verap",
+"truth": "verapamil",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0633"
+},
+{
+"surface": "envarsus",
+"truth": "tacrolimus",
+"form": "heldout_brand",
+"inLex": true,
+"n": 7,
+"qid": "Q0634"
+},
+{
+"surface": "알로푸리놀",
+"truth": "allopurinol",
+"form": "korean",
+"inLex": true,
+"n": 94,
+"qid": "Q0635"
+},
+{
+"surface": "비소프롤롤",
+"truth": "bisoprolol",
+"form": "korean",
+"inLex": true,
+"n": 98,
+"qid": "Q0636"
+},
+{
+"surface": "amlodi",
+"truth": "amlodipine",
+"form": "abbreviation",
+"inLex": true,
+"n": 27,
+"qid": "Q0637"
+},
+{
+"surface": "levoth",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0638"
+},
+{
+"surface": "리팜피신",
+"truth": "rifampin",
+"form": "korean",
+"inLex": true,
+"n": 9,
+"qid": "Q0639"
+},
+{
+"surface": "isavuconazole",
+"truth": "isavuconazole",
+"form": "canonical",
+"inLex": true,
+"n": 8,
+"qid": "Q0640"
+},
+{
+"surface": "dlamotrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0641"
+},
+{
+"surface": "lisijopril",
+"truth": "lisinopril",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0642"
+},
+{
+"surface": "allopurinohl",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0643"
+},
+{
+"surface": "escitalooram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0644"
+},
+{
+"surface": "levetiracetam",
+"truth": "levetiracetam",
+"form": "canonical",
+"inLex": true,
+"n": 154,
+"qid": "Q0645"
+},
+{
+"surface": "ketek",
+"truth": "telithromycin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 12,
+"qid": "Q0646"
+},
+{
+"surface": "bisoprolol",
+"truth": "bisoprolol",
+"form": "canonical",
+"inLex": true,
+"n": 184,
+"qid": "Q0647"
+},
+{
+"surface": "wlamotrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0648"
+},
+{
+"surface": "phenytoin",
+"truth": "phenytoin",
+"form": "canonical",
+"inLex": true,
+"n": 7,
+"qid": "Q0649"
+},
+{
+"surface": "rosuvasta",
+"truth": "rosuvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 15,
+"qid": "Q0650"
+},
+{
+"surface": "metfor",
+"truth": "metformin",
+"form": "abbreviation",
+"inLex": true,
+"n": 48,
+"qid": "Q0651"
+},
+{
+"surface": "phneobarbital",
+"truth": "phenobarbital",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0652"
+},
+{
+"surface": "rosvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0653"
+},
+{
+"surface": "levothyrox",
+"truth": "levothyroxine",
+"form": "abbreviation",
+"inLex": true,
+"n": 14,
+"qid": "Q0654"
+},
+{
+"surface": "rivaroxaban",
+"truth": "rivaroxaban",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 48,
+"qid": "Q0655"
+},
+{
+"surface": "levofloxacin",
+"truth": "levofloxacin",
+"form": "canonical",
+"inLex": true,
+"n": 198,
+"qid": "Q0656"
+},
+{
+"surface": "ketoco",
+"truth": "ketoconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0657"
+},
+{
+"surface": "efavir",
+"truth": "efavirenz",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0658"
+},
+{
+"surface": "ketoconazole",
+"truth": "ketoconazole",
+"form": "canonical",
+"inLex": true,
+"n": 7,
+"qid": "Q0659"
+},
+{
+"surface": "bosetan",
+"truth": "bosentan",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0660"
+},
+{
+"surface": "온단세트론",
+"truth": "ondansetron",
+"form": "korean",
+"inLex": true,
+"n": 94,
+"qid": "Q0661"
+},
+{
+"surface": "aprepit",
+"truth": "aprepitant",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0662"
+},
+{
+"surface": "mycopheno",
+"truth": "mycophenolate",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0663"
+},
+{
+"surface": "fluoxetinv",
+"truth": "fluoxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0664"
+},
+{
+"surface": "itracona",
+"truth": "itraconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0665"
+},
+{
+"surface": "flomax",
+"truth": "tamsulosin",
+"form": "brand_synonym",
+"inLex": true,
+"n": 93,
+"qid": "Q0666"
+},
+{
+"surface": "dabrafenib",
+"truth": "dabrafenib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 5,
+"qid": "Q0667"
+},
+{
+"surface": "methy",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0668"
+},
+{
+"surface": "duldxetine",
+"truth": "duloxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0669"
+},
+{
+"surface": "mimpara",
+"truth": "cinacalcet",
+"form": "heldout_brand",
+"inLex": true,
+"n": 8,
+"qid": "Q0670"
+},
+{
+"surface": "amlobipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0671"
+},
+{
+"surface": "furosepmide",
+"truth": "furosemide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0672"
+},
+{
+"surface": "st johns wort",
+"truth": "st. john's wort",
+"form": "brand_synonym",
+"inLex": true,
+"n": 3,
+"qid": "Q0673"
+},
+{
+"surface": "enzalut",
+"truth": "enzalutamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0674"
+},
+{
+"surface": "azithr",
+"truth": "azithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 19,
+"qid": "Q0675"
+},
+{
+"surface": "에리트로마이신",
+"truth": "erythromycin",
+"form": "korean",
+"inLex": true,
+"n": 11,
+"qid": "Q0676"
+},
+{
+"surface": "acetaminopken",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0677"
+},
+{
+"surface": "omelprazole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0678"
+},
+{
+"surface": "acetakminophen",
+"truth": "acetaminophen",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0679"
+},
+{
+"surface": "sapirin",
+"truth": "aspirin",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0680"
+},
+{
+"surface": "loperamise",
+"truth": "loperamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0681"
+},
+{
+"surface": "레보플록사신",
+"truth": "levofloxacin",
+"form": "korean",
+"inLex": true,
+"n": 107,
+"qid": "Q0682"
+},
+{
+"surface": "loper",
+"truth": "loperamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0683"
+},
+{
+"surface": "tiazac",
+"truth": "diltiazem",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0684"
+},
+{
+"surface": "clarithr",
+"truth": "clarithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0685"
+},
+{
+"surface": "cinacalcet",
+"truth": "cinacalcet",
+"form": "canonical",
+"inLex": true,
+"n": 28,
+"qid": "Q0686"
+},
+{
+"surface": "paroxetine",
+"truth": "paroxetine",
+"form": "canonical",
+"inLex": true,
+"n": 23,
+"qid": "Q0687"
+},
+{
+"surface": "payntoprazole",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0688"
+},
+{
+"surface": "prednisolone",
+"truth": "prednisolone",
+"form": "canonical",
+"inLex": true,
+"n": 18,
+"qid": "Q0689"
+},
+{
+"surface": "rosuvastatin",
+"truth": "rosuvastatin",
+"form": "canonical",
+"inLex": true,
+"n": 195,
+"qid": "Q0690"
+},
+{
+"surface": "methylprednisolone",
+"truth": "methylprednisolone",
+"form": "canonical",
+"inLex": true,
+"n": 21,
+"qid": "Q0691"
+},
+{
+"surface": "imodium",
+"truth": "loperamide",
+"form": "brand_synonym",
+"inLex": true,
+"n": 96,
+"qid": "Q0692"
+},
+{
+"surface": "ciproxin",
+"truth": "ciprofloxacin",
+"form": "heldout_brand",
+"inLex": true,
+"n": 7,
+"qid": "Q0693"
+},
+{
+"surface": "atorvasta",
+"truth": "atorvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 11,
+"qid": "Q0694"
+},
+{
+"surface": "adagrasib",
+"truth": "adagrasib",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 5,
+"qid": "Q0695"
+},
+{
+"surface": "ritonavir",
+"truth": "ritonavir",
+"form": "canonical",
+"inLex": true,
+"n": 8,
+"qid": "Q0696"
+},
+{
+"surface": "methylpre",
+"truth": "methylprednisolone",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0697"
+},
+{
+"surface": "carba",
+"truth": "carbamazepine",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0698"
+},
+{
+"surface": "isavuc",
+"truth": "isavuconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0699"
+},
+{
+"surface": "etravirine",
+"truth": "etravirine",
+"form": "canonical",
+"inLex": true,
+"n": 10,
+"qid": "Q0700"
+},
+{
+"surface": "erythromycin",
+"truth": "erythromycin",
+"form": "canonical",
+"inLex": true,
+"n": 3,
+"qid": "Q0701"
+},
+{
+"surface": "lecvothyroxine",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0702"
+},
+{
+"surface": "cobicisitat",
+"truth": "cobicistat",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0703"
+},
+{
+"surface": "플루코나졸",
+"truth": "fluconazole",
+"form": "korean",
+"inLex": true,
+"n": 4,
+"qid": "Q0704"
+},
+{
+"surface": "azathioprine",
+"truth": "azathioprine",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 6,
+"qid": "Q0705"
+},
+{
+"surface": "cyclospo",
+"truth": "cyclosporine",
+"form": "abbreviation",
+"inLex": true,
+"n": 3,
+"qid": "Q0706"
+},
+{
+"surface": "enzalu",
+"truth": "enzalutamide",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0707"
+},
+{
+"surface": "아프레피탄트",
+"truth": "aprepitant",
+"form": "korean",
+"inLex": true,
+"n": 6,
+"qid": "Q0708"
+},
+{
+"surface": "cortef",
+"truth": "hydrocortisone",
+"form": "brand_synonym",
+"inLex": true,
+"n": 17,
+"qid": "Q0709"
+},
+{
+"surface": "levmetiracetam",
+"truth": "levetiracetam",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0710"
+},
+{
+"surface": "에스시탈로프람",
+"truth": "escitalopram",
+"form": "korean",
+"inLex": true,
+"n": 88,
+"qid": "Q0711"
+},
+{
+"surface": "prednis",
+"truth": "prednisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 12,
+"qid": "Q0712"
+},
+{
+"surface": "monelukast",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0713"
+},
+{
+"surface": "clarithromycin",
+"truth": "clarithromycin",
+"form": "canonical",
+"inLex": true,
+"n": 9,
+"qid": "Q0714"
+},
+{
+"surface": "aprepi",
+"truth": "aprepitant",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0715"
+},
+{
+"surface": "rebamipide",
+"truth": "rebamipide",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 20,
+"qid": "Q0716"
+},
+{
+"surface": "미라베그론",
+"truth": "mirabegron",
+"form": "korean",
+"inLex": true,
+"n": 20,
+"qid": "Q0717"
+},
+{
+"surface": "allopuri",
+"truth": "allopurinol",
+"form": "abbreviation",
+"inLex": true,
+"n": 19,
+"qid": "Q0718"
+},
+{
+"surface": "prednisbne",
+"truth": "prednisone",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0719"
+},
+{
+"surface": "pantoprazola",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0720"
+},
+{
+"surface": "azithro",
+"truth": "azithromycin",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0721"
+},
+{
+"surface": "loperamide",
+"truth": "loperamide",
+"form": "canonical",
+"inLex": true,
+"n": 185,
+"qid": "Q0722"
+},
+{
+"surface": "azithromrycin",
+"truth": "azithromycin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0723"
+},
+{
+"surface": "malodipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0724"
+},
+{
+"surface": "alsopurinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0725"
+},
+{
+"surface": "페노바르비탈",
+"truth": "phenobarbital",
+"form": "korean",
+"inLex": true,
+"n": 9,
+"qid": "Q0726"
+},
+{
+"surface": "verapa",
+"truth": "verapamil",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0727"
+},
+{
+"surface": "phenytek",
+"truth": "phenytoin",
+"form": "heldout_brand",
+"inLex": true,
+"n": 6,
+"qid": "Q0728"
+},
+{
+"surface": "neoral",
+"truth": "cyclosporine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 11,
+"qid": "Q0729"
+},
+{
+"surface": "에트라비린",
+"truth": "etravirine",
+"form": "korean",
+"inLex": true,
+"n": 5,
+"qid": "Q0730"
+},
+{
+"surface": "pheno",
+"truth": "phenobarbital",
+"form": "abbreviation",
+"inLex": true,
+"n": 2,
+"qid": "Q0731"
+},
+{
+"surface": "sertvraline",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0732"
+},
+{
+"surface": "bsioprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0733"
+},
+{
+"surface": "몬테루카스트",
+"truth": "montelukast",
+"form": "korean",
+"inLex": true,
+"n": 97,
+"qid": "Q0734"
+},
+{
+"surface": "furos",
+"truth": "furosemide",
+"form": "abbreviation",
+"inLex": true,
+"n": 32,
+"qid": "Q0735"
+},
+{
+"surface": "losar",
+"truth": "losartan",
+"form": "abbreviation",
+"inLex": true,
+"n": 88,
+"qid": "Q0736"
+},
+{
+"surface": "lamotrigyne",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0737"
+},
+{
+"surface": "mirabeglron",
+"truth": "mirabegron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0738"
+},
+{
+"surface": "dexam",
+"truth": "dexamethasone",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0739"
+},
+{
+"surface": "oallopurinol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0740"
+},
+{
+"surface": "pantyoprazole",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0741"
+},
+{
+"surface": "tacrolims",
+"truth": "tacrolimus",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0742"
+},
+{
+"surface": "ybisoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0743"
+},
+{
+"surface": "paroxeine",
+"truth": "paroxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0744"
+},
+{
+"surface": "finasteride",
+"truth": "finasteride",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 51,
+"qid": "Q0745"
+},
+{
+"surface": "duloxe",
+"truth": "duloxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 5,
+"qid": "Q0746"
+},
+{
+"surface": "levothyroxnie",
+"truth": "levothyroxine",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0747"
+},
+{
+"surface": "lamot",
+"truth": "lamotrigine",
+"form": "abbreviation",
+"inLex": true,
+"n": 25,
+"qid": "Q0748"
+},
+{
+"surface": "escltalopram",
+"truth": "escitalopram",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0749"
+},
+{
+"surface": "ondasnsetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0750"
+},
+{
+"surface": "betamethasone",
+"truth": "betamethasone",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 7,
+"qid": "Q0751"
+},
+{
+"surface": "rosuvastatig",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0752"
+},
+{
+"surface": "bisoprolowl",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0753"
+},
+{
+"surface": "enzalutamide",
+"truth": "enzalutamide",
+"form": "canonical",
+"inLex": true,
+"n": 5,
+"qid": "Q0754"
+},
+{
+"surface": "isoptin",
+"truth": "verapamil",
+"form": "heldout_brand",
+"inLex": true,
+"n": 3,
+"qid": "Q0755"
+},
+{
+"surface": "메트포르민",
+"truth": "metformin",
+"form": "korean",
+"inLex": true,
+"n": 98,
+"qid": "Q0756"
+},
+{
+"surface": "cetir",
+"truth": "cetirizine",
+"form": "abbreviation",
+"inLex": true,
+"n": 33,
+"qid": "Q0757"
+},
+{
+"surface": "lopermaide",
+"truth": "loperamide",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0758"
+},
+{
+"surface": "myophenolate",
+"truth": "mycophenolate",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0759"
+},
+{
+"surface": "phenobarbital",
+"truth": "phenobarbital",
+"form": "canonical",
+"inLex": true,
+"n": 9,
+"qid": "Q0760"
+},
+{
+"surface": "pantop",
+"truth": "pantoprazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 16,
+"qid": "Q0761"
+},
+{
+"surface": "voricon",
+"truth": "voriconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0762"
+},
+{
+"surface": "levof",
+"truth": "levofloxacin",
+"form": "abbreviation",
+"inLex": true,
+"n": 28,
+"qid": "Q0763"
+},
+{
+"surface": "metformin",
+"truth": "metformin",
+"form": "canonical",
+"inLex": true,
+"n": 194,
+"qid": "Q0764"
+},
+{
+"surface": "biesoprolol",
+"truth": "bisoprolol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0765"
+},
+{
+"surface": "omeporazole",
+"truth": "omeprazole",
+"form": "typo",
+"inLex": true,
+"n": 2,
+"qid": "Q0766"
+},
+{
+"surface": "rosuva",
+"truth": "rosuvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0767"
+},
+{
+"surface": "montelukasa",
+"truth": "montelukast",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0768"
+},
+{
+"surface": "predni",
+"truth": "prednisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 10,
+"qid": "Q0769"
+},
+{
+"surface": "mycophenolate",
+"truth": "mycophenolate",
+"form": "canonical",
+"inLex": true,
+"n": 18,
+"qid": "Q0770"
+},
+{
+"surface": "lamotmrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0771"
+},
+{
+"surface": "paroxe",
+"truth": "paroxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 7,
+"qid": "Q0772"
+},
+{
+"surface": "lamisil",
+"truth": "terbinafine",
+"form": "brand_synonym",
+"inLex": true,
+"n": 18,
+"qid": "Q0773"
+},
+{
+"surface": "세인트존스워트",
+"truth": "st. john's wort",
+"form": "korean",
+"inLex": true,
+"n": 7,
+"qid": "Q0774"
+},
+{
+"surface": "텔리트로마이신",
+"truth": "telithromycin",
+"form": "korean",
+"inLex": true,
+"n": 12,
+"qid": "Q0775"
+},
+{
+"surface": "primidone",
+"truth": "primidone",
+"form": "canonical",
+"inLex": true,
+"n": 9,
+"qid": "Q0776"
+},
+{
+"surface": "levofloaxcin",
+"truth": "levofloxacin",
+"form": "typo",
+"inLex": true,
+"n": 5,
+"qid": "Q0777"
+},
+{
+"surface": "sndansetron",
+"truth": "ondansetron",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0778"
+},
+{
+"surface": "hydrocorti",
+"truth": "hydrocortisone",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0779"
+},
+{
+"surface": "roosuvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0780"
+},
+{
+"surface": "itracon",
+"truth": "itraconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 4,
+"qid": "Q0781"
+},
+{
+"surface": "duloxet",
+"truth": "duloxetine",
+"form": "abbreviation",
+"inLex": true,
+"n": 8,
+"qid": "Q0782"
+},
+{
+"surface": "amloipine",
+"truth": "amlodipine",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0783"
+},
+{
+"surface": "zolpidem",
+"truth": "zolpidem",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 44,
+"qid": "Q0784"
+},
+{
+"surface": "allopurinl",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 3,
+"qid": "Q0785"
+},
+{
+"surface": "voriconazole",
+"truth": "voriconazole",
+"form": "canonical",
+"inLex": true,
+"n": 10,
+"qid": "Q0786"
+},
+{
+"surface": "아세트아미노펜",
+"truth": "acetaminophen",
+"form": "korean",
+"inLex": true,
+"n": 98,
+"qid": "Q0787"
+},
+{
+"surface": "ursodiol",
+"truth": "ursodiol",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 33,
+"qid": "Q0788"
+},
+{
+"surface": "rosuv",
+"truth": "rosuvastatin",
+"form": "abbreviation",
+"inLex": true,
+"n": 18,
+"qid": "Q0789"
+},
+{
+"surface": "cellcept",
+"truth": "mycophenolate",
+"form": "brand_synonym",
+"inLex": true,
+"n": 11,
+"qid": "Q0790"
+},
+{
+"surface": "오메프라졸",
+"truth": "omeprazole",
+"form": "korean",
+"inLex": true,
+"n": 112,
+"qid": "Q0791"
+},
+{
+"surface": "tebinafine",
+"truth": "terbinafine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0792"
+},
+{
+"surface": "rosiuvastatin",
+"truth": "rosuvastatin",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0793"
+},
+{
+"surface": "itraco",
+"truth": "itraconazole",
+"form": "abbreviation",
+"inLex": true,
+"n": 1,
+"qid": "Q0794"
+},
+{
+"surface": "montelu",
+"truth": "montelukast",
+"form": "abbreviation",
+"inLex": true,
+"n": 20,
+"qid": "Q0795"
+},
+{
+"surface": "이사부코나졸",
+"truth": "isavuconazole",
+"form": "korean",
+"inLex": true,
+"n": 7,
+"qid": "Q0796"
+},
+{
+"surface": "acetami",
+"truth": "acetaminophen",
+"form": "abbreviation",
+"inLex": true,
+"n": 12,
+"qid": "Q0797"
+},
+{
+"surface": "sertraline",
+"truth": "sertraline",
+"form": "canonical",
+"inLex": true,
+"n": 163,
+"qid": "Q0798"
+},
+{
+"surface": "diflucan",
+"truth": "fluconazole",
+"form": "brand_synonym",
+"inLex": true,
+"n": 5,
+"qid": "Q0799"
+},
+{
+"surface": "lamottrigine",
+"truth": "lamotrigine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0800"
+},
+{
+"surface": "rolapitant",
+"truth": "rolapitant",
+"form": "heldout_ingredient",
+"inLex": false,
+"n": 10,
+"qid": "Q0801"
+},
+{
+"surface": "lisinop",
+"truth": "lisinopril",
+"form": "abbreviation",
+"inLex": true,
+"n": 26,
+"qid": "Q0802"
+},
+{
+"surface": "allopurinod",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0803"
+},
+{
+"surface": "allopurminol",
+"truth": "allopurinol",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0804"
+},
+{
+"surface": "enzalutamihe",
+"truth": "enzalutamide",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0805"
+},
+{
+"surface": "보리코나졸",
+"truth": "voriconazole",
+"form": "korean",
+"inLex": true,
+"n": 8,
+"qid": "Q0806"
+},
+{
+"surface": "sertralixe",
+"truth": "sertraline",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0807"
+},
+{
+"surface": "ritoanvir",
+"truth": "ritonavir",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0808"
+},
+{
+"surface": "pantorazole",
+"truth": "pantoprazole",
+"form": "typo",
+"inLex": true,
+"n": 4,
+"qid": "Q0809"
+},
+{
+"surface": "uloxetine",
+"truth": "duloxetine",
+"form": "typo",
+"inLex": true,
+"n": 1,
+"qid": "Q0810"
+},
+{
+"surface": "levetira",
+"truth": "levetiracetam",
+"form": "abbreviation",
+"inLex": true,
+"n": 11,
+"qid": "Q0811"
+},
+{
+"surface": "quinid",
+"truth": "quinidine",
+"form": "abbreviation",
+"inLex": true,
+"n": 13,
+"qid": "Q0812"
+},
+{
+"surface": "프레드니솔론",
+"truth": "prednisolone",
+"form": "korean",
+"inLex": true,
+"n": 14,
+"qid": "Q0813"
+}
+]

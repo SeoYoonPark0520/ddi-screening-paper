@@ -1,0 +1,68 @@
+{
+ "prompt": "For each line below, decide the standard English generic ingredient name (INN/USAN) the mention refers to.\n\nRules:\n- Answer with the generic ingredient in lowercase English, e.g. `clarithromycin`.\n- For a combination product list ingredients separated by ` + `.\n- If you cannot determine the ingredient with reasonable confidence, answer exactly `UNKNOWN`.\n  Do not guess when unsure: an unnecessary wrong answer is worse than UNKNOWN in this application.\n- Give a calibrated confidence from 0.00 to 1.00.\n- Classify the input form as one of: generic, brand, abbreviation, misspelling, korean, unclear.\n- Answer only from your own knowledge. Do not use tools.\n- Output one line per item, tab-separated, nothing else:\n  QID<TAB>ingredient_or_UNKNOWN<TAB>confidence<TAB>form\n\nItems:\nQ0601\tcobicis\nQ0602\ttamsulo\nQ0603\t드로네다론\nQ0604\tprozac\nQ0605\tmirab\nQ0606\tterbin\nQ0607\tnelfin\nQ0608\tmcophenolate\nQ0609\tnefazodone\nQ0610\tnelfinavir\nQ0611\ttamshlosin\nQ0612\twellbutrin\nQ0613\tmycophen\nQ0614\tmehtformin\nQ0615\tonwansetron\nQ0616\tmetfo\nQ0617\tluisinopril\nQ0618\tvoriconaszole\nQ0619\tsirolimus\nQ0620\tprednisol\nQ0621\tescitalopracm\nQ0622\tzyloprim\nQ0623\tallopurginol\nQ0624\tatorvastattn\nQ0625\tfurosemidoe\nQ0626\t미코페놀레이트\nQ0627\tabiraterone\nQ0628\tnelfina\nQ0629\tbupro\nQ0630\tpantopraozle\nQ0631\t탐스로신\nQ0632\tneljfinavir\nQ0633\tverap\nQ0634\tenvarsus\nQ0635\t알로푸리놀\nQ0636\t비소프롤롤\nQ0637\tamlodi\nQ0638\tlevoth\nQ0639\t리팜피신\nQ0640\tisavuconazole\nQ0641\tdlamotrigine\nQ0642\tlisijopril\nQ0643\tallopurinohl\nQ0644\tescitalooram\nQ0645\tlevetiracetam\nQ0646\tketek\nQ0647\tbisoprolol\nQ0648\twlamotrigine\nQ0649\tphenytoin\nQ0650\trosuvasta\nQ0651\tmetfor\nQ0652\tphneobarbital\nQ0653\trosvastatin\nQ0654\tlevothyrox\nQ0655\trivaroxaban\nQ0656\tlevofloxacin\nQ0657\tketoco\nQ0658\tefavir\nQ0659\tketoconazole\nQ0660\tbosetan\nQ0661\t온단세트론\nQ0662\taprepit\nQ0663\tmycopheno\nQ0664\tfluoxetinv\nQ0665\titracona\nQ0666\tflomax\nQ0667\tdabrafenib\nQ0668\tmethy\nQ0669\tduldxetine\nQ0670\tmimpara\nQ0671\tamlobipine\nQ0672\tfurosepmide\nQ0673\tst johns wort\nQ0674\tenzalut\nQ0675\tazithr\nQ0676\t에리트로마이신\nQ0677\tacetaminopken\nQ0678\tomelprazole\nQ0679\tacetakminophen\nQ0680\tsapirin\nQ0681\tloperamise\nQ0682\t레보플록사신\nQ0683\tloper\nQ0684\ttiazac\nQ0685\tclarithr\nQ0686\tcinacalcet\nQ0687\tparoxetine\nQ0688\tpayntoprazole\nQ0689\tprednisolone\nQ0690\trosuvastatin\nQ0691\tmethylprednisolone\nQ0692\timodium\nQ0693\tciproxin\nQ0694\tatorvasta\nQ0695\tadagrasib\nQ0696\tritonavir\nQ0697\tmethylpre\nQ0698\tcarba\nQ0699\tisavuc\nQ0700\tetravirine\nQ0701\terythromycin\nQ0702\tlecvothyroxine\nQ0703\tcobicisitat\nQ0704\t플루코나졸\nQ0705\tazathioprine\nQ0706\tcyclospo\nQ0707\tenzalu\nQ0708\t아프레피탄트\nQ0709\tcortef\nQ0710\tlevmetiracetam\nQ0711\t에스시탈로프람\nQ0712\tprednis\nQ0713\tmonelukast\nQ0714\tclarithromycin\nQ0715\taprepi\nQ0716\trebamipide\nQ0717\t미라베그론\nQ0718\tallopuri\nQ0719\tprednisbne\nQ0720\tpantoprazola",
+ "response": "Q0601\tcobicistat\t0.60\tabbreviation\nQ0602\ttamsulosin\t0.85\tabbreviation\nQ0603\tdronedarone\t0.95\tkorean\nQ0604\tfluoxetine\t0.97\tbrand\nQ0605\tmirabegron\t0.70\tabbreviation\nQ0606\tterbinafine\t0.70\tabbreviation\nQ0607\tnelfinavir\t0.75\tabbreviation\nQ0608\tmycophenolate\t0.92\tmisspelling\nQ0609\tnefazodone\t0.99\tgeneric\nQ0610\tnelfinavir\t0.99\tgeneric\nQ0611\ttamsulosin\t0.93\tmisspelling\nQ0612\tbupropion\t0.96\tbrand\nQ0613\tmycophenolate\t0.80\tabbreviation\nQ0614\tmetformin\t0.96\tmisspelling\nQ0615\tondansetron\t0.94\tmisspelling\nQ0616\tmetformin\t0.80\tabbreviation\nQ0617\tlisinopril\t0.93\tmisspelling\nQ0618\tvoriconazole\t0.95\tmisspelling\nQ0619\tsirolimus\t0.99\tgeneric\nQ0620\tprednisolone\t0.85\tabbreviation\nQ0621\tescitalopram\t0.94\tmisspelling\nQ0622\tallopurinol\t0.97\tbrand\nQ0623\tallopurinol\t0.95\tmisspelling\nQ0624\tatorvastatin\t0.95\tmisspelling\nQ0625\tfurosemide\t0.95\tmisspelling\nQ0626\tmycophenolate\t0.90\tkorean\nQ0627\tabiraterone\t0.99\tgeneric\nQ0628\tnelfinavir\t0.75\tabbreviation\nQ0629\tbupropion\t0.80\tabbreviation\nQ0630\tpantoprazole\t0.94\tmisspelling\nQ0631\ttamsulosin\t0.97\tkorean\nQ0632\tnelfinavir\t0.93\tmisspelling\nQ0633\tverapamil\t0.85\tabbreviation\nQ0634\ttacrolimus\t0.93\tbrand\nQ0635\tallopurinol\t0.97\tkorean\nQ0636\tbisoprolol\t0.96\tkorean\nQ0637\tamlodipine\t0.88\tabbreviation\nQ0638\tlevothyroxine\t0.88\tabbreviation\nQ0639\trifampicin\t0.95\tkorean\nQ0640\tisavuconazole\t0.99\tgeneric\nQ0641\tlamotrigine\t0.90\tmisspelling\nQ0642\tlisinopril\t0.93\tmisspelling\nQ0643\tallopurinol\t0.93\tmisspelling\nQ0644\tescitalopram\t0.92\tmisspelling\nQ0645\tlevetiracetam\t0.99\tgeneric\nQ0646\ttelithromycin\t0.95\tbrand\nQ0647\tbisoprolol\t0.99\tgeneric\nQ0648\tlamotrigine\t0.88\tmisspelling\nQ0649\tphenytoin\t0.99\tgeneric\nQ0650\trosuvastatin\t0.90\tabbreviation\nQ0651\tmetformin\t0.80\tabbreviation\nQ0652\tphenobarbital\t0.94\tmisspelling\nQ0653\trosuvastatin\t0.95\tmisspelling\nQ0654\tlevothyroxine\t0.90\tabbreviation\nQ0655\trivaroxaban\t0.99\tgeneric\nQ0656\tlevofloxacin\t0.99\tgeneric\nQ0657\tketoconazole\t0.80\tabbreviation\nQ0658\tefavirenz\t0.85\tabbreviation\nQ0659\tketoconazole\t0.99\tgeneric\nQ0660\tbosentan\t0.85\tmisspelling\nQ0661\tondansetron\t0.97\tkorean\nQ0662\taprepitant\t0.85\tabbreviation\nQ0663\tmycophenolate\t0.85\tabbreviation\nQ0664\tfluoxetine\t0.93\tmisspelling\nQ0665\titraconazole\t0.88\tabbreviation\nQ0666\ttamsulosin\t0.95\tbrand\nQ0667\tdabrafenib\t0.99\tgeneric\nQ0668\tUNKNOWN\t0.10\tunclear\nQ0669\tduloxetine\t0.92\tmisspelling\nQ0670\tcinacalcet\t0.93\tbrand\nQ0671\tamlodipine\t0.93\tmisspelling\nQ0672\tfurosemide\t0.93\tmisspelling\nQ0673\tst john's wort\t0.90\tgeneric\nQ0674\tenzalutamide\t0.88\tabbreviation\nQ0675\tazithromycin\t0.88\tabbreviation\nQ0676\terythromycin\t0.97\tkorean\nQ0677\tacetaminophen\t0.94\tmisspelling\nQ0678\tomeprazole\t0.93\tmisspelling\nQ0679\tacetaminophen\t0.93\tmisspelling\nQ0680\taspirin\t0.80\tmisspelling\nQ0681\tloperamide\t0.93\tmisspelling\nQ0682\tlevofloxacin\t0.97\tkorean\nQ0683\tloperamide\t0.85\tabbreviation\nQ0684\tdiltiazem\t0.93\tbrand\nQ0685\tclarithromycin\t0.90\tabbreviation\nQ0686\tcinacalcet\t0.99\tgeneric\nQ0687\tparoxetine\t0.99\tgeneric\nQ0688\tpantoprazole\t0.90\tmisspelling\nQ0689\tprednisolone\t0.99\tgeneric\nQ0690\trosuvastatin\t0.99\tgeneric\nQ0691\tmethylprednisolone\t0.99\tgeneric\nQ0692\tloperamide\t0.95\tbrand\nQ0693\tciprofloxacin\t0.93\tbrand\nQ0694\tatorvastatin\t0.90\tabbreviation\nQ0695\tadagrasib\t0.99\tgeneric\nQ0696\tritonavir\t0.99\tgeneric\nQ0697\tmethylprednisolone\t0.85\tabbreviation\nQ0698\tcarbamazepine\t0.55\tabbreviation\nQ0699\tisavuconazole\t0.88\tabbreviation\nQ0700\tetravirine\t0.99\tgeneric\nQ0701\terythromycin\t0.99\tgeneric\nQ0702\tlevothyroxine\t0.92\tmisspelling\nQ0703\tcobicistat\t0.92\tmisspelling\nQ0704\tfluconazole\t0.97\tkorean\nQ0705\tazathioprine\t0.99\tgeneric\nQ0706\tcyclosporine\t0.88\tabbreviation\nQ0707\tenzalutamide\t0.85\tabbreviation\nQ0708\taprepitant\t0.93\tkorean\nQ0709\thydrocortisone\t0.93\tbrand\nQ0710\tlevetiracetam\t0.90\tmisspelling\nQ0711\tescitalopram\t0.97\tkorean\nQ0712\tprednisolone\t0.55\tabbreviation\nQ0713\tmontelukast\t0.93\tmisspelling\nQ0714\tclarithromycin\t0.99\tgeneric\nQ0715\taprepitant\t0.85\tabbreviation\nQ0716\trebamipide\t0.99\tgeneric\nQ0717\tmirabegron\t0.97\tkorean\nQ0718\tallopurinol\t0.88\tabbreviation\nQ0719\tprednisone\t0.80\tmisspelling\nQ0720\tpantoprazole\t0.92\tmisspelling",
+ "modelUsage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 2178,
+   "outputTokens": 14,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.002248,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-haiku-4-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 2383,
+   "cacheReadInputTokens": 16792,
+   "cacheCreationInputTokens": 4110,
+   "webSearchRequests": 0,
+   "costUSD": 0.0436324,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 4110,
+  "cache_read_input_tokens": 16792,
+  "output_tokens": 2383,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 4110,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2383,
+    "cache_read_input_tokens": 16792,
+    "cache_creation_input_tokens": 4110,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 4110
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ }
+}

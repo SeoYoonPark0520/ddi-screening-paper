@@ -1,0 +1,72 @@
+{
+ "backend": "Claude Code CLI (claude -p, tools disabled, max-turns 1)",
+ "cli_version": "2.1.292 (Claude Code)",
+ "requested_model": "claude-sonnet-5-5",
+ "batch_size": 120,
+ "runs": 3,
+ "eval_file": "llm_adv.txt",
+ "n_items": 70,
+ "system_prompt": "You are the drug-name normalization component of a medication screening system. You answer only from your own knowledge, never use tools, and output nothing but the requested tab-separated lines.",
+ "prompt_template": "For each line below, decide the standard English generic ingredient name (INN/USAN) the mention refers to.\n\nRules:\n- Answer with the generic ingredient in lowercase English, e.g. `clarithromycin`.\n- For a combination product list ingredients separated by ` + `.\n- If you cannot determine the ingredient with reasonable confidence, answer exactly `UNKNOWN`.\n  Do not guess when unsure: an unnecessary wrong answer is worse than UNKNOWN in this application.\n- Give a calibrated confidence from 0.00 to 1.00.\n- Classify the input form as one of: generic, brand, abbreviation, misspelling, korean, unclear.\n- Answer only from your own knowledge. Do not use tools.\n- Output one line per item, tab-separated, nothing else:\n  QID<TAB>ingredient_or_UNKNOWN<TAB>confidence<TAB>form\n\nItems:\n{items}",
+ "temperature": "CLI default (not exposed)",
+ "started_utc": "2026-10-25T14:06:57Z",
+ "reported_model": {
+  "key": "claude-sonnet-5-5",
+  "canonicalModel": "claude-sonnet-5-5",
+  "provider": "firstParty"
+ },
+ "api_usage": [
+  {
+   "run": 1,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 2234,
+   "cache_read": 17950,
+   "out": 1309,
+   "cost_usd": 0.027332000000000002,
+   "duration_api_ms": 9582,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 2,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 3391,
+   "cache_read": 16792,
+   "out": 1719,
+   "cost_usd": 0.03581840000000001,
+   "duration_api_ms": 14202,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  },
+  {
+   "run": 3,
+   "batch_start": 0,
+   "in": 2,
+   "cache_create": 3393,
+   "cache_read": 16792,
+   "out": 1697,
+   "cost_usd": 0.0356064,
+   "duration_api_ms": 13832,
+   "model": {
+    "key": "claude-sonnet-5-5",
+    "canonicalModel": "claude-sonnet-5-5",
+    "provider": "firstParty"
+   }
+  }
+ ],
+ "run_agreement": {
+  "n_common": 70,
+  "identical_across_runs": 55,
+  "percent": 78.57
+ },
+ "finished_utc": "2026-10-25T14:07:40Z",
+ "total_cost_usd": 0.0988
+}

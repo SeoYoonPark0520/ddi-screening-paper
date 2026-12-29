@@ -1,0 +1,68 @@
+{
+ "prompt": "For each line below, decide the standard English generic ingredient name (INN/USAN) the mention refers to.\n\nRules:\n- Answer with the generic ingredient in lowercase English, e.g. `clarithromycin`.\n- For a combination product list ingredients separated by ` + `.\n- If you cannot determine the ingredient with reasonable confidence, answer exactly `UNKNOWN`.\n  Do not guess when unsure: an unnecessary wrong answer is worse than UNKNOWN in this application.\n- Give a calibrated confidence from 0.00 to 1.00.\n- Classify the input form as one of: generic, brand, abbreviation, misspelling, korean, unclear.\n- Answer only from your own knowledge. Do not use tools.\n- Output one line per item, tab-separated, nothing else:\n  QID<TAB>ingredient_or_UNKNOWN<TAB>confidence<TAB>form\n\nItems:\nA001\t레바넥스\nA002\tfluo\nA003\tzoltrexamib\nA004\t타이레놀이알\nA005\ttacrolizumab\nA006\tvincristin\nA007\t알비스\nA008\tceftriaxime\nA009\tcyclo\nA010\tglyburid\nA011\tmyco\nA012\tamlodipril\nA013\tcefazoline\nA014\tvinblastin\nA015\t놀텍\nA016\tpranolizumab\nA017\tglipizid\nA018\tcarbo\nA019\tclarithrozole\nA020\tnimodipin\nA021\tpredni\nA022\tmetho\nA023\tdexa\nA024\tprost\nA025\t스티렌\nA026\tclarith\nA027\tamlo\nA028\tlosar\nA029\ttacro\nA030\tsulfa\nA031\twarfarixime\nA032\tnifedipin\nA033\t자이데나\nA034\tpregabatinib\nA035\tketanoprazole\nA036\tclonazepan\nA037\t훼스탈\nA038\tprednison\nA039\tpheno\nA040\t란투스\nA041\t카나브\nA042\t케이캡\nA043\tdoxorubicn\nA044\t베아제\nA045\t아모잘탄\nA046\tmontelurubin\nA047\tmesalanolol\nA048\terythro\nA049\tdaunorubicn\nA050\thydralaxine\nA051\tazith\nA052\thydroxyzene\nA053\tesoprazoline\nA054\ttelmisarpine\nA055\thydro\nA056\tchlor\nA057\toxacitinib\nA058\tcefaroxetine\nA059\tsertranidine\nA060\trifam\nA061\tclobazan\nA062\tvandrostatin\nA063\tlevo\nA064\t아스트릭스\nA065\tdexaprofen\nA066\trosuvamycin\nA067\tfluvorexate\nA068\t가스모틴\nA069\tlevofloxamide\nA070\t리피토",
+ "response": "A001\tlevodropropizine\t0.30\tkorean\nA002\tUNKNOWN\t0.10\tunclear\nA003\tUNKNOWN\t0.02\tunclear\nA004\tacetaminophen\t0.93\tkorean\nA005\tUNKNOWN\t0.02\tunclear\nA006\tvincristine\t0.93\tmisspelling\nA007\trebamipide + bismuth subcitrate + ... \t0.00\tkorean\nA008\tUNKNOWN\t0.15\tmisspelling\nA009\tUNKNOWN\t0.10\tunclear\nA010\tglyburide\t0.93\tmisspelling\nA011\tUNKNOWN\t0.10\tunclear\nA012\tUNKNOWN\t0.05\tunclear\nA013\tcefazolin\t0.92\tmisspelling\nA014\tvinblastine\t0.93\tmisspelling\nA015\tilaprazole\t0.90\tkorean\nA016\tUNKNOWN\t0.02\tunclear\nA017\tglipizide\t0.93\tmisspelling\nA018\tUNKNOWN\t0.10\tunclear\nA019\tUNKNOWN\t0.03\tunclear\nA020\tnimodipine\t0.93\tmisspelling\nA021\tUNKNOWN\t0.15\tunclear\nA022\tUNKNOWN\t0.10\tunclear\nA023\tUNKNOWN\t0.15\tunclear\nA024\tUNKNOWN\t0.10\tunclear\nA025\teupatilin\t0.85\tkorean\nA026\tUNKNOWN\t0.25\tunclear\nA027\tUNKNOWN\t0.25\tunclear\nA028\tUNKNOWN\t0.25\tunclear\nA029\tUNKNOWN\t0.25\tunclear\nA030\tUNKNOWN\t0.10\tunclear\nA031\tUNKNOWN\t0.03\tunclear\nA032\tnifedipine\t0.93\tmisspelling\nA033\tudenafil\t0.92\tkorean\nA034\tUNKNOWN\t0.05\tunclear\nA035\tUNKNOWN\t0.03\tunclear\nA036\tclonazepam\t0.85\tmisspelling\nA037\tpancreatin + hemicellulase + ... \t0.00\tkorean\nA038\tprednisone\t0.92\tmisspelling\nA039\tUNKNOWN\t0.10\tunclear\nA040\tinsulin glargine\t0.93\tkorean\nA041\tfimasartan\t0.93\tkorean\nA042\ttegoprazan\t0.93\tkorean\nA043\tdoxorubicin\t0.93\tmisspelling\nA044\tUNKNOWN\t0.20\tkorean\nA045\tamlodipine + losartan\t0.93\tkorean\nA046\tUNKNOWN\t0.03\tunclear\nA047\tUNKNOWN\t0.03\tunclear\nA048\tUNKNOWN\t0.15\tunclear\nA049\tdaunorubicin\t0.93\tmisspelling\nA050\thydralazine\t0.88\tmisspelling\nA051\tUNKNOWN\t0.25\tunclear\nA052\thydroxyzine\t0.85\tmisspelling\nA053\tUNKNOWN\t0.05\tunclear\nA054\ttelmisartan\t0.80\tmisspelling\nA055\tUNKNOWN\t0.10\tunclear\nA056\tUNKNOWN\t0.10\tunclear\nA057\tUNKNOWN\t0.03\tunclear\nA058\tUNKNOWN\t0.03\tunclear\nA059\tUNKNOWN\t0.10\tunclear\nA060\tUNKNOWN\t0.25\tunclear\nA061\tclobazam\t0.85\tmisspelling\nA062\tUNKNOWN\t0.03\tunclear\nA063\tUNKNOWN\t0.15\tunclear\nA064\tUNKNOWN\t0.15\tkorean\nA065\tUNKNOWN\t0.10\tunclear\nA066\tUNKNOWN\t0.03\tunclear\nA067\tUNKNOWN\t0.10\tunclear\nA068\tmosapride\t0.92\tkorean\nA069\tUNKNOWN\t0.10\tmisspelling\nA070\tatorvastatin\t0.93\tkorean",
+ "modelUsage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 1642,
+   "outputTokens": 14,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.001712,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-haiku-4-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 2,
+   "outputTokens": 1309,
+   "cacheReadInputTokens": 17950,
+   "cacheCreationInputTokens": 2234,
+   "webSearchRequests": 0,
+   "costUSD": 0.02562,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 2234,
+  "cache_read_input_tokens": 17950,
+  "output_tokens": 1309,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 2234,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1309,
+    "cache_read_input_tokens": 17950,
+    "cache_creation_input_tokens": 2234,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2234
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ }
+}

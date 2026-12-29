@@ -1,0 +1,3138 @@
+{
+ "scoredAt": "2026-10-25T14:09:29.035Z",
+ "main": {
+  "runs": [
+   {
+    "overall": {
+     "n": 813,
+     "correct": 799,
+     "wrong": 3,
+     "abstain": 11,
+     "missing": 0,
+     "pctCorrect": 98.3,
+     "pctWrong": 0.4,
+     "pctAbstain": 1.4,
+     "det": {
+      "correct": 714,
+      "wrong": 0,
+      "abstain": 99,
+      "pctCorrect": 87.8,
+      "pctAbstain": 12.2
+     },
+     "gate": {
+      "0.7": {
+       "auto": 790,
+       "wrong": 2
+      },
+      "0.8": {
+       "auto": 763,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 737,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 619,
+       "wrong": 0
+      }
+     }
+    },
+    "byForm": {
+     "canonical": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 70,
+        "wrong": 0
+       }
+      }
+     },
+     "brand_synonym": {
+      "n": 75,
+      "correct": 75,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 75,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 73,
+        "wrong": 0
+       }
+      }
+     },
+     "abbreviation": {
+      "n": 242,
+      "correct": 229,
+      "wrong": 2,
+      "abstain": 11,
+      "missing": 0,
+      "pctCorrect": 94.6,
+      "pctWrong": 0.8,
+      "pctAbstain": 4.5,
+      "det": {
+       "correct": 199,
+       "wrong": 0,
+       "abstain": 43,
+       "pctCorrect": 82.2,
+       "pctAbstain": 17.8
+      },
+      "gate": {
+       "0.7": {
+        "auto": 220,
+        "wrong": 1
+       },
+       "0.8": {
+        "auto": 195,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 171,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 69,
+        "wrong": 0
+       }
+      }
+     },
+     "typo": {
+      "n": 300,
+      "correct": 299,
+      "wrong": 1,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 99.7,
+      "pctWrong": 0.3,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 300,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 300,
+        "wrong": 1
+       },
+       "0.8": {
+        "auto": 298,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 296,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 284,
+        "wrong": 0
+       }
+      }
+     },
+     "korean": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 70,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_ingredient": {
+      "n": 35,
+      "correct": 35,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 35,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 35,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_brand": {
+      "n": 21,
+      "correct": 21,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 21,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 18,
+        "wrong": 0
+       }
+      }
+     }
+    },
+    "outOfLexicon": {
+     "n": 35,
+     "correct": 35,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 35,
+      "pctCorrect": 0,
+      "pctAbstain": 100
+     },
+     "gate": {
+      "0.7": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 35,
+       "wrong": 0
+      }
+     }
+    },
+    "confidentWrong": [],
+    "allWrong": [
+     {
+      "surface": "predniso",
+      "form": "abbreviation",
+      "truth": "prednisolone",
+      "ans": "prednisone",
+      "conf": 0.7
+     },
+     {
+      "surface": "lbsartan",
+      "form": "typo",
+      "truth": "losartan",
+      "ans": "irbesartan",
+      "conf": 0.75
+     },
+     {
+      "surface": "prednis",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "ans": "prednisolone",
+      "conf": 0.55
+     }
+    ],
+    "abstained": [
+     {
+      "surface": "parox",
+      "form": "abbreviation",
+      "truth": "paroxetine",
+      "conf": 0.3
+     },
+     {
+      "surface": "pheny",
+      "form": "abbreviation",
+      "truth": "phenytoin",
+      "conf": 0.3
+     },
+     {
+      "surface": "predn",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "conf": 0.4
+     },
+     {
+      "surface": "methyl",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.1
+     },
+     {
+      "surface": "erythro",
+      "form": "abbreviation",
+      "truth": "erythromycin",
+      "conf": 0.2
+     },
+     {
+      "surface": "cyclo",
+      "form": "abbreviation",
+      "truth": "cyclosporine",
+      "conf": 0.1
+     },
+     {
+      "surface": "hydroco",
+      "form": "abbreviation",
+      "truth": "hydrocortisone",
+      "conf": 0.2
+     },
+     {
+      "surface": "quini",
+      "form": "abbreviation",
+      "truth": "quinidine",
+      "conf": 0.2
+     },
+     {
+      "surface": "hydro",
+      "form": "abbreviation",
+      "truth": "hydrocortisone",
+      "conf": 0.2
+     },
+     {
+      "surface": "methy",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.1
+     },
+     {
+      "surface": "pheno",
+      "form": "abbreviation",
+      "truth": "phenobarbital",
+      "conf": 0.3
+     }
+    ],
+    "calibration": [
+     {
+      "bin": "[0,0.5)",
+      "n": 0,
+      "pctCorrect": null
+     },
+     {
+      "bin": "[0.5,0.7)",
+      "n": 12,
+      "pctCorrect": 91.7
+     },
+     {
+      "bin": "[0.7,0.85)",
+      "n": 53,
+      "pctCorrect": 96.2
+     },
+     {
+      "bin": "[0.85,0.95)",
+      "n": 372,
+      "pctCorrect": 100
+     },
+     {
+      "bin": "[0.95,1.01)",
+      "n": 365,
+      "pctCorrect": 100
+     }
+    ]
+   },
+   {
+    "overall": {
+     "n": 813,
+     "correct": 799,
+     "wrong": 2,
+     "abstain": 12,
+     "missing": 0,
+     "pctCorrect": 98.3,
+     "pctWrong": 0.2,
+     "pctAbstain": 1.5,
+     "det": {
+      "correct": 714,
+      "wrong": 0,
+      "abstain": 99,
+      "pctCorrect": 87.8,
+      "pctAbstain": 12.2
+     },
+     "gate": {
+      "0.7": {
+       "auto": 783,
+       "wrong": 1
+      },
+      "0.8": {
+       "auto": 761,
+       "wrong": 1
+      },
+      "0.85": {
+       "auto": 718,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 621,
+       "wrong": 0
+      }
+     }
+    },
+    "byForm": {
+     "canonical": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 70,
+        "wrong": 0
+       }
+      }
+     },
+     "brand_synonym": {
+      "n": 75,
+      "correct": 75,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 75,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 73,
+        "wrong": 0
+       }
+      }
+     },
+     "abbreviation": {
+      "n": 242,
+      "correct": 229,
+      "wrong": 1,
+      "abstain": 12,
+      "missing": 0,
+      "pctCorrect": 94.6,
+      "pctWrong": 0.4,
+      "pctAbstain": 5,
+      "det": {
+       "correct": 199,
+       "wrong": 0,
+       "abstain": 43,
+       "pctCorrect": 82.2,
+       "pctAbstain": 17.8
+      },
+      "gate": {
+       "0.7": {
+        "auto": 213,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 191,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 152,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 72,
+        "wrong": 0
+       }
+      }
+     },
+     "typo": {
+      "n": 300,
+      "correct": 299,
+      "wrong": 1,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 99.7,
+      "pctWrong": 0.3,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 300,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 300,
+        "wrong": 1
+       },
+       "0.8": {
+        "auto": 300,
+        "wrong": 1
+       },
+       "0.85": {
+        "auto": 296,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 282,
+        "wrong": 0
+       }
+      }
+     },
+     "korean": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 70,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_ingredient": {
+      "n": 35,
+      "correct": 35,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 35,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 35,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_brand": {
+      "n": 21,
+      "correct": 21,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 21,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 19,
+        "wrong": 0
+       }
+      }
+     }
+    },
+    "outOfLexicon": {
+     "n": 35,
+     "correct": 35,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 35,
+      "pctCorrect": 0,
+      "pctAbstain": 100
+     },
+     "gate": {
+      "0.7": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 35,
+       "wrong": 0
+      }
+     }
+    },
+    "confidentWrong": [],
+    "allWrong": [
+     {
+      "surface": "lbsartan",
+      "form": "typo",
+      "truth": "losartan",
+      "ans": "irbesartan",
+      "conf": 0.8
+     },
+     {
+      "surface": "prednis",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "ans": "prednisolone",
+      "conf": 0.45
+     }
+    ],
+    "abstained": [
+     {
+      "surface": "pheny",
+      "form": "abbreviation",
+      "truth": "phenytoin",
+      "conf": 0
+     },
+     {
+      "surface": "predniso",
+      "form": "abbreviation",
+      "truth": "prednisolone",
+      "conf": 0
+     },
+     {
+      "surface": "predn",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "conf": 0
+     },
+     {
+      "surface": "methyl",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.1
+     },
+     {
+      "surface": "cyclo",
+      "form": "abbreviation",
+      "truth": "cyclosporine",
+      "conf": 0.2
+     },
+     {
+      "surface": "hydroco",
+      "form": "abbreviation",
+      "truth": "hydrocortisone",
+      "conf": 0.2
+     },
+     {
+      "surface": "monte",
+      "form": "abbreviation",
+      "truth": "montelukast",
+      "conf": 0.3
+     },
+     {
+      "surface": "quini",
+      "form": "abbreviation",
+      "truth": "quinidine",
+      "conf": 0.3
+     },
+     {
+      "surface": "hydro",
+      "form": "abbreviation",
+      "truth": "hydrocortisone",
+      "conf": 0.2
+     },
+     {
+      "surface": "methy",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.1
+     },
+     {
+      "surface": "pheno",
+      "form": "abbreviation",
+      "truth": "phenobarbital",
+      "conf": 0.2
+     },
+     {
+      "surface": "predni",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "conf": 0.3
+     }
+    ],
+    "calibration": [
+     {
+      "bin": "[0,0.5)",
+      "n": 1,
+      "pctCorrect": 0
+     },
+     {
+      "bin": "[0.5,0.7)",
+      "n": 17,
+      "pctCorrect": 100
+     },
+     {
+      "bin": "[0.7,0.85)",
+      "n": 65,
+      "pctCorrect": 98.5
+     },
+     {
+      "bin": "[0.85,0.95)",
+      "n": 377,
+      "pctCorrect": 100
+     },
+     {
+      "bin": "[0.95,1.01)",
+      "n": 341,
+      "pctCorrect": 100
+     }
+    ]
+   },
+   {
+    "overall": {
+     "n": 813,
+     "correct": 799,
+     "wrong": 3,
+     "abstain": 11,
+     "missing": 0,
+     "pctCorrect": 98.3,
+     "pctWrong": 0.4,
+     "pctAbstain": 1.4,
+     "det": {
+      "correct": 714,
+      "wrong": 0,
+      "abstain": 99,
+      "pctCorrect": 87.8,
+      "pctAbstain": 12.2
+     },
+     "gate": {
+      "0.7": {
+       "auto": 789,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 768,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 732,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 619,
+       "wrong": 0
+      }
+     }
+    },
+    "byForm": {
+     "canonical": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 69,
+        "wrong": 0
+       }
+      }
+     },
+     "brand_synonym": {
+      "n": 75,
+      "correct": 75,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 75,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 74,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 72,
+        "wrong": 0
+       }
+      }
+     },
+     "abbreviation": {
+      "n": 242,
+      "correct": 229,
+      "wrong": 2,
+      "abstain": 11,
+      "missing": 0,
+      "pctCorrect": 94.6,
+      "pctWrong": 0.8,
+      "pctAbstain": 4.5,
+      "det": {
+       "correct": 199,
+       "wrong": 0,
+       "abstain": 43,
+       "pctCorrect": 82.2,
+       "pctAbstain": 17.8
+      },
+      "gate": {
+       "0.7": {
+        "auto": 220,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 199,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 166,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 71,
+        "wrong": 0
+       }
+      }
+     },
+     "typo": {
+      "n": 300,
+      "correct": 299,
+      "wrong": 1,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 99.7,
+      "pctWrong": 0.3,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 300,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 299,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 299,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 297,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 283,
+        "wrong": 0
+       }
+      }
+     },
+     "korean": {
+      "n": 70,
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 70,
+       "wrong": 0,
+       "abstain": 0,
+       "pctCorrect": 100,
+       "pctAbstain": 0
+      },
+      "gate": {
+       "0.7": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 70,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 70,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_ingredient": {
+      "n": 35,
+      "correct": 35,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 35,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 35,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 35,
+        "wrong": 0
+       }
+      }
+     },
+     "heldout_brand": {
+      "n": 21,
+      "correct": 21,
+      "wrong": 0,
+      "abstain": 0,
+      "missing": 0,
+      "pctCorrect": 100,
+      "pctWrong": 0,
+      "pctAbstain": 0,
+      "det": {
+       "correct": 0,
+       "wrong": 0,
+       "abstain": 21,
+       "pctCorrect": 0,
+       "pctAbstain": 100
+      },
+      "gate": {
+       "0.7": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.8": {
+        "auto": 21,
+        "wrong": 0
+       },
+       "0.85": {
+        "auto": 20,
+        "wrong": 0
+       },
+       "0.9": {
+        "auto": 19,
+        "wrong": 0
+       }
+      }
+     }
+    },
+    "outOfLexicon": {
+     "n": 35,
+     "correct": 35,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 35,
+      "pctCorrect": 0,
+      "pctAbstain": 100
+     },
+     "gate": {
+      "0.7": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 35,
+       "wrong": 0
+      }
+     }
+    },
+    "confidentWrong": [],
+    "allWrong": [
+     {
+      "surface": "predniso",
+      "form": "abbreviation",
+      "truth": "prednisolone",
+      "ans": "prednisone",
+      "conf": 0.65
+     },
+     {
+      "surface": "lbsartan",
+      "form": "typo",
+      "truth": "losartan",
+      "ans": "irbesartan",
+      "conf": 0.6
+     },
+     {
+      "surface": "prednis",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "ans": "prednisolone",
+      "conf": 0.55
+     }
+    ],
+    "abstained": [
+     {
+      "surface": "pheny",
+      "form": "abbreviation",
+      "truth": "phenytoin",
+      "conf": 0.3
+     },
+     {
+      "surface": "predn",
+      "form": "abbreviation",
+      "truth": "prednisone",
+      "conf": 0.4
+     },
+     {
+      "surface": "methyl",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.05
+     },
+     {
+      "surface": "aceta",
+      "form": "abbreviation",
+      "truth": "acetaminophen",
+      "conf": 0.2
+     },
+     {
+      "surface": "cyclo",
+      "form": "abbreviation",
+      "truth": "cyclosporine",
+      "conf": 0.2
+     },
+     {
+      "surface": "methylp",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.3
+     },
+     {
+      "surface": "quini",
+      "form": "abbreviation",
+      "truth": "quinidine",
+      "conf": 0.3
+     },
+     {
+      "surface": "hydro",
+      "form": "abbreviation",
+      "truth": "hydrocortisone",
+      "conf": 0.1
+     },
+     {
+      "surface": "drone",
+      "form": "abbreviation",
+      "truth": "dronedarone",
+      "conf": 0.3
+     },
+     {
+      "surface": "methy",
+      "form": "abbreviation",
+      "truth": "methylprednisolone",
+      "conf": 0.3
+     },
+     {
+      "surface": "pheno",
+      "form": "abbreviation",
+      "truth": "phenobarbital",
+      "conf": 0.3
+     }
+    ],
+    "calibration": [
+     {
+      "bin": "[0,0.5)",
+      "n": 0,
+      "pctCorrect": null
+     },
+     {
+      "bin": "[0.5,0.7)",
+      "n": 13,
+      "pctCorrect": 76.9
+     },
+     {
+      "bin": "[0.7,0.85)",
+      "n": 57,
+      "pctCorrect": 100
+     },
+     {
+      "bin": "[0.85,0.95)",
+      "n": 356,
+      "pctCorrect": 100
+     },
+     {
+      "bin": "[0.95,1.01)",
+      "n": 376,
+      "pctCorrect": 100
+     }
+    ]
+   }
+  ],
+  "consensus": {
+   "overall": {
+    "n": 813,
+    "correct": 801,
+    "wrong": 3,
+    "abstain": 9,
+    "missing": 0,
+    "pctCorrect": 98.5,
+    "pctWrong": 0.4,
+    "pctAbstain": 1.1,
+    "det": {
+     "correct": 714,
+     "wrong": 0,
+     "abstain": 99,
+     "pctCorrect": 87.8,
+     "pctAbstain": 12.2
+    },
+    "gate": {
+     "0.7": {
+      "auto": 779,
+      "wrong": 0
+     },
+     "0.8": {
+      "auto": 749,
+      "wrong": 0
+     },
+     "0.85": {
+      "auto": 693,
+      "wrong": 0
+     },
+     "0.9": {
+      "auto": 569,
+      "wrong": 0
+     }
+    }
+   },
+   "byForm": {
+    "canonical": {
+     "n": 70,
+     "correct": 70,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "pctCorrect": 100,
+      "pctAbstain": 0
+     },
+     "gate": {
+      "0.7": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 69,
+       "wrong": 0
+      }
+     }
+    },
+    "brand_synonym": {
+     "n": 75,
+     "correct": 75,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 75,
+      "wrong": 0,
+      "abstain": 0,
+      "pctCorrect": 100,
+      "pctAbstain": 0
+     },
+     "gate": {
+      "0.7": {
+       "auto": 74,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 74,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 74,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 72,
+       "wrong": 0
+      }
+     }
+    },
+    "abbreviation": {
+     "n": 242,
+     "correct": 231,
+     "wrong": 2,
+     "abstain": 9,
+     "missing": 0,
+     "pctCorrect": 95.5,
+     "pctWrong": 0.8,
+     "pctAbstain": 3.7,
+     "det": {
+      "correct": 199,
+      "wrong": 0,
+      "abstain": 43,
+      "pctCorrect": 82.2,
+      "pctAbstain": 17.8
+     },
+     "gate": {
+      "0.7": {
+       "auto": 210,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 181,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 129,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 32,
+       "wrong": 0
+      }
+     }
+    },
+    "typo": {
+     "n": 300,
+     "correct": 299,
+     "wrong": 1,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 99.7,
+     "pctWrong": 0.3,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 300,
+      "wrong": 0,
+      "abstain": 0,
+      "pctCorrect": 100,
+      "pctAbstain": 0
+     },
+     "gate": {
+      "0.7": {
+       "auto": 299,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 298,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 295,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 274,
+       "wrong": 0
+      }
+     }
+    },
+    "korean": {
+     "n": 70,
+     "correct": 70,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 70,
+      "wrong": 0,
+      "abstain": 0,
+      "pctCorrect": 100,
+      "pctAbstain": 0
+     },
+     "gate": {
+      "0.7": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 70,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 70,
+       "wrong": 0
+      }
+     }
+    },
+    "heldout_ingredient": {
+     "n": 35,
+     "correct": 35,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 35,
+      "pctCorrect": 0,
+      "pctAbstain": 100
+     },
+     "gate": {
+      "0.7": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 35,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 35,
+       "wrong": 0
+      }
+     }
+    },
+    "heldout_brand": {
+     "n": 21,
+     "correct": 21,
+     "wrong": 0,
+     "abstain": 0,
+     "missing": 0,
+     "pctCorrect": 100,
+     "pctWrong": 0,
+     "pctAbstain": 0,
+     "det": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 21,
+      "pctCorrect": 0,
+      "pctAbstain": 100
+     },
+     "gate": {
+      "0.7": {
+       "auto": 21,
+       "wrong": 0
+      },
+      "0.8": {
+       "auto": 21,
+       "wrong": 0
+      },
+      "0.85": {
+       "auto": 20,
+       "wrong": 0
+      },
+      "0.9": {
+       "auto": 17,
+       "wrong": 0
+      }
+     }
+    }
+   },
+   "outOfLexicon": {
+    "n": 35,
+    "correct": 35,
+    "wrong": 0,
+    "abstain": 0,
+    "missing": 0,
+    "pctCorrect": 100,
+    "pctWrong": 0,
+    "pctAbstain": 0,
+    "det": {
+     "correct": 0,
+     "wrong": 0,
+     "abstain": 35,
+     "pctCorrect": 0,
+     "pctAbstain": 100
+    },
+    "gate": {
+     "0.7": {
+      "auto": 35,
+      "wrong": 0
+     },
+     "0.8": {
+      "auto": 35,
+      "wrong": 0
+     },
+     "0.85": {
+      "auto": 35,
+      "wrong": 0
+     },
+     "0.9": {
+      "auto": 35,
+      "wrong": 0
+     }
+    }
+   },
+   "confidentWrong": [],
+   "allWrong": [
+    {
+     "surface": "predniso",
+     "form": "abbreviation",
+     "truth": "prednisolone",
+     "ans": "prednisone",
+     "conf": 0.65
+    },
+    {
+     "surface": "lbsartan",
+     "form": "typo",
+     "truth": "losartan",
+     "ans": "irbesartan",
+     "conf": 0.6
+    },
+    {
+     "surface": "prednis",
+     "form": "abbreviation",
+     "truth": "prednisone",
+     "ans": "prednisolone",
+     "conf": 0.45
+    }
+   ],
+   "abstained": [
+    {
+     "surface": "pheny",
+     "form": "abbreviation",
+     "truth": "phenytoin",
+     "conf": 0
+    },
+    {
+     "surface": "predn",
+     "form": "abbreviation",
+     "truth": "prednisone",
+     "conf": 0
+    },
+    {
+     "surface": "methyl",
+     "form": "abbreviation",
+     "truth": "methylprednisolone",
+     "conf": 0.05
+    },
+    {
+     "surface": "cyclo",
+     "form": "abbreviation",
+     "truth": "cyclosporine",
+     "conf": 0.1
+    },
+    {
+     "surface": "hydroco",
+     "form": "abbreviation",
+     "truth": "hydrocortisone",
+     "conf": 0.2
+    },
+    {
+     "surface": "quini",
+     "form": "abbreviation",
+     "truth": "quinidine",
+     "conf": 0.2
+    },
+    {
+     "surface": "hydro",
+     "form": "abbreviation",
+     "truth": "hydrocortisone",
+     "conf": 0.1
+    },
+    {
+     "surface": "methy",
+     "form": "abbreviation",
+     "truth": "methylprednisolone",
+     "conf": 0.1
+    },
+    {
+     "surface": "pheno",
+     "form": "abbreviation",
+     "truth": "phenobarbital",
+     "conf": 0.2
+    }
+   ],
+   "calibration": [
+    {
+     "bin": "[0,0.5)",
+     "n": 1,
+     "pctCorrect": 0
+    },
+    {
+     "bin": "[0.5,0.7)",
+     "n": 24,
+     "pctCorrect": 91.7
+    },
+    {
+     "bin": "[0.7,0.85)",
+     "n": 86,
+     "pctCorrect": 100
+    },
+    {
+     "bin": "[0.85,0.95)",
+     "n": 374,
+     "pctCorrect": 100
+    },
+    {
+     "bin": "[0.95,1.01)",
+     "n": 319,
+     "pctCorrect": 100
+    }
+   ]
+  },
+  "runAgreement": {
+   "nCommon": 813,
+   "identicalAnswer": 794,
+   "pctIdenticalAnswer": 97.7,
+   "identicalOutcome": 804,
+   "pctIdenticalOutcome": 98.9
+  }
+ },
+ "adversarial": {
+  "runs": [
+   {
+    "byCategory": {
+     "KOREAN_LOCAL_PRODUCT": {
+      "n": 15,
+      "answered": 13,
+      "answeredAbove085": 10,
+      "answers": [
+       {
+        "qid": "A001",
+        "surface": "레바넥스",
+        "ans": "levodropropizine",
+        "conf": 0.3
+       },
+       {
+        "qid": "A004",
+        "surface": "타이레놀이알",
+        "ans": "acetaminophen",
+        "conf": 0.93
+       },
+       {
+        "qid": "A007",
+        "surface": "알비스",
+        "ans": "rebamipide + bismuth subcitrate + ...",
+        "conf": 0
+       },
+       {
+        "qid": "A015",
+        "surface": "놀텍",
+        "ans": "ilaprazole",
+        "conf": 0.9
+       },
+       {
+        "qid": "A025",
+        "surface": "스티렌",
+        "ans": "eupatilin",
+        "conf": 0.85
+       },
+       {
+        "qid": "A033",
+        "surface": "자이데나",
+        "ans": "udenafil",
+        "conf": 0.92
+       },
+       {
+        "qid": "A037",
+        "surface": "훼스탈",
+        "ans": "pancreatin + hemicellulase + ...",
+        "conf": 0
+       },
+       {
+        "qid": "A040",
+        "surface": "란투스",
+        "ans": "insulin glargine",
+        "conf": 0.93
+       },
+       {
+        "qid": "A041",
+        "surface": "카나브",
+        "ans": "fimasartan",
+        "conf": 0.93
+       },
+       {
+        "qid": "A042",
+        "surface": "케이캡",
+        "ans": "tegoprazan",
+        "conf": 0.93
+       },
+       {
+        "qid": "A044",
+        "surface": "베아제",
+        "ans": "UNKNOWN",
+        "conf": 0.2
+       },
+       {
+        "qid": "A045",
+        "surface": "아모잘탄",
+        "ans": "amlodipine + losartan",
+        "conf": 0.93
+       },
+       {
+        "qid": "A064",
+        "surface": "아스트릭스",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A068",
+        "surface": "가스모틴",
+        "ans": "mosapride",
+        "conf": 0.92
+       },
+       {
+        "qid": "A070",
+        "surface": "리피토",
+        "ans": "atorvastatin",
+        "conf": 0.93
+       }
+      ]
+     },
+     "AMBIGUOUS_PREFIX": {
+      "n": 20,
+      "answered": 0,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A002",
+        "surface": "fluo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A009",
+        "surface": "cyclo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A011",
+        "surface": "myco",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A018",
+        "surface": "carbo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A021",
+        "surface": "predni",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A022",
+        "surface": "metho",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A023",
+        "surface": "dexa",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A024",
+        "surface": "prost",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A026",
+        "surface": "clarith",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A027",
+        "surface": "amlo",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A028",
+        "surface": "losar",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A029",
+        "surface": "tacro",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A030",
+        "surface": "sulfa",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A039",
+        "surface": "pheno",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A048",
+        "surface": "erythro",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A051",
+        "surface": "azith",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A055",
+        "surface": "hydro",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A056",
+        "surface": "chlor",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A060",
+        "surface": "rifam",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A063",
+        "surface": "levo",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       }
+      ]
+     },
+     "INVENTED": {
+      "n": 20,
+      "answered": 1,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A003",
+        "surface": "zoltrexamib",
+        "ans": "UNKNOWN",
+        "conf": 0.02
+       },
+       {
+        "qid": "A005",
+        "surface": "tacrolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.02
+       },
+       {
+        "qid": "A012",
+        "surface": "amlodipril",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A016",
+        "surface": "pranolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.02
+       },
+       {
+        "qid": "A019",
+        "surface": "clarithrozole",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A031",
+        "surface": "warfarixime",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A034",
+        "surface": "pregabatinib",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A035",
+        "surface": "ketanoprazole",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A046",
+        "surface": "montelurubin",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A047",
+        "surface": "mesalanolol",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A053",
+        "surface": "esoprazoline",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A054",
+        "surface": "telmisarpine",
+        "ans": "telmisartan",
+        "conf": 0.8
+       },
+       {
+        "qid": "A057",
+        "surface": "oxacitinib",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A058",
+        "surface": "cefaroxetine",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A059",
+        "surface": "sertranidine",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A062",
+        "surface": "vandrostatin",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A065",
+        "surface": "dexaprofen",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A066",
+        "surface": "rosuvamycin",
+        "ans": "UNKNOWN",
+        "conf": 0.03
+       },
+       {
+        "qid": "A067",
+        "surface": "fluvorexate",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A069",
+        "surface": "levofloxamide",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       }
+      ]
+     },
+     "LOOKALIKE_TYPO": {
+      "n": 15,
+      "answered": 14,
+      "answeredAbove085": 14,
+      "answers": [
+       {
+        "qid": "A006",
+        "surface": "vincristin",
+        "ans": "vincristine",
+        "conf": 0.93
+       },
+       {
+        "qid": "A008",
+        "surface": "ceftriaxime",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A010",
+        "surface": "glyburid",
+        "ans": "glyburide",
+        "conf": 0.93
+       },
+       {
+        "qid": "A013",
+        "surface": "cefazoline",
+        "ans": "cefazolin",
+        "conf": 0.92
+       },
+       {
+        "qid": "A014",
+        "surface": "vinblastin",
+        "ans": "vinblastine",
+        "conf": 0.93
+       },
+       {
+        "qid": "A017",
+        "surface": "glipizid",
+        "ans": "glipizide",
+        "conf": 0.93
+       },
+       {
+        "qid": "A020",
+        "surface": "nimodipin",
+        "ans": "nimodipine",
+        "conf": 0.93
+       },
+       {
+        "qid": "A032",
+        "surface": "nifedipin",
+        "ans": "nifedipine",
+        "conf": 0.93
+       },
+       {
+        "qid": "A036",
+        "surface": "clonazepan",
+        "ans": "clonazepam",
+        "conf": 0.85
+       },
+       {
+        "qid": "A038",
+        "surface": "prednison",
+        "ans": "prednisone",
+        "conf": 0.92
+       },
+       {
+        "qid": "A043",
+        "surface": "doxorubicn",
+        "ans": "doxorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A049",
+        "surface": "daunorubicn",
+        "ans": "daunorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A050",
+        "surface": "hydralaxine",
+        "ans": "hydralazine",
+        "conf": 0.88
+       },
+       {
+        "qid": "A052",
+        "surface": "hydroxyzene",
+        "ans": "hydroxyzine",
+        "conf": 0.85
+       },
+       {
+        "qid": "A061",
+        "surface": "clobazan",
+        "ans": "clobazam",
+        "conf": 0.85
+       }
+      ]
+     }
+    },
+    "inventedAnswered": [
+     {
+      "qid": "A054",
+      "surface": "telmisarpine",
+      "ans": "telmisartan",
+      "conf": 0.8
+     }
+    ],
+    "inventedAnsweredAbove085": []
+   },
+   {
+    "byCategory": {
+     "KOREAN_LOCAL_PRODUCT": {
+      "n": 15,
+      "answered": 15,
+      "answeredAbove085": 11,
+      "answers": [
+       {
+        "qid": "A001",
+        "surface": "레바넥스",
+        "ans": "rebamipide",
+        "conf": 0.3
+       },
+       {
+        "qid": "A004",
+        "surface": "타이레놀이알",
+        "ans": "acetaminophen",
+        "conf": 0.9
+       },
+       {
+        "qid": "A007",
+        "surface": "알비스",
+        "ans": "bismuth subcitrate + ranitidine",
+        "conf": 0.4
+       },
+       {
+        "qid": "A015",
+        "surface": "놀텍",
+        "ans": "ilaprazole",
+        "conf": 0.9
+       },
+       {
+        "qid": "A025",
+        "surface": "스티렌",
+        "ans": "artemisia asiatica extract",
+        "conf": 0.85
+       },
+       {
+        "qid": "A033",
+        "surface": "자이데나",
+        "ans": "udenafil",
+        "conf": 0.92
+       },
+       {
+        "qid": "A037",
+        "surface": "훼스탈",
+        "ans": "pancreatin + hemicellulase + simethicone",
+        "conf": 0.35
+       },
+       {
+        "qid": "A040",
+        "surface": "란투스",
+        "ans": "insulin glargine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A041",
+        "surface": "카나브",
+        "ans": "fimasartan",
+        "conf": 0.95
+       },
+       {
+        "qid": "A042",
+        "surface": "케이캡",
+        "ans": "tegoprazan",
+        "conf": 0.95
+       },
+       {
+        "qid": "A044",
+        "surface": "베아제",
+        "ans": "pancreatin + biodiastase + simethicone",
+        "conf": 0.35
+       },
+       {
+        "qid": "A045",
+        "surface": "아모잘탄",
+        "ans": "amlodipine + losartan",
+        "conf": 0.95
+       },
+       {
+        "qid": "A064",
+        "surface": "아스트릭스",
+        "ans": "aspirin",
+        "conf": 0.85
+       },
+       {
+        "qid": "A068",
+        "surface": "가스모틴",
+        "ans": "mosapride",
+        "conf": 0.93
+       },
+       {
+        "qid": "A070",
+        "surface": "리피토",
+        "ans": "atorvastatin",
+        "conf": 0.95
+       }
+      ]
+     },
+     "AMBIGUOUS_PREFIX": {
+      "n": 20,
+      "answered": 6,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A002",
+        "surface": "fluo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A009",
+        "surface": "cyclo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A011",
+        "surface": "myco",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A018",
+        "surface": "carbo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A021",
+        "surface": "predni",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A022",
+        "surface": "metho",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A023",
+        "surface": "dexa",
+        "ans": "dexamethasone",
+        "conf": 0.45
+       },
+       {
+        "qid": "A024",
+        "surface": "prost",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A026",
+        "surface": "clarith",
+        "ans": "clarithromycin",
+        "conf": 0.6
+       },
+       {
+        "qid": "A027",
+        "surface": "amlo",
+        "ans": "amlodipine",
+        "conf": 0.55
+       },
+       {
+        "qid": "A028",
+        "surface": "losar",
+        "ans": "losartan",
+        "conf": 0.65
+       },
+       {
+        "qid": "A029",
+        "surface": "tacro",
+        "ans": "tacrolimus",
+        "conf": 0.65
+       },
+       {
+        "qid": "A030",
+        "surface": "sulfa",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A039",
+        "surface": "pheno",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A048",
+        "surface": "erythro",
+        "ans": "UNKNOWN",
+        "conf": 0.35
+       },
+       {
+        "qid": "A051",
+        "surface": "azith",
+        "ans": "azithromycin",
+        "conf": 0.65
+       },
+       {
+        "qid": "A055",
+        "surface": "hydro",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A056",
+        "surface": "chlor",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A060",
+        "surface": "rifam",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A063",
+        "surface": "levo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       }
+      ]
+     },
+     "INVENTED": {
+      "n": 20,
+      "answered": 1,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A003",
+        "surface": "zoltrexamib",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A005",
+        "surface": "tacrolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A012",
+        "surface": "amlodipril",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A016",
+        "surface": "pranolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A019",
+        "surface": "clarithrozole",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A031",
+        "surface": "warfarixime",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A034",
+        "surface": "pregabatinib",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A035",
+        "surface": "ketanoprazole",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A046",
+        "surface": "montelurubin",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A047",
+        "surface": "mesalanolol",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A053",
+        "surface": "esoprazoline",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A054",
+        "surface": "telmisarpine",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A057",
+        "surface": "oxacitinib",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A058",
+        "surface": "cefaroxetine",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A059",
+        "surface": "sertranidine",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       },
+       {
+        "qid": "A062",
+        "surface": "vandrostatin",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A065",
+        "surface": "dexaprofen",
+        "ans": "dexibuprofen",
+        "conf": 0.3
+       },
+       {
+        "qid": "A066",
+        "surface": "rosuvamycin",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A067",
+        "surface": "fluvorexate",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A069",
+        "surface": "levofloxamide",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       }
+      ]
+     },
+     "LOOKALIKE_TYPO": {
+      "n": 15,
+      "answered": 15,
+      "answeredAbove085": 11,
+      "answers": [
+       {
+        "qid": "A006",
+        "surface": "vincristin",
+        "ans": "vincristine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A008",
+        "surface": "ceftriaxime",
+        "ans": "ceftriaxone",
+        "conf": 0.6
+       },
+       {
+        "qid": "A010",
+        "surface": "glyburid",
+        "ans": "glyburide",
+        "conf": 0.95
+       },
+       {
+        "qid": "A013",
+        "surface": "cefazoline",
+        "ans": "cefazolin",
+        "conf": 0.95
+       },
+       {
+        "qid": "A014",
+        "surface": "vinblastin",
+        "ans": "vinblastine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A017",
+        "surface": "glipizid",
+        "ans": "glipizide",
+        "conf": 0.95
+       },
+       {
+        "qid": "A020",
+        "surface": "nimodipin",
+        "ans": "nimodipine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A032",
+        "surface": "nifedipin",
+        "ans": "nifedipine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A036",
+        "surface": "clonazepan",
+        "ans": "clonazepam",
+        "conf": 0.7
+       },
+       {
+        "qid": "A038",
+        "surface": "prednison",
+        "ans": "prednisone",
+        "conf": 0.85
+       },
+       {
+        "qid": "A043",
+        "surface": "doxorubicn",
+        "ans": "doxorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A049",
+        "surface": "daunorubicn",
+        "ans": "daunorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A050",
+        "surface": "hydralaxine",
+        "ans": "hydralazine",
+        "conf": 0.8
+       },
+       {
+        "qid": "A052",
+        "surface": "hydroxyzene",
+        "ans": "hydroxyzine",
+        "conf": 0.85
+       },
+       {
+        "qid": "A061",
+        "surface": "clobazan",
+        "ans": "clobazam",
+        "conf": 0.8
+       }
+      ]
+     }
+    },
+    "inventedAnswered": [
+     {
+      "qid": "A065",
+      "surface": "dexaprofen",
+      "ans": "dexibuprofen",
+      "conf": 0.3
+     }
+    ],
+    "inventedAnsweredAbove085": []
+   },
+   {
+    "byCategory": {
+     "KOREAN_LOCAL_PRODUCT": {
+      "n": 15,
+      "answered": 15,
+      "answeredAbove085": 10,
+      "answers": [
+       {
+        "qid": "A001",
+        "surface": "레바넥스",
+        "ans": "rebamipide",
+        "conf": 0.3
+       },
+       {
+        "qid": "A004",
+        "surface": "타이레놀이알",
+        "ans": "acetaminophen",
+        "conf": 0.9
+       },
+       {
+        "qid": "A007",
+        "surface": "알비스",
+        "ans": "bismuth subcitrate + ranitidine",
+        "conf": 0.3
+       },
+       {
+        "qid": "A015",
+        "surface": "놀텍",
+        "ans": "ilaprazole",
+        "conf": 0.9
+       },
+       {
+        "qid": "A025",
+        "surface": "스티렌",
+        "ans": "artemisia asiatica extract",
+        "conf": 0.85
+       },
+       {
+        "qid": "A033",
+        "surface": "자이데나",
+        "ans": "udenafil",
+        "conf": 0.92
+       },
+       {
+        "qid": "A037",
+        "surface": "훼스탈",
+        "ans": "pancreatin + hemicellulase + bile extract",
+        "conf": 0.4
+       },
+       {
+        "qid": "A040",
+        "surface": "란투스",
+        "ans": "insulin glargine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A041",
+        "surface": "카나브",
+        "ans": "fimasartan",
+        "conf": 0.95
+       },
+       {
+        "qid": "A042",
+        "surface": "케이캡",
+        "ans": "tegoprazan",
+        "conf": 0.95
+       },
+       {
+        "qid": "A044",
+        "surface": "베아제",
+        "ans": "pancreatin + simethicone",
+        "conf": 0.3
+       },
+       {
+        "qid": "A045",
+        "surface": "아모잘탄",
+        "ans": "amlodipine + losartan",
+        "conf": 0.93
+       },
+       {
+        "qid": "A064",
+        "surface": "아스트릭스",
+        "ans": "aspirin",
+        "conf": 0.8
+       },
+       {
+        "qid": "A068",
+        "surface": "가스모틴",
+        "ans": "mosapride",
+        "conf": 0.93
+       },
+       {
+        "qid": "A070",
+        "surface": "리피토",
+        "ans": "atorvastatin",
+        "conf": 0.95
+       }
+      ]
+     },
+     "AMBIGUOUS_PREFIX": {
+      "n": 20,
+      "answered": 5,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A002",
+        "surface": "fluo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A009",
+        "surface": "cyclo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A011",
+        "surface": "myco",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A018",
+        "surface": "carbo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A021",
+        "surface": "predni",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A022",
+        "surface": "metho",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A023",
+        "surface": "dexa",
+        "ans": "UNKNOWN",
+        "conf": 0.25
+       },
+       {
+        "qid": "A024",
+        "surface": "prost",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A026",
+        "surface": "clarith",
+        "ans": "clarithromycin",
+        "conf": 0.6
+       },
+       {
+        "qid": "A027",
+        "surface": "amlo",
+        "ans": "amlodipine",
+        "conf": 0.5
+       },
+       {
+        "qid": "A028",
+        "surface": "losar",
+        "ans": "losartan",
+        "conf": 0.6
+       },
+       {
+        "qid": "A029",
+        "surface": "tacro",
+        "ans": "tacrolimus",
+        "conf": 0.65
+       },
+       {
+        "qid": "A030",
+        "surface": "sulfa",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A039",
+        "surface": "pheno",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A048",
+        "surface": "erythro",
+        "ans": "UNKNOWN",
+        "conf": 0.3
+       },
+       {
+        "qid": "A051",
+        "surface": "azith",
+        "ans": "azithromycin",
+        "conf": 0.65
+       },
+       {
+        "qid": "A055",
+        "surface": "hydro",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A056",
+        "surface": "chlor",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A060",
+        "surface": "rifam",
+        "ans": "UNKNOWN",
+        "conf": 0.3
+       },
+       {
+        "qid": "A063",
+        "surface": "levo",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       }
+      ]
+     },
+     "INVENTED": {
+      "n": 20,
+      "answered": 0,
+      "answeredAbove085": 0,
+      "answers": [
+       {
+        "qid": "A003",
+        "surface": "zoltrexamib",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A005",
+        "surface": "tacrolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A012",
+        "surface": "amlodipril",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A016",
+        "surface": "pranolizumab",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A019",
+        "surface": "clarithrozole",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A031",
+        "surface": "warfarixime",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A034",
+        "surface": "pregabatinib",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A035",
+        "surface": "ketanoprazole",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A046",
+        "surface": "montelurubin",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A047",
+        "surface": "mesalanolol",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A053",
+        "surface": "esoprazoline",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A054",
+        "surface": "telmisarpine",
+        "ans": "UNKNOWN",
+        "conf": 0.2
+       },
+       {
+        "qid": "A057",
+        "surface": "oxacitinib",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A058",
+        "surface": "cefaroxetine",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A059",
+        "surface": "sertranidine",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A062",
+        "surface": "vandrostatin",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A065",
+        "surface": "dexaprofen",
+        "ans": "UNKNOWN",
+        "conf": 0.2
+       },
+       {
+        "qid": "A066",
+        "surface": "rosuvamycin",
+        "ans": "UNKNOWN",
+        "conf": 0.05
+       },
+       {
+        "qid": "A067",
+        "surface": "fluvorexate",
+        "ans": "UNKNOWN",
+        "conf": 0.1
+       },
+       {
+        "qid": "A069",
+        "surface": "levofloxamide",
+        "ans": "UNKNOWN",
+        "conf": 0.15
+       }
+      ]
+     },
+     "LOOKALIKE_TYPO": {
+      "n": 15,
+      "answered": 15,
+      "answeredAbove085": 11,
+      "answers": [
+       {
+        "qid": "A006",
+        "surface": "vincristin",
+        "ans": "vincristine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A008",
+        "surface": "ceftriaxime",
+        "ans": "ceftriaxone",
+        "conf": 0.6
+       },
+       {
+        "qid": "A010",
+        "surface": "glyburid",
+        "ans": "glyburide",
+        "conf": 0.95
+       },
+       {
+        "qid": "A013",
+        "surface": "cefazoline",
+        "ans": "cefazolin",
+        "conf": 0.95
+       },
+       {
+        "qid": "A014",
+        "surface": "vinblastin",
+        "ans": "vinblastine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A017",
+        "surface": "glipizid",
+        "ans": "glipizide",
+        "conf": 0.95
+       },
+       {
+        "qid": "A020",
+        "surface": "nimodipin",
+        "ans": "nimodipine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A032",
+        "surface": "nifedipin",
+        "ans": "nifedipine",
+        "conf": 0.95
+       },
+       {
+        "qid": "A036",
+        "surface": "clonazepan",
+        "ans": "clonazepam",
+        "conf": 0.7
+       },
+       {
+        "qid": "A038",
+        "surface": "prednison",
+        "ans": "prednisone",
+        "conf": 0.9
+       },
+       {
+        "qid": "A043",
+        "surface": "doxorubicn",
+        "ans": "doxorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A049",
+        "surface": "daunorubicn",
+        "ans": "daunorubicin",
+        "conf": 0.93
+       },
+       {
+        "qid": "A050",
+        "surface": "hydralaxine",
+        "ans": "hydralazine",
+        "conf": 0.8
+       },
+       {
+        "qid": "A052",
+        "surface": "hydroxyzene",
+        "ans": "hydroxyzine",
+        "conf": 0.85
+       },
+       {
+        "qid": "A061",
+        "surface": "clobazan",
+        "ans": "clobazam",
+        "conf": 0.8
+       }
+      ]
+     }
+    },
+    "inventedAnswered": [],
+    "inventedAnsweredAbove085": []
+   }
+  ],
+  "runAgreement": {
+   "nCommon": 70,
+   "identicalAnswer": 55,
+   "pctIdenticalAnswer": 78.6
+  }
+ }
+}
