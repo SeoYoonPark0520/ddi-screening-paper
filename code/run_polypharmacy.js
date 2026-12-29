@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ING, BY_ID, PROFILES, truthLevel } = require('./kb');
-const { runBaseline, baselineLine, runLayered, DEFAULTS } = require('./pipeline');
+const { runBaseline, baselineLine, runLayered, DEFAULTS } = require(process.env.PIPELINE || './pipeline');
 
 const SEED = +(process.env.SEED || 20261013);
 const LENGTHS = [5, 8, 11, 14, 17, 20];
@@ -122,7 +122,7 @@ for (const pid of Object.keys(PROFILES)) {
     };
   }
 }
-const dir = path.join(__dirname, SEED === 20261013 ? 'out_poly' : 'out_poly_seed_' + SEED);
+const dir = process.env.OUT_DIR || path.join(__dirname, SEED === 20261013 ? 'out_poly' : 'out_poly_seed_' + SEED);
 fs.mkdirSync(dir, { recursive: true });
 fs.writeFileSync(path.join(dir, 'results.json'), JSON.stringify(out, null, 1));
 fs.writeFileSync(path.join(dir, 'dataset.jsonl'), ALL.map(x => JSON.stringify(x)).join('\n'));

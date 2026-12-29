@@ -1,0 +1,859 @@
+{
+ "meta": {
+  "seed": 12,
+  "lengths": [
+   5,
+   8,
+   11,
+   14,
+   17,
+   20
+  ],
+  "nPerCell": 200,
+  "pPerpetratorPerDrug": 0.08,
+  "profiles": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "thresholds": {
+   "tauAccept": 0.85,
+   "tauSuggest": 0.6,
+   "margin": 0.1,
+   "minPrefix": 5
+  },
+  "note": "per-drug prohibition probability held constant; only the number of medications per list varies"
+ },
+ "byLength": {
+  "5": {
+   "lists": 600,
+   "medicationsPerList": 5,
+   "listsWithProhibited": {
+    "x": 150,
+    "n": 600,
+    "pct": 25,
+    "lo": 21.7,
+    "hi": 28.6
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 220,
+    "n": 600,
+    "pct": 36.7,
+    "lo": 32.9,
+    "hi": 40.6
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 113,
+     "n": 150,
+     "pct": 75.3,
+     "lo": 67.9,
+     "hi": 81.5
+    },
+    "B": {
+     "x": 4,
+     "n": 150,
+     "pct": 2.7,
+     "lo": 1,
+     "hi": 6.7
+    },
+    "C": {
+     "x": 0,
+     "n": 150,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.5
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.21,
+   "C_reviewItemsPerList": 0.43,
+   "C_listsWithReviewItem": {
+    "x": 224,
+    "n": 600,
+    "pct": 37.3,
+    "lo": 33.6,
+    "hi": 41.3
+   },
+   "C_humanAttentionItemsPerList": 0.75,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 348,
+    "n": 600,
+    "pct": 58,
+    "lo": 54,
+    "hi": 61.9
+   },
+   "C_autoPassLists": {
+    "x": 252,
+    "n": 600,
+    "pct": 42,
+    "lo": 38.1,
+    "hi": 46
+   }
+  },
+  "8": {
+   "lists": 600,
+   "medicationsPerList": 8,
+   "listsWithProhibited": {
+    "x": 200,
+    "n": 600,
+    "pct": 33.3,
+    "lo": 29.7,
+    "hi": 37.2
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 289,
+    "n": 600,
+    "pct": 48.2,
+    "lo": 44.2,
+    "hi": 52.2
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 154,
+     "n": 200,
+     "pct": 77,
+     "lo": 70.7,
+     "hi": 82.3
+    },
+    "B": {
+     "x": 15,
+     "n": 200,
+     "pct": 7.5,
+     "lo": 4.6,
+     "hi": 12
+    },
+    "C": {
+     "x": 0,
+     "n": 200,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.34,
+   "C_reviewItemsPerList": 0.71,
+   "C_listsWithReviewItem": {
+    "x": 321,
+    "n": 600,
+    "pct": 53.5,
+    "lo": 49.5,
+    "hi": 57.5
+   },
+   "C_humanAttentionItemsPerList": 1.17,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 434,
+    "n": 600,
+    "pct": 72.3,
+    "lo": 68.6,
+    "hi": 75.8
+   },
+   "C_autoPassLists": {
+    "x": 166,
+    "n": 600,
+    "pct": 27.7,
+    "lo": 24.2,
+    "hi": 31.4
+   }
+  },
+  "11": {
+   "lists": 600,
+   "medicationsPerList": 11,
+   "listsWithProhibited": {
+    "x": 260,
+    "n": 600,
+    "pct": 43.3,
+    "lo": 39.4,
+    "hi": 47.3
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 343,
+    "n": 600,
+    "pct": 57.2,
+    "lo": 53.2,
+    "hi": 61.1
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 182,
+     "n": 260,
+     "pct": 70,
+     "lo": 64.2,
+     "hi": 75.2
+    },
+    "B": {
+     "x": 24,
+     "n": 260,
+     "pct": 9.2,
+     "lo": 6.3,
+     "hi": 13.4
+    },
+    "C": {
+     "x": 0,
+     "n": 260,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.5
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.43,
+   "C_reviewItemsPerList": 0.92,
+   "C_listsWithReviewItem": {
+    "x": 375,
+    "n": 600,
+    "pct": 62.5,
+    "lo": 58.6,
+    "hi": 66.3
+   },
+   "C_humanAttentionItemsPerList": 1.54,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 481,
+    "n": 600,
+    "pct": 80.2,
+    "lo": 76.8,
+    "hi": 83.2
+   },
+   "C_autoPassLists": {
+    "x": 119,
+    "n": 600,
+    "pct": 19.8,
+    "lo": 16.8,
+    "hi": 23.2
+   }
+  },
+  "14": {
+   "lists": 600,
+   "medicationsPerList": 14,
+   "listsWithProhibited": {
+    "x": 308,
+    "n": 600,
+    "pct": 51.3,
+    "lo": 47.3,
+    "hi": 55.3
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 392,
+    "n": 600,
+    "pct": 65.3,
+    "lo": 61.4,
+    "hi": 69
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 224,
+     "n": 308,
+     "pct": 72.7,
+     "lo": 67.5,
+     "hi": 77.4
+    },
+    "B": {
+     "x": 31,
+     "n": 308,
+     "pct": 10.1,
+     "lo": 7.2,
+     "hi": 13.9
+    },
+    "C": {
+     "x": 0,
+     "n": 308,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.59,
+   "C_reviewItemsPerList": 1.19,
+   "C_listsWithReviewItem": {
+    "x": 432,
+    "n": 600,
+    "pct": 72,
+    "lo": 68.3,
+    "hi": 75.4
+   },
+   "C_humanAttentionItemsPerList": 1.95,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 522,
+    "n": 600,
+    "pct": 87,
+    "lo": 84.1,
+    "hi": 89.5
+   },
+   "C_autoPassLists": {
+    "x": 78,
+    "n": 600,
+    "pct": 13,
+    "lo": 10.5,
+    "hi": 15.9
+   }
+  },
+  "17": {
+   "lists": 600,
+   "medicationsPerList": 17,
+   "listsWithProhibited": {
+    "x": 350,
+    "n": 600,
+    "pct": 58.3,
+    "lo": 54.3,
+    "hi": 62.2
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 455,
+    "n": 600,
+    "pct": 75.8,
+    "lo": 72.3,
+    "hi": 79.1
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 256,
+     "n": 350,
+     "pct": 73.1,
+     "lo": 68.3,
+     "hi": 77.5
+    },
+    "B": {
+     "x": 30,
+     "n": 350,
+     "pct": 8.6,
+     "lo": 6.1,
+     "hi": 12
+    },
+    "C": {
+     "x": 0,
+     "n": 350,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.72,
+   "C_reviewItemsPerList": 1.53,
+   "C_listsWithReviewItem": {
+    "x": 486,
+    "n": 600,
+    "pct": 81,
+    "lo": 77.7,
+    "hi": 83.9
+   },
+   "C_humanAttentionItemsPerList": 2.52,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 566,
+    "n": 600,
+    "pct": 94.3,
+    "lo": 92.2,
+    "hi": 95.9
+   },
+   "C_autoPassLists": {
+    "x": 34,
+    "n": 600,
+    "pct": 5.7,
+    "lo": 4.1,
+    "hi": 7.8
+   }
+  },
+  "20": {
+   "lists": 600,
+   "medicationsPerList": 20,
+   "listsWithProhibited": {
+    "x": 389,
+    "n": 600,
+    "pct": 64.8,
+    "lo": 60.9,
+    "hi": 68.5
+   },
+   "listsWithAnyPerpetrator": {
+    "x": 487,
+    "n": 600,
+    "pct": 81.2,
+    "lo": 77.8,
+    "hi": 84.1
+   },
+   "unsafeClearance": {
+    "A": {
+     "x": 269,
+     "n": 389,
+     "pct": 69.2,
+     "lo": 64.4,
+     "hi": 73.5
+    },
+    "B": {
+     "x": 29,
+     "n": 389,
+     "pct": 7.5,
+     "lo": 5.2,
+     "hi": 10.5
+    },
+    "C": {
+     "x": 0,
+     "n": 389,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   },
+   "baselineMissedProhibitedPerList": 0.86,
+   "C_reviewItemsPerList": 1.67,
+   "C_listsWithReviewItem": {
+    "x": 495,
+    "n": 600,
+    "pct": 82.5,
+    "lo": 79.3,
+    "hi": 85.3
+   },
+   "C_humanAttentionItemsPerList": 2.86,
+   "C_listsNeedingAnyHumanAction": {
+    "x": 564,
+    "n": 600,
+    "pct": 94,
+    "lo": 91.8,
+    "hi": 95.6
+   },
+   "C_autoPassLists": {
+    "x": 36,
+    "n": 600,
+    "pct": 6,
+    "lo": 4.4,
+    "hi": 8.2
+   }
+  }
+ },
+ "byLengthByProfile": {
+  "P1": {
+   "5": {
+    "listsWithProhibited": {
+     "x": 37,
+     "n": 200,
+     "pct": 18.5,
+     "lo": 13.7,
+     "hi": 24.5
+    },
+    "unsafeA": {
+     "x": 29,
+     "n": 37,
+     "pct": 78.4,
+     "lo": 62.8,
+     "hi": 88.6
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "reviewItemsPerList": 0.4
+   },
+   "8": {
+    "listsWithProhibited": {
+     "x": 58,
+     "n": 200,
+     "pct": 29,
+     "lo": 23.2,
+     "hi": 35.6
+    },
+    "unsafeA": {
+     "x": 56,
+     "n": 58,
+     "pct": 96.6,
+     "lo": 88.3,
+     "hi": 99
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 58,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.2
+    },
+    "reviewItemsPerList": 0.75
+   },
+   "11": {
+    "listsWithProhibited": {
+     "x": 80,
+     "n": 200,
+     "pct": 40,
+     "lo": 33.5,
+     "hi": 46.9
+    },
+    "unsafeA": {
+     "x": 69,
+     "n": 80,
+     "pct": 86.3,
+     "lo": 77,
+     "hi": 92.1
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 80,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.6
+    },
+    "reviewItemsPerList": 0.97
+   },
+   "14": {
+    "listsWithProhibited": {
+     "x": 91,
+     "n": 200,
+     "pct": 45.5,
+     "lo": 38.7,
+     "hi": 52.4
+    },
+    "unsafeA": {
+     "x": 81,
+     "n": 91,
+     "pct": 89,
+     "lo": 80.9,
+     "hi": 93.9
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 91,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.1
+    },
+    "reviewItemsPerList": 1.33
+   },
+   "17": {
+    "listsWithProhibited": {
+     "x": 111,
+     "n": 200,
+     "pct": 55.5,
+     "lo": 48.6,
+     "hi": 62.2
+    },
+    "unsafeA": {
+     "x": 97,
+     "n": 111,
+     "pct": 87.4,
+     "lo": 79.9,
+     "hi": 92.3
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 111,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "reviewItemsPerList": 1.58
+   },
+   "20": {
+    "listsWithProhibited": {
+     "x": 120,
+     "n": 200,
+     "pct": 60,
+     "lo": 53.1,
+     "hi": 66.5
+    },
+    "unsafeA": {
+     "x": 101,
+     "n": 120,
+     "pct": 84.2,
+     "lo": 76.6,
+     "hi": 89.6
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 120,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.1
+    },
+    "reviewItemsPerList": 1.72
+   }
+  },
+  "P2": {
+   "5": {
+    "listsWithProhibited": {
+     "x": 33,
+     "n": 200,
+     "pct": 16.5,
+     "lo": 12,
+     "hi": 22.3
+    },
+    "unsafeA": {
+     "x": 20,
+     "n": 33,
+     "pct": 60.6,
+     "lo": 43.7,
+     "hi": 75.3
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 33,
+     "pct": 0,
+     "lo": 0,
+     "hi": 10.4
+    },
+    "reviewItemsPerList": 0.46
+   },
+   "8": {
+    "listsWithProhibited": {
+     "x": 44,
+     "n": 200,
+     "pct": 22,
+     "lo": 16.8,
+     "hi": 28.2
+    },
+    "unsafeA": {
+     "x": 35,
+     "n": 44,
+     "pct": 79.5,
+     "lo": 65.5,
+     "hi": 88.8
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 44,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8
+    },
+    "reviewItemsPerList": 0.71
+   },
+   "11": {
+    "listsWithProhibited": {
+     "x": 69,
+     "n": 200,
+     "pct": 34.5,
+     "lo": 28.3,
+     "hi": 41.3
+    },
+    "unsafeA": {
+     "x": 50,
+     "n": 69,
+     "pct": 72.5,
+     "lo": 61,
+     "hi": 81.6
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 69,
+     "pct": 0,
+     "lo": 0,
+     "hi": 5.3
+    },
+    "reviewItemsPerList": 0.95
+   },
+   "14": {
+    "listsWithProhibited": {
+     "x": 81,
+     "n": 200,
+     "pct": 40.5,
+     "lo": 33.9,
+     "hi": 47.4
+    },
+    "unsafeA": {
+     "x": 62,
+     "n": 81,
+     "pct": 76.5,
+     "lo": 66.2,
+     "hi": 84.4
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 81,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.5
+    },
+    "reviewItemsPerList": 1.14
+   },
+   "17": {
+    "listsWithProhibited": {
+     "x": 88,
+     "n": 200,
+     "pct": 44,
+     "lo": 37.3,
+     "hi": 50.9
+    },
+    "unsafeA": {
+     "x": 70,
+     "n": 88,
+     "pct": 79.5,
+     "lo": 70,
+     "hi": 86.7
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 88,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "reviewItemsPerList": 1.53
+   },
+   "20": {
+    "listsWithProhibited": {
+     "x": 108,
+     "n": 200,
+     "pct": 54,
+     "lo": 47.1,
+     "hi": 60.8
+    },
+    "unsafeA": {
+     "x": 80,
+     "n": 108,
+     "pct": 74.1,
+     "lo": 65.1,
+     "hi": 81.4
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 108,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "reviewItemsPerList": 1.75
+   }
+  },
+  "P3": {
+   "5": {
+    "listsWithProhibited": {
+     "x": 80,
+     "n": 200,
+     "pct": 40,
+     "lo": 33.5,
+     "hi": 46.9
+    },
+    "unsafeA": {
+     "x": 64,
+     "n": 80,
+     "pct": 80,
+     "lo": 70,
+     "hi": 87.3
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 80,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.6
+    },
+    "reviewItemsPerList": 0.42
+   },
+   "8": {
+    "listsWithProhibited": {
+     "x": 98,
+     "n": 200,
+     "pct": 49,
+     "lo": 42.2,
+     "hi": 55.9
+    },
+    "unsafeA": {
+     "x": 63,
+     "n": 98,
+     "pct": 64.3,
+     "lo": 54.4,
+     "hi": 73.1
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 98,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "reviewItemsPerList": 0.68
+   },
+   "11": {
+    "listsWithProhibited": {
+     "x": 111,
+     "n": 200,
+     "pct": 55.5,
+     "lo": 48.6,
+     "hi": 62.2
+    },
+    "unsafeA": {
+     "x": 63,
+     "n": 111,
+     "pct": 56.8,
+     "lo": 47.5,
+     "hi": 65.6
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 111,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "reviewItemsPerList": 0.82
+   },
+   "14": {
+    "listsWithProhibited": {
+     "x": 136,
+     "n": 200,
+     "pct": 68,
+     "lo": 61.2,
+     "hi": 74.1
+    },
+    "unsafeA": {
+     "x": 81,
+     "n": 136,
+     "pct": 59.6,
+     "lo": 51.2,
+     "hi": 67.4
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 136,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.7
+    },
+    "reviewItemsPerList": 1.11
+   },
+   "17": {
+    "listsWithProhibited": {
+     "x": 151,
+     "n": 200,
+     "pct": 75.5,
+     "lo": 69.1,
+     "hi": 80.9
+    },
+    "unsafeA": {
+     "x": 89,
+     "n": 151,
+     "pct": 58.9,
+     "lo": 51,
+     "hi": 66.5
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 151,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.5
+    },
+    "reviewItemsPerList": 1.48
+   },
+   "20": {
+    "listsWithProhibited": {
+     "x": 161,
+     "n": 200,
+     "pct": 80.5,
+     "lo": 74.5,
+     "hi": 85.4
+    },
+    "unsafeA": {
+     "x": 88,
+     "n": 161,
+     "pct": 54.7,
+     "lo": 46.9,
+     "hi": 62.2
+    },
+    "unsafeC": {
+     "x": 0,
+     "n": 161,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.3
+    },
+    "reviewItemsPerList": 1.52
+   }
+  }
+ }
+}
