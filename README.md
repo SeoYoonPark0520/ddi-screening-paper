@@ -37,4 +37,4 @@ Code: MIT (see `LICENSE`). Ontology, datasets, results and figures: CC BY 4.0.
 Mechanism grades follow the US FDA table of examples of drugs that interact with CYP enzymes (content current as of 29 May 2026); brand names are used descriptively.
 
 ## Citation
-Park S. An ontology-linked decision framework with an abstention gate for screening prohibited concomitant medications in clinical trials under polypharmacy: design and in-silico verification on synthetic medication lists. Osong Public Health Res Perspect. [year;volume:pages - to be updated]. Repository DOI: [Zenodo DOI - to be assigned].
+Park S. An ontology-linked decision framework with an abstention gate for screening prohibited concomitant medications in clinical trials under polypharmacy: design and in-silico verification on synthetic medication lists. Osong Public Health Res Perspect. [year;volume:pages - to be updated]. Repository DOI: [10.5281/zenodo.25739332](https://doi.org/10.5281/zenodo.25739332).
