@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ING, BY_ID, PROFILES, truthLevel } = require('./kb');
-const { runBaseline, runBaselineMax, baselineLine, runLayered, J1, DEFAULTS, compact, LEX } = require('./pipeline');
+const { runBaseline, runBaselineMax, baselineLine, runLayered, J1, DEFAULTS, compact, LEX } = require(process.env.PIPELINE || './pipeline');
 
 const SEED = +(process.env.SEED || 20261012);
 const N_PER_CELL = 100;
@@ -291,7 +291,7 @@ const ex = runLayered(scenario4, PROFILES.P1, 'gate');
 result.workedExample = { text: scenario4, profile: 'P1', verdict: ex.verdict, baselineVerdict: runBaseline(scenario4, 'P1').verdict,
   trace: ex.items.map(it => ({ mention: it.mention, J1: { method: it.j1.method, choice: it.j1.choice, confidence: +it.j1.confidence.toFixed(3), review: it.j1.review, candidates: it.j1.candidates }, J2: it.j2, J3: it.j3, J4: it.action })) };
 
-const outDir = path.join(__dirname, SEED === 20261012 ? 'out' : 'out_seed_' + SEED);
+const outDir = process.env.OUT_DIR || path.join(__dirname, SEED === 20261012 ? 'out' : 'out_seed_' + SEED);
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'results.json'), JSON.stringify(result, null, 1));
 fs.writeFileSync(path.join(outDir, 'dataset.jsonl'), DATA.map(L => JSON.stringify(L)).join('\n'));

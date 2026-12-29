@@ -5,7 +5,7 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const { ING } = require('./kb');
-const { J1, DEFAULTS } = require('./pipeline');
+const { J1, DEFAULTS } = require(process.env.PIPELINE || './pipeline');
 const [mainDir, advDir, outPath] = process.argv.slice(2);
 const TK = path.join(__dirname, '..', 'data');
 const E = JSON.parse(fs.readFileSync(path.join(TK, 'llm_eval_set.json'), 'utf8'));
