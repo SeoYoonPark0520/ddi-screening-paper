@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite the article and this repository."
+message: "If you use this software or data, please cite this repository."
 title: "Ontology-linked decision framework with an abstention gate for screening prohibited concomitant medications"
 authors:
   - family-names: Park
