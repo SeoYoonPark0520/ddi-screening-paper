@@ -1,6 +1,7 @@
 # Re-run outputs (compare against results/ instead of committing)
 code/out/
 code/out_poly/
+code/out_poly_seed_*/
 code/out_seed_*/
 code/out_llm/
 code/out_llm_cli/
