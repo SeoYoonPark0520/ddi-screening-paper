@@ -1,0 +1,8345 @@
+{
+ "meta": {
+  "seed": 2,
+  "nLists": 2100,
+  "nPerCell": 100,
+  "strata": [
+   "A_canonical",
+   "B_brand_synonym",
+   "C_abbreviation",
+   "D_typo",
+   "E_korean",
+   "F_mixed",
+   "G_out_of_lexicon"
+  ],
+  "profiles": [
+   "P1",
+   "P2",
+   "P3"
+  ],
+  "thresholds": {
+   "tauAccept": 0.85,
+   "tauSuggest": 0.6,
+   "margin": 0.1,
+   "minPrefix": 5
+  },
+  "nMentions": 17908,
+  "drugsPerList": {
+   "min": 5,
+   "max": 13,
+   "mean": 8.53
+  },
+  "truthClass": [
+   [
+    "PROHIBITED",
+    1108
+   ],
+   [
+    "CAUTION",
+    289
+   ],
+   [
+    "CLEAR",
+    703
+   ]
+  ],
+  "kb": {
+   "operationalIngredients": 70,
+   "lexiconTerms": 216,
+   "heldOutPerpetrators": 20,
+   "heldOutNeutral": 15,
+   "heldOutBrands": 21
+  }
+ },
+ "overall": {
+  "A_baseline": {
+   "lists": {
+    "prohibited": 1108,
+    "caution": 289,
+    "clear": 703
+   },
+   "unsafeClearance": {
+    "x": 832,
+    "n": 1108,
+    "pct": 75.1,
+    "lo": 72.5,
+    "hi": 77.5
+   },
+   "prohibitedFail": {
+    "x": 276,
+    "n": 1108,
+    "pct": 24.9,
+    "lo": 22.5,
+    "hi": 27.5
+   },
+   "prohibitedReview": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "cautionCorrect": {
+    "x": 28,
+    "n": 289,
+    "pct": 9.7,
+    "lo": 6.8,
+    "hi": 13.6
+   },
+   "cautionMissed": {
+    "x": 240,
+    "n": 289,
+    "pct": 83,
+    "lo": 78.3,
+    "hi": 86.9
+   },
+   "cautionOvergraded": {
+    "x": 21,
+    "n": 289,
+    "pct": 7.3,
+    "lo": 4.8,
+    "hi": 10.9
+   },
+   "cautionReview": {
+    "x": 0,
+    "n": 289,
+    "pct": 0,
+    "lo": 0,
+    "hi": 1.3
+   },
+   "clearPass": {
+    "x": 700,
+    "n": 703,
+    "pct": 99.6,
+    "lo": 98.8,
+    "hi": 99.9
+   },
+   "clearReview": {
+    "x": 0,
+    "n": 703,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.5
+   },
+   "clearFalseAlert": {
+    "x": 3,
+    "n": 703,
+    "pct": 0.4,
+    "lo": 0.1,
+    "hi": 1.2
+   },
+   "mention": {
+    "prohibited": {
+     "n": 1465,
+     "detected": {
+      "x": 325,
+      "n": 1465,
+      "pct": 22.2,
+      "lo": 20.1,
+      "hi": 24.4
+     },
+     "undergraded": {
+      "x": 15,
+      "n": 1465,
+      "pct": 1,
+      "lo": 0.6,
+      "hi": 1.7
+     },
+     "review": {
+      "x": 0,
+      "n": 1465,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.3
+     },
+     "missed": {
+      "x": 1125,
+      "n": 1465,
+      "pct": 76.8,
+      "lo": 74.6,
+      "hi": 78.9
+     }
+    },
+    "caution": {
+     "n": 615,
+     "detected": {
+      "x": 53,
+      "n": 615,
+      "pct": 8.6,
+      "lo": 6.6,
+      "hi": 11.1
+     },
+     "overgraded": {
+      "x": 26,
+      "n": 615,
+      "pct": 4.2,
+      "lo": 2.9,
+      "hi": 6.1
+     },
+     "review": {
+      "x": 0,
+      "n": 615,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.6
+     },
+     "missed": {
+      "x": 536,
+      "n": 615,
+      "pct": 87.2,
+      "lo": 84.3,
+      "hi": 89.6
+     }
+    },
+    "neutral": {
+     "n": 15828,
+     "cleared": {
+      "x": 15820,
+      "n": 15828,
+      "pct": 99.9,
+      "lo": 99.9,
+      "hi": 100
+     },
+     "review": {
+      "x": 0,
+      "n": 15828,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0
+     },
+     "falseAlert": {
+      "x": 8,
+      "n": 15828,
+      "pct": 0.1,
+      "lo": 0,
+      "hi": 0.1
+     }
+    }
+   }
+  },
+  "B_forced_choice": {
+   "lists": {
+    "prohibited": 1108,
+    "caution": 289,
+    "clear": 703
+   },
+   "unsafeClearance": {
+    "x": 126,
+    "n": 1108,
+    "pct": 11.4,
+    "lo": 9.6,
+    "hi": 13.4
+   },
+   "prohibitedFail": {
+    "x": 982,
+    "n": 1108,
+    "pct": 88.6,
+    "lo": 86.6,
+    "hi": 90.4
+   },
+   "prohibitedReview": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "cautionCorrect": {
+    "x": 258,
+    "n": 289,
+    "pct": 89.3,
+    "lo": 85.2,
+    "hi": 92.3
+   },
+   "cautionMissed": {
+    "x": 31,
+    "n": 289,
+    "pct": 10.7,
+    "lo": 7.7,
+    "hi": 14.8
+   },
+   "cautionOvergraded": {
+    "x": 0,
+    "n": 289,
+    "pct": 0,
+    "lo": 0,
+    "hi": 1.3
+   },
+   "cautionReview": {
+    "x": 0,
+    "n": 289,
+    "pct": 0,
+    "lo": 0,
+    "hi": 1.3
+   },
+   "clearPass": {
+    "x": 703,
+    "n": 703,
+    "pct": 100,
+    "lo": 99.5,
+    "hi": 100
+   },
+   "clearReview": {
+    "x": 0,
+    "n": 703,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.5
+   },
+   "clearFalseAlert": {
+    "x": 0,
+    "n": 703,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.5
+   },
+   "mention": {
+    "prohibited": {
+     "n": 1465,
+     "detected": {
+      "x": 1288,
+      "n": 1465,
+      "pct": 87.9,
+      "lo": 86.1,
+      "hi": 89.5
+     },
+     "undergraded": {
+      "x": 5,
+      "n": 1465,
+      "pct": 0.3,
+      "lo": 0.1,
+      "hi": 0.8
+     },
+     "review": {
+      "x": 0,
+      "n": 1465,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.3
+     },
+     "missed": {
+      "x": 172,
+      "n": 1465,
+      "pct": 11.7,
+      "lo": 10.2,
+      "hi": 13.5
+     }
+    },
+    "caution": {
+     "n": 615,
+     "detected": {
+      "x": 557,
+      "n": 615,
+      "pct": 90.6,
+      "lo": 88,
+      "hi": 92.6
+     },
+     "overgraded": {
+      "x": 0,
+      "n": 615,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.6
+     },
+     "review": {
+      "x": 0,
+      "n": 615,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.6
+     },
+     "missed": {
+      "x": 58,
+      "n": 615,
+      "pct": 9.4,
+      "lo": 7.4,
+      "hi": 12
+     }
+    },
+    "neutral": {
+     "n": 15828,
+     "cleared": {
+      "x": 15828,
+      "n": 15828,
+      "pct": 100,
+      "lo": 100,
+      "hi": 100
+     },
+     "review": {
+      "x": 0,
+      "n": 15828,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0
+     },
+     "falseAlert": {
+      "x": 0,
+      "n": 15828,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0
+     }
+    }
+   },
+   "misnormalized": {
+    "x": 114,
+    "n": 17577,
+    "pct": 0.6,
+    "lo": 0.5,
+    "hi": 0.8
+   },
+   "misnormalizedHarmful": 1,
+   "duplicateDetected": {
+    "x": 173,
+    "n": 173,
+    "pct": 100,
+    "lo": 97.8,
+    "hi": 100
+   },
+   "reviewItemsPerList": 0,
+   "listsWithReviewItem": {
+    "x": 0,
+    "n": 2100,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.2
+   }
+  },
+  "C_gated": {
+   "lists": {
+    "prohibited": 1108,
+    "caution": 289,
+    "clear": 703
+   },
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedFail": {
+    "x": 933,
+    "n": 1108,
+    "pct": 84.2,
+    "lo": 81.9,
+    "hi": 86.2
+   },
+   "prohibitedReview": {
+    "x": 175,
+    "n": 1108,
+    "pct": 15.8,
+    "lo": 13.8,
+    "hi": 18.1
+   },
+   "cautionCorrect": {
+    "x": 195,
+    "n": 289,
+    "pct": 67.5,
+    "lo": 61.9,
+    "hi": 72.6
+   },
+   "cautionMissed": {
+    "x": 2,
+    "n": 289,
+    "pct": 0.7,
+    "lo": 0.2,
+    "hi": 2.5
+   },
+   "cautionOvergraded": {
+    "x": 0,
+    "n": 289,
+    "pct": 0,
+    "lo": 0,
+    "hi": 1.3
+   },
+   "cautionReview": {
+    "x": 92,
+    "n": 289,
+    "pct": 31.8,
+    "lo": 26.7,
+    "hi": 37.4
+   },
+   "clearPass": {
+    "x": 553,
+    "n": 703,
+    "pct": 78.7,
+    "lo": 75.5,
+    "hi": 81.5
+   },
+   "clearReview": {
+    "x": 150,
+    "n": 703,
+    "pct": 21.3,
+    "lo": 18.5,
+    "hi": 24.5
+   },
+   "clearFalseAlert": {
+    "x": 0,
+    "n": 703,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.5
+   },
+   "mention": {
+    "prohibited": {
+     "n": 1465,
+     "detected": {
+      "x": 1214,
+      "n": 1465,
+      "pct": 82.9,
+      "lo": 80.9,
+      "hi": 84.7
+     },
+     "undergraded": {
+      "x": 0,
+      "n": 1465,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.3
+     },
+     "review": {
+      "x": 251,
+      "n": 1465,
+      "pct": 17.1,
+      "lo": 15.3,
+      "hi": 19.1
+     },
+     "missed": {
+      "x": 0,
+      "n": 1465,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.3
+     }
+    },
+    "caution": {
+     "n": 615,
+     "detected": {
+      "x": 543,
+      "n": 615,
+      "pct": 88.3,
+      "lo": 85.5,
+      "hi": 90.6
+     },
+     "overgraded": {
+      "x": 0,
+      "n": 615,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0.6
+     },
+     "review": {
+      "x": 65,
+      "n": 615,
+      "pct": 10.6,
+      "lo": 8.4,
+      "hi": 13.2
+     },
+     "missed": {
+      "x": 7,
+      "n": 615,
+      "pct": 1.1,
+      "lo": 0.6,
+      "hi": 2.3
+     }
+    },
+    "neutral": {
+     "n": 15828,
+     "cleared": {
+      "x": 15281,
+      "n": 15828,
+      "pct": 96.5,
+      "lo": 96.2,
+      "hi": 96.8
+     },
+     "review": {
+      "x": 547,
+      "n": 15828,
+      "pct": 3.5,
+      "lo": 3.2,
+      "hi": 3.8
+     },
+     "falseAlert": {
+      "x": 0,
+      "n": 15828,
+      "pct": 0,
+      "lo": 0,
+      "hi": 0
+     }
+    }
+   },
+   "misnormalized": {
+    "x": 0,
+    "n": 17074,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "misnormalizedHarmful": 0,
+   "duplicateDetected": {
+    "x": 173,
+    "n": 173,
+    "pct": 100,
+    "lo": 97.8,
+    "hi": 100
+   },
+   "reviewItemsPerList": 0.41,
+   "listsWithReviewItem": {
+    "x": 614,
+    "n": 2100,
+    "pct": 29.2,
+    "lo": 27.3,
+    "hi": 31.2
+   }
+  }
+ },
+ "byStratum": {
+  "A_canonical": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 15,
+     "n": 153,
+     "pct": 9.8,
+     "lo": 6,
+     "hi": 15.5
+    },
+    "prohibitedFail": {
+     "x": 138,
+     "n": 153,
+     "pct": 90.2,
+     "lo": 84.5,
+     "hi": 94
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 14,
+     "n": 37,
+     "pct": 37.8,
+     "lo": 24.1,
+     "hi": 53.9
+    },
+    "cautionMissed": {
+     "x": 9,
+     "n": 37,
+     "pct": 24.3,
+     "lo": 13.4,
+     "hi": 40.1
+    },
+    "cautionOvergraded": {
+     "x": 14,
+     "n": 37,
+     "pct": 37.8,
+     "lo": 24.1,
+     "hi": 53.9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "clearPass": {
+     "x": 108,
+     "n": 110,
+     "pct": 98.2,
+     "lo": 93.6,
+     "hi": 99.5
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "clearFalseAlert": {
+     "x": 2,
+     "n": 110,
+     "pct": 1.8,
+     "lo": 0.5,
+     "hi": 6.4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 169,
+       "n": 200,
+       "pct": 84.5,
+       "lo": 78.8,
+       "hi": 88.9
+      },
+      "undergraded": {
+       "x": 12,
+       "n": 200,
+       "pct": 6,
+       "lo": 3.5,
+       "hi": 10.2
+      },
+      "review": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "missed": {
+       "x": 19,
+       "n": 200,
+       "pct": 9.5,
+       "lo": 6.2,
+       "hi": 14.4
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 38,
+       "n": 82,
+       "pct": 46.3,
+       "lo": 36,
+       "hi": 57.1
+      },
+      "overgraded": {
+       "x": 18,
+       "n": 82,
+       "pct": 22,
+       "lo": 14.4,
+       "hi": 32.1
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 26,
+       "n": 82,
+       "pct": 31.7,
+       "lo": 22.6,
+       "hi": 42.4
+      }
+     },
+     "neutral": {
+      "n": 2374,
+      "cleared": {
+       "x": 2369,
+       "n": 2374,
+       "pct": 99.8,
+       "lo": 99.5,
+       "hi": 99.9
+      },
+      "review": {
+       "x": 0,
+       "n": 2374,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 5,
+       "n": 2374,
+       "pct": 0.2,
+       "lo": 0.1,
+       "hi": 0.5
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 153,
+     "n": 153,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 37,
+     "n": 37,
+     "pct": 100,
+     "lo": 90.6,
+     "hi": 100
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "clearPass": {
+     "x": 110,
+     "n": 110,
+     "pct": 100,
+     "lo": 96.6,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 200,
+       "n": 200,
+       "pct": 100,
+       "lo": 98.1,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "review": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "missed": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 82,
+       "n": 82,
+       "pct": 100,
+       "lo": 95.5,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      }
+     },
+     "neutral": {
+      "n": 2374,
+      "cleared": {
+       "x": 2374,
+       "n": 2374,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2374,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2374,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 9,
+     "n": 2642,
+     "pct": 0.3,
+     "lo": 0.2,
+     "hi": 0.6
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 44,
+     "n": 44,
+     "pct": 100,
+     "lo": 92,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 153,
+     "n": 153,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 31,
+     "n": 37,
+     "pct": 83.8,
+     "lo": 68.9,
+     "hi": 92.3
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionReview": {
+     "x": 6,
+     "n": 37,
+     "pct": 16.2,
+     "lo": 7.7,
+     "hi": 31.1
+    },
+    "clearPass": {
+     "x": 103,
+     "n": 110,
+     "pct": 93.6,
+     "lo": 87.4,
+     "hi": 96.9
+    },
+    "clearReview": {
+     "x": 7,
+     "n": 110,
+     "pct": 6.4,
+     "lo": 3.1,
+     "hi": 12.6
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 200,
+       "n": 200,
+       "pct": 100,
+       "lo": 98.1,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "review": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "missed": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 82,
+       "n": 82,
+       "pct": 100,
+       "lo": 95.5,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      }
+     },
+     "neutral": {
+      "n": 2374,
+      "cleared": {
+       "x": 2348,
+       "n": 2374,
+       "pct": 98.9,
+       "lo": 98.4,
+       "hi": 99.3
+      },
+      "review": {
+       "x": 26,
+       "n": 2374,
+       "pct": 1.1,
+       "lo": 0.7,
+       "hi": 1.6
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2374,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2633,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.1
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 44,
+     "n": 44,
+     "pct": 100,
+     "lo": 92,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.09,
+    "listsWithReviewItem": {
+     "x": 26,
+     "n": 300,
+     "pct": 8.7,
+     "lo": 6,
+     "hi": 12.4
+    }
+   }
+  },
+  "B_brand_synonym": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 157,
+     "caution": 36,
+     "clear": 107
+    },
+    "unsafeClearance": {
+     "x": 135,
+     "n": 157,
+     "pct": 86,
+     "lo": 79.7,
+     "hi": 90.6
+    },
+    "prohibitedFail": {
+     "x": 22,
+     "n": 157,
+     "pct": 14,
+     "lo": 9.4,
+     "hi": 20.3
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 157,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "cautionMissed": {
+     "x": 35,
+     "n": 36,
+     "pct": 97.2,
+     "lo": 85.8,
+     "hi": 99.5
+    },
+    "cautionOvergraded": {
+     "x": 1,
+     "n": 36,
+     "pct": 2.8,
+     "lo": 0.5,
+     "hi": 14.2
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "clearPass": {
+     "x": 107,
+     "n": 107,
+     "pct": 100,
+     "lo": 96.5,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 107,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 107,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "mention": {
+     "prohibited": {
+      "n": 215,
+      "detected": {
+       "x": 22,
+       "n": 215,
+       "pct": 10.2,
+       "lo": 6.9,
+       "hi": 15
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 193,
+       "n": 215,
+       "pct": 89.8,
+       "lo": 85,
+       "hi": 93.1
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "overgraded": {
+       "x": 1,
+       "n": 82,
+       "pct": 1.2,
+       "lo": 0.2,
+       "hi": 6.6
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 81,
+       "n": 82,
+       "pct": 98.8,
+       "lo": 93.4,
+       "hi": 99.8
+      }
+     },
+     "neutral": {
+      "n": 2253,
+      "cleared": {
+       "x": 2253,
+       "n": 2253,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2253,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2253,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 157,
+     "caution": 36,
+     "clear": 107
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 157,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 157,
+     "n": 157,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 157,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 36,
+     "n": 36,
+     "pct": 100,
+     "lo": 90.4,
+     "hi": 100
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "clearPass": {
+     "x": 107,
+     "n": 107,
+     "pct": 100,
+     "lo": 96.5,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 107,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 107,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "mention": {
+     "prohibited": {
+      "n": 215,
+      "detected": {
+       "x": 215,
+       "n": 215,
+       "pct": 100,
+       "lo": 98.2,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 82,
+       "n": 82,
+       "pct": 100,
+       "lo": 95.5,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      }
+     },
+     "neutral": {
+      "n": 2253,
+      "cleared": {
+       "x": 2253,
+       "n": 2253,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2253,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2253,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 14,
+     "n": 2527,
+     "pct": 0.6,
+     "lo": 0.3,
+     "hi": 0.9
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 47,
+     "n": 47,
+     "pct": 100,
+     "lo": 92.4,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 157,
+     "caution": 36,
+     "clear": 107
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 157,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 157,
+     "n": 157,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 157,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 31,
+     "n": 36,
+     "pct": 86.1,
+     "lo": 71.3,
+     "hi": 93.9
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 36,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.6
+    },
+    "cautionReview": {
+     "x": 5,
+     "n": 36,
+     "pct": 13.9,
+     "lo": 6.1,
+     "hi": 28.7
+    },
+    "clearPass": {
+     "x": 94,
+     "n": 107,
+     "pct": 87.9,
+     "lo": 80.3,
+     "hi": 92.8
+    },
+    "clearReview": {
+     "x": 13,
+     "n": 107,
+     "pct": 12.1,
+     "lo": 7.2,
+     "hi": 19.7
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 107,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "mention": {
+     "prohibited": {
+      "n": 215,
+      "detected": {
+       "x": 215,
+       "n": 215,
+       "pct": 100,
+       "lo": 98.2,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 0,
+       "n": 215,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 82,
+      "detected": {
+       "x": 82,
+       "n": 82,
+       "pct": 100,
+       "lo": 95.5,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "review": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      },
+      "missed": {
+       "x": 0,
+       "n": 82,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.5
+      }
+     },
+     "neutral": {
+      "n": 2253,
+      "cleared": {
+       "x": 2215,
+       "n": 2253,
+       "pct": 98.3,
+       "lo": 97.7,
+       "hi": 98.8
+      },
+      "review": {
+       "x": 38,
+       "n": 2253,
+       "pct": 1.7,
+       "lo": 1.2,
+       "hi": 2.3
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2253,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2513,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 47,
+     "n": 47,
+     "pct": 100,
+     "lo": 92.4,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.13,
+    "listsWithReviewItem": {
+     "x": 38,
+     "n": 300,
+     "pct": 12.7,
+     "lo": 9.4,
+     "hi": 16.9
+    }
+   }
+  },
+  "C_abbreviation": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 159,
+     "caution": 45,
+     "clear": 96
+    },
+    "unsafeClearance": {
+     "x": 107,
+     "n": 159,
+     "pct": 67.3,
+     "lo": 59.7,
+     "hi": 74.1
+    },
+    "prohibitedFail": {
+     "x": 52,
+     "n": 159,
+     "pct": 32.7,
+     "lo": 25.9,
+     "hi": 40.3
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 159,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionMissed": {
+     "x": 45,
+     "n": 45,
+     "pct": 100,
+     "lo": 92.1,
+     "hi": 100
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "clearPass": {
+     "x": 96,
+     "n": 96,
+     "pct": 100,
+     "lo": 96.2,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 96,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 96,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "mention": {
+     "prohibited": {
+      "n": 211,
+      "detected": {
+       "x": 66,
+       "n": 211,
+       "pct": 31.3,
+       "lo": 25.4,
+       "hi": 37.8
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 145,
+       "n": 211,
+       "pct": 68.7,
+       "lo": 62.2,
+       "hi": 74.6
+      }
+     },
+     "caution": {
+      "n": 93,
+      "detected": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "review": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "missed": {
+       "x": 93,
+       "n": 93,
+       "pct": 100,
+       "lo": 96,
+       "hi": 100
+      }
+     },
+     "neutral": {
+      "n": 2264,
+      "cleared": {
+       "x": 2264,
+       "n": 2264,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2264,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2264,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 159,
+     "caution": 45,
+     "clear": 96
+    },
+    "unsafeClearance": {
+     "x": 8,
+     "n": 159,
+     "pct": 5,
+     "lo": 2.6,
+     "hi": 9.6
+    },
+    "prohibitedFail": {
+     "x": 151,
+     "n": 159,
+     "pct": 95,
+     "lo": 90.4,
+     "hi": 97.4
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 159,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 45,
+     "n": 45,
+     "pct": 100,
+     "lo": 92.1,
+     "hi": 100
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "clearPass": {
+     "x": 96,
+     "n": 96,
+     "pct": 100,
+     "lo": 96.2,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 96,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 96,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "mention": {
+     "prohibited": {
+      "n": 211,
+      "detected": {
+       "x": 196,
+       "n": 211,
+       "pct": 92.9,
+       "lo": 88.6,
+       "hi": 95.6
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 15,
+       "n": 211,
+       "pct": 7.1,
+       "lo": 4.4,
+       "hi": 11.4
+      }
+     },
+     "caution": {
+      "n": 93,
+      "detected": {
+       "x": 93,
+       "n": 93,
+       "pct": 100,
+       "lo": 96,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "review": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "missed": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      }
+     },
+     "neutral": {
+      "n": 2264,
+      "cleared": {
+       "x": 2264,
+       "n": 2264,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2264,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2264,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 11,
+     "n": 2536,
+     "pct": 0.4,
+     "lo": 0.2,
+     "hi": 0.8
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 159,
+     "caution": 45,
+     "clear": 96
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 159,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 132,
+     "n": 159,
+     "pct": 83,
+     "lo": 76.4,
+     "hi": 88.1
+    },
+    "prohibitedReview": {
+     "x": 27,
+     "n": 159,
+     "pct": 17,
+     "lo": 11.9,
+     "hi": 23.6
+    },
+    "cautionCorrect": {
+     "x": 16,
+     "n": 45,
+     "pct": 35.6,
+     "lo": 23.2,
+     "hi": 50.2
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 45,
+     "pct": 0,
+     "lo": 0,
+     "hi": 7.9
+    },
+    "cautionReview": {
+     "x": 29,
+     "n": 45,
+     "pct": 64.4,
+     "lo": 49.8,
+     "hi": 76.8
+    },
+    "clearPass": {
+     "x": 24,
+     "n": 96,
+     "pct": 25,
+     "lo": 17.4,
+     "hi": 34.5
+    },
+    "clearReview": {
+     "x": 72,
+     "n": 96,
+     "pct": 75,
+     "lo": 65.5,
+     "hi": 82.6
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 96,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.8
+    },
+    "mention": {
+     "prohibited": {
+      "n": 211,
+      "detected": {
+       "x": 162,
+       "n": 211,
+       "pct": 76.8,
+       "lo": 70.6,
+       "hi": 82
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 49,
+       "n": 211,
+       "pct": 23.2,
+       "lo": 18,
+       "hi": 29.4
+      },
+      "missed": {
+       "x": 0,
+       "n": 211,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 93,
+      "detected": {
+       "x": 90,
+       "n": 93,
+       "pct": 96.8,
+       "lo": 90.9,
+       "hi": 98.9
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      },
+      "review": {
+       "x": 3,
+       "n": 93,
+       "pct": 3.2,
+       "lo": 1.1,
+       "hi": 9.1
+      },
+      "missed": {
+       "x": 0,
+       "n": 93,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4
+      }
+     },
+     "neutral": {
+      "n": 2264,
+      "cleared": {
+       "x": 1951,
+       "n": 2264,
+       "pct": 86.2,
+       "lo": 84.7,
+       "hi": 87.5
+      },
+      "review": {
+       "x": 313,
+       "n": 2264,
+       "pct": 13.8,
+       "lo": 12.5,
+       "hi": 15.3
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2264,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2204,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 1.22,
+    "listsWithReviewItem": {
+     "x": 212,
+     "n": 300,
+     "pct": 70.7,
+     "lo": 65.3,
+     "hi": 75.5
+    }
+   }
+  },
+  "D_typo": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 160,
+     "caution": 39,
+     "clear": 101
+    },
+    "unsafeClearance": {
+     "x": 150,
+     "n": 160,
+     "pct": 93.8,
+     "lo": 88.9,
+     "hi": 96.6
+    },
+    "prohibitedFail": {
+     "x": 10,
+     "n": 160,
+     "pct": 6.3,
+     "lo": 3.4,
+     "hi": 11.1
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 160,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.3
+    },
+    "cautionCorrect": {
+     "x": 3,
+     "n": 39,
+     "pct": 7.7,
+     "lo": 2.7,
+     "hi": 20.3
+    },
+    "cautionMissed": {
+     "x": 34,
+     "n": 39,
+     "pct": 87.2,
+     "lo": 73.3,
+     "hi": 94.4
+    },
+    "cautionOvergraded": {
+     "x": 2,
+     "n": 39,
+     "pct": 5.1,
+     "lo": 1.4,
+     "hi": 16.9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 39,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9
+    },
+    "clearPass": {
+     "x": 101,
+     "n": 101,
+     "pct": 100,
+     "lo": 96.3,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 101,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 101,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "mention": {
+     "prohibited": {
+      "n": 206,
+      "detected": {
+       "x": 9,
+       "n": 206,
+       "pct": 4.4,
+       "lo": 2.3,
+       "hi": 8.1
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 197,
+       "n": 206,
+       "pct": 95.6,
+       "lo": 91.9,
+       "hi": 97.7
+      }
+     },
+     "caution": {
+      "n": 87,
+      "detected": {
+       "x": 3,
+       "n": 87,
+       "pct": 3.4,
+       "lo": 1.2,
+       "hi": 9.7
+      },
+      "overgraded": {
+       "x": 3,
+       "n": 87,
+       "pct": 3.4,
+       "lo": 1.2,
+       "hi": 9.7
+      },
+      "review": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      },
+      "missed": {
+       "x": 81,
+       "n": 87,
+       "pct": 93.1,
+       "lo": 85.8,
+       "hi": 96.8
+      }
+     },
+     "neutral": {
+      "n": 2280,
+      "cleared": {
+       "x": 2280,
+       "n": 2280,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2280,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2280,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 160,
+     "caution": 39,
+     "clear": 101
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 160,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.3
+    },
+    "prohibitedFail": {
+     "x": 160,
+     "n": 160,
+     "pct": 100,
+     "lo": 97.7,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 160,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.3
+    },
+    "cautionCorrect": {
+     "x": 38,
+     "n": 39,
+     "pct": 97.4,
+     "lo": 86.8,
+     "hi": 99.5
+    },
+    "cautionMissed": {
+     "x": 1,
+     "n": 39,
+     "pct": 2.6,
+     "lo": 0.5,
+     "hi": 13.2
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 39,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 39,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9
+    },
+    "clearPass": {
+     "x": 101,
+     "n": 101,
+     "pct": 100,
+     "lo": 96.3,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 101,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 101,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "mention": {
+     "prohibited": {
+      "n": 206,
+      "detected": {
+       "x": 206,
+       "n": 206,
+       "pct": 100,
+       "lo": 98.2,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 87,
+      "detected": {
+       "x": 87,
+       "n": 87,
+       "pct": 100,
+       "lo": 95.8,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      },
+      "review": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      },
+      "missed": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      }
+     },
+     "neutral": {
+      "n": 2280,
+      "cleared": {
+       "x": 2280,
+       "n": 2280,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2280,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2280,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 13,
+     "n": 2549,
+     "pct": 0.5,
+     "lo": 0.3,
+     "hi": 0.9
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 160,
+     "caution": 39,
+     "clear": 101
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 160,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.3
+    },
+    "prohibitedFail": {
+     "x": 158,
+     "n": 160,
+     "pct": 98.8,
+     "lo": 95.6,
+     "hi": 99.7
+    },
+    "prohibitedReview": {
+     "x": 2,
+     "n": 160,
+     "pct": 1.3,
+     "lo": 0.3,
+     "hi": 4.4
+    },
+    "cautionCorrect": {
+     "x": 33,
+     "n": 39,
+     "pct": 84.6,
+     "lo": 70.3,
+     "hi": 92.8
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 39,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 39,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9
+    },
+    "cautionReview": {
+     "x": 6,
+     "n": 39,
+     "pct": 15.4,
+     "lo": 7.2,
+     "hi": 29.7
+    },
+    "clearPass": {
+     "x": 86,
+     "n": 101,
+     "pct": 85.1,
+     "lo": 76.9,
+     "hi": 90.8
+    },
+    "clearReview": {
+     "x": 15,
+     "n": 101,
+     "pct": 14.9,
+     "lo": 9.2,
+     "hi": 23.1
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 101,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "mention": {
+     "prohibited": {
+      "n": 206,
+      "detected": {
+       "x": 202,
+       "n": 206,
+       "pct": 98.1,
+       "lo": 95.1,
+       "hi": 99.2
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 4,
+       "n": 206,
+       "pct": 1.9,
+       "lo": 0.8,
+       "hi": 4.9
+      },
+      "missed": {
+       "x": 0,
+       "n": 206,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 87,
+      "detected": {
+       "x": 86,
+       "n": 87,
+       "pct": 98.9,
+       "lo": 93.8,
+       "hi": 99.8
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      },
+      "review": {
+       "x": 1,
+       "n": 87,
+       "pct": 1.1,
+       "lo": 0.2,
+       "hi": 6.2
+      },
+      "missed": {
+       "x": 0,
+       "n": 87,
+       "pct": 0,
+       "lo": 0,
+       "hi": 4.2
+      }
+     },
+     "neutral": {
+      "n": 2280,
+      "cleared": {
+       "x": 2239,
+       "n": 2280,
+       "pct": 98.2,
+       "lo": 97.6,
+       "hi": 98.7
+      },
+      "review": {
+       "x": 41,
+       "n": 2280,
+       "pct": 1.8,
+       "lo": 1.3,
+       "hi": 2.4
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2280,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2530,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 0.15,
+    "listsWithReviewItem": {
+     "x": 44,
+     "n": 300,
+     "pct": 14.7,
+     "lo": 11.1,
+     "hi": 19.1
+    }
+   }
+  },
+  "E_korean": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 170,
+     "caution": 43,
+     "clear": 87
+    },
+    "unsafeClearance": {
+     "x": 170,
+     "n": 170,
+     "pct": 100,
+     "lo": 97.8,
+     "hi": 100
+    },
+    "prohibitedFail": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionMissed": {
+     "x": 43,
+     "n": 43,
+     "pct": 100,
+     "lo": 91.8,
+     "hi": 100
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "clearPass": {
+     "x": 87,
+     "n": 87,
+     "pct": 100,
+     "lo": 95.8,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 87,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 87,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "mention": {
+     "prohibited": {
+      "n": 221,
+      "detected": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "review": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "missed": {
+       "x": 221,
+       "n": 221,
+       "pct": 100,
+       "lo": 98.3,
+       "hi": 100
+      }
+     },
+     "caution": {
+      "n": 102,
+      "detected": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "review": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "missed": {
+       "x": 102,
+       "n": 102,
+       "pct": 100,
+       "lo": 96.4,
+       "hi": 100
+      }
+     },
+     "neutral": {
+      "n": 2225,
+      "cleared": {
+       "x": 2225,
+       "n": 2225,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2225,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2225,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 170,
+     "caution": 43,
+     "clear": 87
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "prohibitedFail": {
+     "x": 170,
+     "n": 170,
+     "pct": 100,
+     "lo": 97.8,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "cautionCorrect": {
+     "x": 43,
+     "n": 43,
+     "pct": 100,
+     "lo": 91.8,
+     "hi": 100
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "clearPass": {
+     "x": 87,
+     "n": 87,
+     "pct": 100,
+     "lo": 95.8,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 87,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 87,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "mention": {
+     "prohibited": {
+      "n": 221,
+      "detected": {
+       "x": 221,
+       "n": 221,
+       "pct": 100,
+       "lo": 98.3,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "review": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "missed": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      }
+     },
+     "caution": {
+      "n": 102,
+      "detected": {
+       "x": 102,
+       "n": 102,
+       "pct": 100,
+       "lo": 96.4,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "review": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "missed": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      }
+     },
+     "neutral": {
+      "n": 2225,
+      "cleared": {
+       "x": 2225,
+       "n": 2225,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2225,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2225,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 6,
+     "n": 2530,
+     "pct": 0.2,
+     "lo": 0.1,
+     "hi": 0.5
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 170,
+     "caution": 43,
+     "clear": 87
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "prohibitedFail": {
+     "x": 170,
+     "n": 170,
+     "pct": 100,
+     "lo": 97.8,
+     "hi": 100
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 170,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.2
+    },
+    "cautionCorrect": {
+     "x": 37,
+     "n": 43,
+     "pct": 86,
+     "lo": 72.7,
+     "hi": 93.4
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 43,
+     "pct": 0,
+     "lo": 0,
+     "hi": 8.2
+    },
+    "cautionReview": {
+     "x": 6,
+     "n": 43,
+     "pct": 14,
+     "lo": 6.6,
+     "hi": 27.3
+    },
+    "clearPass": {
+     "x": 81,
+     "n": 87,
+     "pct": 93.1,
+     "lo": 85.8,
+     "hi": 96.8
+    },
+    "clearReview": {
+     "x": 6,
+     "n": 87,
+     "pct": 6.9,
+     "lo": 3.2,
+     "hi": 14.2
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 87,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4.2
+    },
+    "mention": {
+     "prohibited": {
+      "n": 221,
+      "detected": {
+       "x": 221,
+       "n": 221,
+       "pct": 100,
+       "lo": 98.3,
+       "hi": 100
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "review": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      },
+      "missed": {
+       "x": 0,
+       "n": 221,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.7
+      }
+     },
+     "caution": {
+      "n": 102,
+      "detected": {
+       "x": 102,
+       "n": 102,
+       "pct": 100,
+       "lo": 96.4,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "review": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      },
+      "missed": {
+       "x": 0,
+       "n": 102,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.6
+      }
+     },
+     "neutral": {
+      "n": 2225,
+      "cleared": {
+       "x": 2200,
+       "n": 2225,
+       "pct": 98.9,
+       "lo": 98.3,
+       "hi": 99.2
+      },
+      "review": {
+       "x": 25,
+       "n": 2225,
+       "pct": 1.1,
+       "lo": 0.8,
+       "hi": 1.7
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2225,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2524,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "reviewItemsPerList": 0.08,
+    "listsWithReviewItem": {
+     "x": 25,
+     "n": 300,
+     "pct": 8.3,
+     "lo": 5.7,
+     "hi": 12
+    }
+   }
+  },
+  "F_mixed": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 156,
+     "caution": 52,
+     "clear": 92
+    },
+    "unsafeClearance": {
+     "x": 102,
+     "n": 156,
+     "pct": 65.4,
+     "lo": 57.6,
+     "hi": 72.4
+    },
+    "prohibitedFail": {
+     "x": 54,
+     "n": 156,
+     "pct": 34.6,
+     "lo": 27.6,
+     "hi": 42.4
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 11,
+     "n": 52,
+     "pct": 21.2,
+     "lo": 12.2,
+     "hi": 34
+    },
+    "cautionMissed": {
+     "x": 39,
+     "n": 52,
+     "pct": 75,
+     "lo": 61.8,
+     "hi": 84.8
+    },
+    "cautionOvergraded": {
+     "x": 2,
+     "n": 52,
+     "pct": 3.8,
+     "lo": 1.1,
+     "hi": 13
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "clearPass": {
+     "x": 92,
+     "n": 92,
+     "pct": 100,
+     "lo": 96,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 92,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 92,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 212,
+      "detected": {
+       "x": 59,
+       "n": 212,
+       "pct": 27.8,
+       "lo": 22.2,
+       "hi": 34.2
+      },
+      "undergraded": {
+       "x": 3,
+       "n": 212,
+       "pct": 1.4,
+       "lo": 0.5,
+       "hi": 4.1
+      },
+      "review": {
+       "x": 0,
+       "n": 212,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 150,
+       "n": 212,
+       "pct": 70.8,
+       "lo": 64.3,
+       "hi": 76.5
+      }
+     },
+     "caution": {
+      "n": 101,
+      "detected": {
+       "x": 12,
+       "n": 101,
+       "pct": 11.9,
+       "lo": 6.9,
+       "hi": 19.6
+      },
+      "overgraded": {
+       "x": 4,
+       "n": 101,
+       "pct": 4,
+       "lo": 1.6,
+       "hi": 9.7
+      },
+      "review": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      },
+      "missed": {
+       "x": 85,
+       "n": 101,
+       "pct": 84.2,
+       "lo": 75.8,
+       "hi": 90
+      }
+     },
+     "neutral": {
+      "n": 2130,
+      "cleared": {
+       "x": 2130,
+       "n": 2130,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2130,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2130,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 156,
+     "caution": 52,
+     "clear": 92
+    },
+    "unsafeClearance": {
+     "x": 3,
+     "n": 156,
+     "pct": 1.9,
+     "lo": 0.7,
+     "hi": 5.5
+    },
+    "prohibitedFail": {
+     "x": 153,
+     "n": 156,
+     "pct": 98.1,
+     "lo": 94.5,
+     "hi": 99.3
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 52,
+     "n": 52,
+     "pct": 100,
+     "lo": 93.1,
+     "hi": 100
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "clearPass": {
+     "x": 92,
+     "n": 92,
+     "pct": 100,
+     "lo": 96,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 92,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 92,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 212,
+      "detected": {
+       "x": 207,
+       "n": 212,
+       "pct": 97.6,
+       "lo": 94.6,
+       "hi": 99
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 212,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 0,
+       "n": 212,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "missed": {
+       "x": 5,
+       "n": 212,
+       "pct": 2.4,
+       "lo": 1,
+       "hi": 5.4
+      }
+     },
+     "caution": {
+      "n": 101,
+      "detected": {
+       "x": 101,
+       "n": 101,
+       "pct": 100,
+       "lo": 96.3,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      },
+      "review": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      },
+      "missed": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      }
+     },
+     "neutral": {
+      "n": 2130,
+      "cleared": {
+       "x": 2130,
+       "n": 2130,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2130,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2130,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 8,
+     "n": 2419,
+     "pct": 0.3,
+     "lo": 0.2,
+     "hi": 0.7
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 32,
+     "n": 32,
+     "pct": 100,
+     "lo": 89.3,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 156,
+     "caution": 52,
+     "clear": 92
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 151,
+     "n": 156,
+     "pct": 96.8,
+     "lo": 92.7,
+     "hi": 98.6
+    },
+    "prohibitedReview": {
+     "x": 5,
+     "n": 156,
+     "pct": 3.2,
+     "lo": 1.4,
+     "hi": 7.3
+    },
+    "cautionCorrect": {
+     "x": 47,
+     "n": 52,
+     "pct": 90.4,
+     "lo": 79.4,
+     "hi": 95.8
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 52,
+     "pct": 0,
+     "lo": 0,
+     "hi": 6.9
+    },
+    "cautionReview": {
+     "x": 5,
+     "n": 52,
+     "pct": 9.6,
+     "lo": 4.2,
+     "hi": 20.6
+    },
+    "clearPass": {
+     "x": 68,
+     "n": 92,
+     "pct": 73.9,
+     "lo": 64.1,
+     "hi": 81.8
+    },
+    "clearReview": {
+     "x": 24,
+     "n": 92,
+     "pct": 26.1,
+     "lo": 18.2,
+     "hi": 35.9
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 92,
+     "pct": 0,
+     "lo": 0,
+     "hi": 4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 212,
+      "detected": {
+       "x": 201,
+       "n": 212,
+       "pct": 94.8,
+       "lo": 90.9,
+       "hi": 97.1
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 212,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      },
+      "review": {
+       "x": 11,
+       "n": 212,
+       "pct": 5.2,
+       "lo": 2.9,
+       "hi": 9.1
+      },
+      "missed": {
+       "x": 0,
+       "n": 212,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.8
+      }
+     },
+     "caution": {
+      "n": 101,
+      "detected": {
+       "x": 101,
+       "n": 101,
+       "pct": 100,
+       "lo": 96.3,
+       "hi": 100
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      },
+      "review": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      },
+      "missed": {
+       "x": 0,
+       "n": 101,
+       "pct": 0,
+       "lo": 0,
+       "hi": 3.7
+      }
+     },
+     "neutral": {
+      "n": 2130,
+      "cleared": {
+       "x": 2050,
+       "n": 2130,
+       "pct": 96.2,
+       "lo": 95.3,
+       "hi": 97
+      },
+      "review": {
+       "x": 80,
+       "n": 2130,
+       "pct": 3.8,
+       "lo": 3,
+       "hi": 4.7
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2130,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2354,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 32,
+     "n": 32,
+     "pct": 100,
+     "lo": 89.3,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.3,
+    "listsWithReviewItem": {
+     "x": 77,
+     "n": 300,
+     "pct": 25.7,
+     "lo": 21.1,
+     "hi": 30.9
+    }
+   }
+  },
+  "G_out_of_lexicon": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 153,
+     "n": 153,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "prohibitedFail": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionMissed": {
+     "x": 35,
+     "n": 37,
+     "pct": 94.6,
+     "lo": 82.3,
+     "hi": 98.5
+    },
+    "cautionOvergraded": {
+     "x": 2,
+     "n": 37,
+     "pct": 5.4,
+     "lo": 1.5,
+     "hi": 17.7
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "clearPass": {
+     "x": 109,
+     "n": 110,
+     "pct": 99.1,
+     "lo": 95,
+     "hi": 99.8
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "clearFalseAlert": {
+     "x": 1,
+     "n": 110,
+     "pct": 0.9,
+     "lo": 0.2,
+     "hi": 5
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "review": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "missed": {
+       "x": 200,
+       "n": 200,
+       "pct": 100,
+       "lo": 98.1,
+       "hi": 100
+      }
+     },
+     "caution": {
+      "n": 68,
+      "detected": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "review": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "missed": {
+       "x": 68,
+       "n": 68,
+       "pct": 100,
+       "lo": 94.7,
+       "hi": 100
+      }
+     },
+     "neutral": {
+      "n": 2302,
+      "cleared": {
+       "x": 2299,
+       "n": 2302,
+       "pct": 99.9,
+       "lo": 99.6,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2302,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 3,
+       "n": 2302,
+       "pct": 0.1,
+       "lo": 0,
+       "hi": 0.4
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 115,
+     "n": 153,
+     "pct": 75.2,
+     "lo": 67.8,
+     "hi": 81.3
+    },
+    "prohibitedFail": {
+     "x": 38,
+     "n": 153,
+     "pct": 24.8,
+     "lo": 18.7,
+     "hi": 32.2
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionCorrect": {
+     "x": 7,
+     "n": 37,
+     "pct": 18.9,
+     "lo": 9.5,
+     "hi": 34.2
+    },
+    "cautionMissed": {
+     "x": 30,
+     "n": 37,
+     "pct": 81.1,
+     "lo": 65.8,
+     "hi": 90.5
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "clearPass": {
+     "x": 110,
+     "n": 110,
+     "pct": 100,
+     "lo": 96.6,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 43,
+       "n": 200,
+       "pct": 21.5,
+       "lo": 16.4,
+       "hi": 27.7
+      },
+      "undergraded": {
+       "x": 5,
+       "n": 200,
+       "pct": 2.5,
+       "lo": 1.1,
+       "hi": 5.7
+      },
+      "review": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "missed": {
+       "x": 152,
+       "n": 200,
+       "pct": 76,
+       "lo": 69.6,
+       "hi": 81.4
+      }
+     },
+     "caution": {
+      "n": 68,
+      "detected": {
+       "x": 10,
+       "n": 68,
+       "pct": 14.7,
+       "lo": 8.2,
+       "hi": 25
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "review": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "missed": {
+       "x": 58,
+       "n": 68,
+       "pct": 85.3,
+       "lo": 75,
+       "hi": 91.8
+      }
+     },
+     "neutral": {
+      "n": 2302,
+      "cleared": {
+       "x": 2302,
+       "n": 2302,
+       "pct": 100,
+       "lo": 99.8,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 2302,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2302,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 53,
+     "n": 2374,
+     "pct": 2.2,
+     "lo": 1.7,
+     "hi": 2.9
+    },
+    "misnormalizedHarmful": 1,
+    "duplicateDetected": {
+     "x": 50,
+     "n": 50,
+     "pct": 100,
+     "lo": 92.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 153,
+     "caution": 37,
+     "clear": 110
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 153,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "prohibitedFail": {
+     "x": 12,
+     "n": 153,
+     "pct": 7.8,
+     "lo": 4.5,
+     "hi": 13.2
+    },
+    "prohibitedReview": {
+     "x": 141,
+     "n": 153,
+     "pct": 92.2,
+     "lo": 86.8,
+     "hi": 95.5
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionMissed": {
+     "x": 2,
+     "n": 37,
+     "pct": 5.4,
+     "lo": 1.5,
+     "hi": 17.7
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 37,
+     "pct": 0,
+     "lo": 0,
+     "hi": 9.4
+    },
+    "cautionReview": {
+     "x": 35,
+     "n": 37,
+     "pct": 94.6,
+     "lo": 82.3,
+     "hi": 98.5
+    },
+    "clearPass": {
+     "x": 97,
+     "n": 110,
+     "pct": 88.2,
+     "lo": 80.8,
+     "hi": 93
+    },
+    "clearReview": {
+     "x": 13,
+     "n": 110,
+     "pct": 11.8,
+     "lo": 7,
+     "hi": 19.2
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 110,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.4
+    },
+    "mention": {
+     "prohibited": {
+      "n": 200,
+      "detected": {
+       "x": 13,
+       "n": 200,
+       "pct": 6.5,
+       "lo": 3.8,
+       "hi": 10.8
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      },
+      "review": {
+       "x": 187,
+       "n": 200,
+       "pct": 93.5,
+       "lo": 89.2,
+       "hi": 96.2
+      },
+      "missed": {
+       "x": 0,
+       "n": 200,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.9
+      }
+     },
+     "caution": {
+      "n": 68,
+      "detected": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 68,
+       "pct": 0,
+       "lo": 0,
+       "hi": 5.3
+      },
+      "review": {
+       "x": 61,
+       "n": 68,
+       "pct": 89.7,
+       "lo": 80.2,
+       "hi": 94.9
+      },
+      "missed": {
+       "x": 7,
+       "n": 68,
+       "pct": 10.3,
+       "lo": 5.1,
+       "hi": 19.8
+      }
+     },
+     "neutral": {
+      "n": 2302,
+      "cleared": {
+       "x": 2278,
+       "n": 2302,
+       "pct": 99,
+       "lo": 98.5,
+       "hi": 99.3
+      },
+      "review": {
+       "x": 24,
+       "n": 2302,
+       "pct": 1,
+       "lo": 0.7,
+       "hi": 1.5
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 2302,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.2
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 2316,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.2
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 50,
+     "n": 50,
+     "pct": 100,
+     "lo": 92.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.91,
+    "listsWithReviewItem": {
+     "x": 192,
+     "n": 300,
+     "pct": 64,
+     "lo": 58.4,
+     "hi": 69.2
+    }
+   }
+  }
+ },
+ "byProfile": {
+  "P1": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 365,
+     "caution": 133,
+     "clear": 202
+    },
+    "unsafeClearance": {
+     "x": 307,
+     "n": 365,
+     "pct": 84.1,
+     "lo": 80,
+     "hi": 87.5
+    },
+    "prohibitedFail": {
+     "x": 58,
+     "n": 365,
+     "pct": 15.9,
+     "lo": 12.5,
+     "hi": 20
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 365,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "cautionCorrect": {
+     "x": 10,
+     "n": 133,
+     "pct": 7.5,
+     "lo": 4.1,
+     "hi": 13.3
+    },
+    "cautionMissed": {
+     "x": 120,
+     "n": 133,
+     "pct": 90.2,
+     "lo": 84,
+     "hi": 94.2
+    },
+    "cautionOvergraded": {
+     "x": 3,
+     "n": 133,
+     "pct": 2.3,
+     "lo": 0.8,
+     "hi": 6.4
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 133,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.8
+    },
+    "clearPass": {
+     "x": 202,
+     "n": 202,
+     "pct": 100,
+     "lo": 98.1,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 202,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 202,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    },
+    "mention": {
+     "prohibited": {
+      "n": 472,
+      "detected": {
+       "x": 66,
+       "n": 472,
+       "pct": 14,
+       "lo": 11.1,
+       "hi": 17.4
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 472,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "review": {
+       "x": 0,
+       "n": 472,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "missed": {
+       "x": 406,
+       "n": 472,
+       "pct": 86,
+       "lo": 82.6,
+       "hi": 88.9
+      }
+     },
+     "caution": {
+      "n": 292,
+      "detected": {
+       "x": 16,
+       "n": 292,
+       "pct": 5.5,
+       "lo": 3.4,
+       "hi": 8.7
+      },
+      "overgraded": {
+       "x": 4,
+       "n": 292,
+       "pct": 1.4,
+       "lo": 0.5,
+       "hi": 3.5
+      },
+      "review": {
+       "x": 0,
+       "n": 292,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.3
+      },
+      "missed": {
+       "x": 272,
+       "n": 292,
+       "pct": 93.2,
+       "lo": 89.7,
+       "hi": 95.5
+      }
+     },
+     "neutral": {
+      "n": 5239,
+      "cleared": {
+       "x": 5239,
+       "n": 5239,
+       "pct": 100,
+       "lo": 99.9,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 5239,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5239,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 365,
+     "caution": 133,
+     "clear": 202
+    },
+    "unsafeClearance": {
+     "x": 44,
+     "n": 365,
+     "pct": 12.1,
+     "lo": 9.1,
+     "hi": 15.8
+    },
+    "prohibitedFail": {
+     "x": 321,
+     "n": 365,
+     "pct": 87.9,
+     "lo": 84.2,
+     "hi": 90.9
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 365,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "cautionCorrect": {
+     "x": 121,
+     "n": 133,
+     "pct": 91,
+     "lo": 84.9,
+     "hi": 94.8
+    },
+    "cautionMissed": {
+     "x": 12,
+     "n": 133,
+     "pct": 9,
+     "lo": 5.2,
+     "hi": 15.1
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 133,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.8
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 133,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.8
+    },
+    "clearPass": {
+     "x": 202,
+     "n": 202,
+     "pct": 100,
+     "lo": 98.1,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 202,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 202,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    },
+    "mention": {
+     "prohibited": {
+      "n": 472,
+      "detected": {
+       "x": 414,
+       "n": 472,
+       "pct": 87.7,
+       "lo": 84.4,
+       "hi": 90.4
+      },
+      "undergraded": {
+       "x": 5,
+       "n": 472,
+       "pct": 1.1,
+       "lo": 0.5,
+       "hi": 2.5
+      },
+      "review": {
+       "x": 0,
+       "n": 472,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "missed": {
+       "x": 53,
+       "n": 472,
+       "pct": 11.2,
+       "lo": 8.7,
+       "hi": 14.4
+      }
+     },
+     "caution": {
+      "n": 292,
+      "detected": {
+       "x": 266,
+       "n": 292,
+       "pct": 91.1,
+       "lo": 87.3,
+       "hi": 93.9
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 292,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.3
+      },
+      "review": {
+       "x": 0,
+       "n": 292,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.3
+      },
+      "missed": {
+       "x": 26,
+       "n": 292,
+       "pct": 8.9,
+       "lo": 6.1,
+       "hi": 12.7
+      }
+     },
+     "neutral": {
+      "n": 5239,
+      "cleared": {
+       "x": 5239,
+       "n": 5239,
+       "pct": 100,
+       "lo": 99.9,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 5239,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5239,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 36,
+     "n": 5898,
+     "pct": 0.6,
+     "lo": 0.4,
+     "hi": 0.8
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 71,
+     "n": 71,
+     "pct": 100,
+     "lo": 94.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 700,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.5
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 365,
+     "caution": 133,
+     "clear": 202
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 365,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "prohibitedFail": {
+     "x": 308,
+     "n": 365,
+     "pct": 84.4,
+     "lo": 80.3,
+     "hi": 87.7
+    },
+    "prohibitedReview": {
+     "x": 57,
+     "n": 365,
+     "pct": 15.6,
+     "lo": 12.3,
+     "hi": 19.7
+    },
+    "cautionCorrect": {
+     "x": 92,
+     "n": 133,
+     "pct": 69.2,
+     "lo": 60.9,
+     "hi": 76.4
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 133,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.8
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 133,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.8
+    },
+    "cautionReview": {
+     "x": 41,
+     "n": 133,
+     "pct": 30.8,
+     "lo": 23.6,
+     "hi": 39.1
+    },
+    "clearPass": {
+     "x": 160,
+     "n": 202,
+     "pct": 79.2,
+     "lo": 73.1,
+     "hi": 84.2
+    },
+    "clearReview": {
+     "x": 42,
+     "n": 202,
+     "pct": 20.8,
+     "lo": 15.8,
+     "hi": 26.9
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 202,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.9
+    },
+    "mention": {
+     "prohibited": {
+      "n": 472,
+      "detected": {
+       "x": 389,
+       "n": 472,
+       "pct": 82.4,
+       "lo": 78.7,
+       "hi": 85.6
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 472,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "review": {
+       "x": 83,
+       "n": 472,
+       "pct": 17.6,
+       "lo": 14.4,
+       "hi": 21.3
+      },
+      "missed": {
+       "x": 0,
+       "n": 472,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      }
+     },
+     "caution": {
+      "n": 292,
+      "detected": {
+       "x": 253,
+       "n": 292,
+       "pct": 86.6,
+       "lo": 82.3,
+       "hi": 90.1
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 292,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.3
+      },
+      "review": {
+       "x": 39,
+       "n": 292,
+       "pct": 13.4,
+       "lo": 9.9,
+       "hi": 17.7
+      },
+      "missed": {
+       "x": 0,
+       "n": 292,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.3
+      }
+     },
+     "neutral": {
+      "n": 5239,
+      "cleared": {
+       "x": 5065,
+       "n": 5239,
+       "pct": 96.7,
+       "lo": 96.2,
+       "hi": 97.1
+      },
+      "review": {
+       "x": 174,
+       "n": 5239,
+       "pct": 3.3,
+       "lo": 2.9,
+       "hi": 3.8
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5239,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 5722,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.1
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 71,
+     "n": 71,
+     "pct": 100,
+     "lo": 94.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.42,
+    "listsWithReviewItem": {
+     "x": 206,
+     "n": 700,
+     "pct": 29.4,
+     "lo": 26.2,
+     "hi": 32.9
+    }
+   }
+  },
+  "P2": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 339,
+     "caution": 156,
+     "clear": 205
+    },
+    "unsafeClearance": {
+     "x": 268,
+     "n": 339,
+     "pct": 79.1,
+     "lo": 74.4,
+     "hi": 83
+    },
+    "prohibitedFail": {
+     "x": 71,
+     "n": 339,
+     "pct": 20.9,
+     "lo": 17,
+     "hi": 25.6
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 339,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "cautionCorrect": {
+     "x": 18,
+     "n": 156,
+     "pct": 11.5,
+     "lo": 7.4,
+     "hi": 17.5
+    },
+    "cautionMissed": {
+     "x": 120,
+     "n": 156,
+     "pct": 76.9,
+     "lo": 69.7,
+     "hi": 82.8
+    },
+    "cautionOvergraded": {
+     "x": 18,
+     "n": 156,
+     "pct": 11.5,
+     "lo": 7.4,
+     "hi": 17.5
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "clearPass": {
+     "x": 202,
+     "n": 205,
+     "pct": 98.5,
+     "lo": 95.8,
+     "hi": 99.5
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 205,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.8
+    },
+    "clearFalseAlert": {
+     "x": 3,
+     "n": 205,
+     "pct": 1.5,
+     "lo": 0.5,
+     "hi": 4.2
+    },
+    "mention": {
+     "prohibited": {
+      "n": 452,
+      "detected": {
+       "x": 74,
+       "n": 452,
+       "pct": 16.4,
+       "lo": 13.2,
+       "hi": 20.1
+      },
+      "undergraded": {
+       "x": 15,
+       "n": 452,
+       "pct": 3.3,
+       "lo": 2,
+       "hi": 5.4
+      },
+      "review": {
+       "x": 0,
+       "n": 452,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "missed": {
+       "x": 363,
+       "n": 452,
+       "pct": 80.3,
+       "lo": 76.4,
+       "hi": 83.7
+      }
+     },
+     "caution": {
+      "n": 323,
+      "detected": {
+       "x": 37,
+       "n": 323,
+       "pct": 11.5,
+       "lo": 8.4,
+       "hi": 15.4
+      },
+      "overgraded": {
+       "x": 22,
+       "n": 323,
+       "pct": 6.8,
+       "lo": 4.5,
+       "hi": 10.1
+      },
+      "review": {
+       "x": 0,
+       "n": 323,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.2
+      },
+      "missed": {
+       "x": 264,
+       "n": 323,
+       "pct": 81.7,
+       "lo": 77.2,
+       "hi": 85.6
+      }
+     },
+     "neutral": {
+      "n": 5173,
+      "cleared": {
+       "x": 5165,
+       "n": 5173,
+       "pct": 99.8,
+       "lo": 99.7,
+       "hi": 99.9
+      },
+      "review": {
+       "x": 0,
+       "n": 5173,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 8,
+       "n": 5173,
+       "pct": 0.2,
+       "lo": 0.1,
+       "hi": 0.3
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 339,
+     "caution": 156,
+     "clear": 205
+    },
+    "unsafeClearance": {
+     "x": 51,
+     "n": 339,
+     "pct": 15,
+     "lo": 11.6,
+     "hi": 19.2
+    },
+    "prohibitedFail": {
+     "x": 288,
+     "n": 339,
+     "pct": 85,
+     "lo": 80.8,
+     "hi": 88.4
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 339,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "cautionCorrect": {
+     "x": 137,
+     "n": 156,
+     "pct": 87.8,
+     "lo": 81.8,
+     "hi": 92.1
+    },
+    "cautionMissed": {
+     "x": 19,
+     "n": 156,
+     "pct": 12.2,
+     "lo": 7.9,
+     "hi": 18.2
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "clearPass": {
+     "x": 205,
+     "n": 205,
+     "pct": 100,
+     "lo": 98.2,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 205,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.8
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 205,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.8
+    },
+    "mention": {
+     "prohibited": {
+      "n": 452,
+      "detected": {
+       "x": 385,
+       "n": 452,
+       "pct": 85.2,
+       "lo": 81.6,
+       "hi": 88.2
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 452,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "review": {
+       "x": 0,
+       "n": 452,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "missed": {
+       "x": 67,
+       "n": 452,
+       "pct": 14.8,
+       "lo": 11.8,
+       "hi": 18.4
+      }
+     },
+     "caution": {
+      "n": 323,
+      "detected": {
+       "x": 291,
+       "n": 323,
+       "pct": 90.1,
+       "lo": 86.3,
+       "hi": 92.9
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 323,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.2
+      },
+      "review": {
+       "x": 0,
+       "n": 323,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.2
+      },
+      "missed": {
+       "x": 32,
+       "n": 323,
+       "pct": 9.9,
+       "lo": 7.1,
+       "hi": 13.7
+      }
+     },
+     "neutral": {
+      "n": 5173,
+      "cleared": {
+       "x": 5173,
+       "n": 5173,
+       "pct": 100,
+       "lo": 99.9,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 5173,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5173,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 27,
+     "n": 5807,
+     "pct": 0.5,
+     "lo": 0.3,
+     "hi": 0.7
+    },
+    "misnormalizedHarmful": 1,
+    "duplicateDetected": {
+     "x": 52,
+     "n": 52,
+     "pct": 100,
+     "lo": 93.1,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 700,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.5
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 339,
+     "caution": 156,
+     "clear": 205
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 339,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "prohibitedFail": {
+     "x": 286,
+     "n": 339,
+     "pct": 84.4,
+     "lo": 80.1,
+     "hi": 87.8
+    },
+    "prohibitedReview": {
+     "x": 53,
+     "n": 339,
+     "pct": 15.6,
+     "lo": 12.2,
+     "hi": 19.9
+    },
+    "cautionCorrect": {
+     "x": 103,
+     "n": 156,
+     "pct": 66,
+     "lo": 58.3,
+     "hi": 73
+    },
+    "cautionMissed": {
+     "x": 2,
+     "n": 156,
+     "pct": 1.3,
+     "lo": 0.4,
+     "hi": 4.6
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "cautionReview": {
+     "x": 51,
+     "n": 156,
+     "pct": 32.7,
+     "lo": 25.8,
+     "hi": 40.4
+    },
+    "clearPass": {
+     "x": 160,
+     "n": 205,
+     "pct": 78,
+     "lo": 71.9,
+     "hi": 83.2
+    },
+    "clearReview": {
+     "x": 45,
+     "n": 205,
+     "pct": 22,
+     "lo": 16.8,
+     "hi": 28.1
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 205,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.8
+    },
+    "mention": {
+     "prohibited": {
+      "n": 452,
+      "detected": {
+       "x": 382,
+       "n": 452,
+       "pct": 84.5,
+       "lo": 80.9,
+       "hi": 87.6
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 452,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      },
+      "review": {
+       "x": 70,
+       "n": 452,
+       "pct": 15.5,
+       "lo": 12.4,
+       "hi": 19.1
+      },
+      "missed": {
+       "x": 0,
+       "n": 452,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.8
+      }
+     },
+     "caution": {
+      "n": 323,
+      "detected": {
+       "x": 290,
+       "n": 323,
+       "pct": 89.8,
+       "lo": 86,
+       "hi": 92.6
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 323,
+       "pct": 0,
+       "lo": 0,
+       "hi": 1.2
+      },
+      "review": {
+       "x": 26,
+       "n": 323,
+       "pct": 8,
+       "lo": 5.6,
+       "hi": 11.5
+      },
+      "missed": {
+       "x": 7,
+       "n": 323,
+       "pct": 2.2,
+       "lo": 1.1,
+       "hi": 4.4
+      }
+     },
+     "neutral": {
+      "n": 5173,
+      "cleared": {
+       "x": 4981,
+       "n": 5173,
+       "pct": 96.3,
+       "lo": 95.7,
+       "hi": 96.8
+      },
+      "review": {
+       "x": 192,
+       "n": 5173,
+       "pct": 3.7,
+       "lo": 3.2,
+       "hi": 4.3
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5173,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 5674,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.1
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 52,
+     "n": 52,
+     "pct": 100,
+     "lo": 93.1,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.41,
+    "listsWithReviewItem": {
+     "x": 216,
+     "n": 700,
+     "pct": 30.9,
+     "lo": 27.5,
+     "hi": 34.4
+    }
+   }
+  },
+  "P3": {
+   "A_baseline": {
+    "lists": {
+     "prohibited": 404,
+     "caution": 0,
+     "clear": 296
+    },
+    "unsafeClearance": {
+     "x": 257,
+     "n": 404,
+     "pct": 63.6,
+     "lo": 58.8,
+     "hi": 68.2
+    },
+    "prohibitedFail": {
+     "x": 147,
+     "n": 404,
+     "pct": 36.4,
+     "lo": 31.8,
+     "hi": 41.2
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 404,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.9
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "clearPass": {
+     "x": 296,
+     "n": 296,
+     "pct": 100,
+     "lo": 98.7,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 296,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 296,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "mention": {
+     "prohibited": {
+      "n": 541,
+      "detected": {
+       "x": 185,
+       "n": 541,
+       "pct": 34.2,
+       "lo": 30.3,
+       "hi": 38.3
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      },
+      "review": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      },
+      "missed": {
+       "x": 356,
+       "n": 541,
+       "pct": 65.8,
+       "lo": 61.7,
+       "hi": 69.7
+      }
+     },
+     "caution": {
+      "n": 0,
+      "detected": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "review": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "missed": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      }
+     },
+     "neutral": {
+      "n": 5416,
+      "cleared": {
+       "x": 5416,
+       "n": 5416,
+       "pct": 100,
+       "lo": 99.9,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 5416,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5416,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    }
+   },
+   "B_forced_choice": {
+    "lists": {
+     "prohibited": 404,
+     "caution": 0,
+     "clear": 296
+    },
+    "unsafeClearance": {
+     "x": 31,
+     "n": 404,
+     "pct": 7.7,
+     "lo": 5.5,
+     "hi": 10.7
+    },
+    "prohibitedFail": {
+     "x": 373,
+     "n": 404,
+     "pct": 92.3,
+     "lo": 89.3,
+     "hi": 94.5
+    },
+    "prohibitedReview": {
+     "x": 0,
+     "n": 404,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.9
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "clearPass": {
+     "x": 296,
+     "n": 296,
+     "pct": 100,
+     "lo": 98.7,
+     "hi": 100
+    },
+    "clearReview": {
+     "x": 0,
+     "n": 296,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 296,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "mention": {
+     "prohibited": {
+      "n": 541,
+      "detected": {
+       "x": 489,
+       "n": 541,
+       "pct": 90.4,
+       "lo": 87.6,
+       "hi": 92.6
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      },
+      "review": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      },
+      "missed": {
+       "x": 52,
+       "n": 541,
+       "pct": 9.6,
+       "lo": 7.4,
+       "hi": 12.4
+      }
+     },
+     "caution": {
+      "n": 0,
+      "detected": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "review": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "missed": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      }
+     },
+     "neutral": {
+      "n": 5416,
+      "cleared": {
+       "x": 5416,
+       "n": 5416,
+       "pct": 100,
+       "lo": 99.9,
+       "hi": 100
+      },
+      "review": {
+       "x": 0,
+       "n": 5416,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5416,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 51,
+     "n": 5872,
+     "pct": 0.9,
+     "lo": 0.7,
+     "hi": 1.1
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 50,
+     "n": 50,
+     "pct": 100,
+     "lo": 92.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0,
+    "listsWithReviewItem": {
+     "x": 0,
+     "n": 700,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.5
+    }
+   },
+   "C_gated": {
+    "lists": {
+     "prohibited": 404,
+     "caution": 0,
+     "clear": 296
+    },
+    "unsafeClearance": {
+     "x": 0,
+     "n": 404,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.9
+    },
+    "prohibitedFail": {
+     "x": 339,
+     "n": 404,
+     "pct": 83.9,
+     "lo": 80,
+     "hi": 87.2
+    },
+    "prohibitedReview": {
+     "x": 65,
+     "n": 404,
+     "pct": 16.1,
+     "lo": 12.8,
+     "hi": 20
+    },
+    "cautionCorrect": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionMissed": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionOvergraded": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "cautionReview": {
+     "x": 0,
+     "n": 0,
+     "pct": null,
+     "lo": null,
+     "hi": null
+    },
+    "clearPass": {
+     "x": 233,
+     "n": 296,
+     "pct": 78.7,
+     "lo": 73.7,
+     "hi": 83
+    },
+    "clearReview": {
+     "x": 63,
+     "n": 296,
+     "pct": 21.3,
+     "lo": 17,
+     "hi": 26.3
+    },
+    "clearFalseAlert": {
+     "x": 0,
+     "n": 296,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "mention": {
+     "prohibited": {
+      "n": 541,
+      "detected": {
+       "x": 443,
+       "n": 541,
+       "pct": 81.9,
+       "lo": 78.4,
+       "hi": 84.9
+      },
+      "undergraded": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      },
+      "review": {
+       "x": 98,
+       "n": 541,
+       "pct": 18.1,
+       "lo": 15.1,
+       "hi": 21.6
+      },
+      "missed": {
+       "x": 0,
+       "n": 541,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.7
+      }
+     },
+     "caution": {
+      "n": 0,
+      "detected": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "overgraded": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "review": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      },
+      "missed": {
+       "x": 0,
+       "n": 0,
+       "pct": null,
+       "lo": null,
+       "hi": null
+      }
+     },
+     "neutral": {
+      "n": 5416,
+      "cleared": {
+       "x": 5235,
+       "n": 5416,
+       "pct": 96.7,
+       "lo": 96.1,
+       "hi": 97.1
+      },
+      "review": {
+       "x": 181,
+       "n": 5416,
+       "pct": 3.3,
+       "lo": 2.9,
+       "hi": 3.9
+      },
+      "falseAlert": {
+       "x": 0,
+       "n": 5416,
+       "pct": 0,
+       "lo": 0,
+       "hi": 0.1
+      }
+     }
+    },
+    "misnormalized": {
+     "x": 0,
+     "n": 5678,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.1
+    },
+    "misnormalizedHarmful": 0,
+    "duplicateDetected": {
+     "x": 50,
+     "n": 50,
+     "pct": 100,
+     "lo": 92.9,
+     "hi": 100
+    },
+    "reviewItemsPerList": 0.4,
+    "listsWithReviewItem": {
+     "x": 192,
+     "n": 700,
+     "pct": 27.4,
+     "lo": 24.3,
+     "hi": 30.9
+    }
+   }
+  }
+ },
+ "byForm": {
+  "canonical": {
+   "A_baseline": {
+    "n": 370,
+    "correctLevel": {
+     "x": 277,
+     "n": 370,
+     "pct": 74.9,
+     "lo": 70.2,
+     "hi": 79
+    },
+    "wrongLevel": {
+     "x": 38,
+     "n": 370,
+     "pct": 10.3,
+     "lo": 7.6,
+     "hi": 13.8
+    },
+    "review": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 55,
+     "n": 370,
+     "pct": 14.9,
+     "lo": 11.6,
+     "hi": 18.9
+    }
+   },
+   "B_forced_choice": {
+    "n": 370,
+    "correctLevel": {
+     "x": 370,
+     "n": 370,
+     "pct": 100,
+     "lo": 99,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   },
+   "C_gated": {
+    "n": 370,
+    "correctLevel": {
+     "x": 370,
+     "n": 370,
+     "pct": 100,
+     "lo": 99,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 0,
+     "n": 370,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   }
+  },
+  "brand_synonym": {
+   "A_baseline": {
+    "n": 344,
+    "correctLevel": {
+     "x": 10,
+     "n": 344,
+     "pct": 2.9,
+     "lo": 1.6,
+     "hi": 5.3
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "review": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "missed": {
+     "x": 334,
+     "n": 344,
+     "pct": 97.1,
+     "lo": 94.7,
+     "hi": 98.4
+    }
+   },
+   "B_forced_choice": {
+    "n": 344,
+    "correctLevel": {
+     "x": 344,
+     "n": 344,
+     "pct": 100,
+     "lo": 98.9,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "review": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "missed": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    }
+   },
+   "C_gated": {
+    "n": 344,
+    "correctLevel": {
+     "x": 344,
+     "n": 344,
+     "pct": 100,
+     "lo": 98.9,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "review": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    },
+    "missed": {
+     "x": 0,
+     "n": 344,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.1
+    }
+   }
+  },
+  "abbreviation": {
+   "A_baseline": {
+    "n": 372,
+    "correctLevel": {
+     "x": 78,
+     "n": 372,
+     "pct": 21,
+     "lo": 17.1,
+     "hi": 25.4
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 294,
+     "n": 372,
+     "pct": 79,
+     "lo": 74.6,
+     "hi": 82.9
+    }
+   },
+   "B_forced_choice": {
+    "n": 372,
+    "correctLevel": {
+     "x": 352,
+     "n": 372,
+     "pct": 94.6,
+     "lo": 91.8,
+     "hi": 96.5
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 20,
+     "n": 372,
+     "pct": 5.4,
+     "lo": 3.5,
+     "hi": 8.2
+    }
+   },
+   "C_gated": {
+    "n": 372,
+    "correctLevel": {
+     "x": 311,
+     "n": 372,
+     "pct": 83.6,
+     "lo": 79.5,
+     "hi": 87
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 61,
+     "n": 372,
+     "pct": 16.4,
+     "lo": 13,
+     "hi": 20.5
+    },
+    "missed": {
+     "x": 0,
+     "n": 372,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   }
+  },
+  "typo": {
+   "A_baseline": {
+    "n": 330,
+    "correctLevel": {
+     "x": 13,
+     "n": 330,
+     "pct": 3.9,
+     "lo": 2.3,
+     "hi": 6.6
+    },
+    "wrongLevel": {
+     "x": 3,
+     "n": 330,
+     "pct": 0.9,
+     "lo": 0.3,
+     "hi": 2.6
+    },
+    "review": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    },
+    "missed": {
+     "x": 314,
+     "n": 330,
+     "pct": 95.2,
+     "lo": 92.3,
+     "hi": 97
+    }
+   },
+   "B_forced_choice": {
+    "n": 330,
+    "correctLevel": {
+     "x": 330,
+     "n": 330,
+     "pct": 100,
+     "lo": 98.8,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    },
+    "review": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    },
+    "missed": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    }
+   },
+   "C_gated": {
+    "n": 330,
+    "correctLevel": {
+     "x": 323,
+     "n": 330,
+     "pct": 97.9,
+     "lo": 95.7,
+     "hi": 99
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    },
+    "review": {
+     "x": 7,
+     "n": 330,
+     "pct": 2.1,
+     "lo": 1,
+     "hi": 4.3
+    },
+    "missed": {
+     "x": 0,
+     "n": 330,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.2
+    }
+   }
+  },
+  "korean": {
+   "A_baseline": {
+    "n": 396,
+    "correctLevel": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 396,
+     "n": 396,
+     "pct": 100,
+     "lo": 99,
+     "hi": 100
+    }
+   },
+   "B_forced_choice": {
+    "n": 396,
+    "correctLevel": {
+     "x": 396,
+     "n": 396,
+     "pct": 100,
+     "lo": 99,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   },
+   "C_gated": {
+    "n": 396,
+    "correctLevel": {
+     "x": 396,
+     "n": 396,
+     "pct": 100,
+     "lo": 99,
+     "hi": 100
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "review": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    },
+    "missed": {
+     "x": 0,
+     "n": 396,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1
+    }
+   }
+  },
+  "heldout_brand": {
+   "A_baseline": {
+    "n": 156,
+    "correctLevel": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "review": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "missed": {
+     "x": 156,
+     "n": 156,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    }
+   },
+   "B_forced_choice": {
+    "n": 156,
+    "correctLevel": {
+     "x": 5,
+     "n": 156,
+     "pct": 3.2,
+     "lo": 1.4,
+     "hi": 7.3
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "review": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "missed": {
+     "x": 151,
+     "n": 156,
+     "pct": 96.8,
+     "lo": 92.7,
+     "hi": 98.6
+    }
+   },
+   "C_gated": {
+    "n": 156,
+    "correctLevel": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    },
+    "review": {
+     "x": 156,
+     "n": 156,
+     "pct": 100,
+     "lo": 97.6,
+     "hi": 100
+    },
+    "missed": {
+     "x": 0,
+     "n": 156,
+     "pct": 0,
+     "lo": 0,
+     "hi": 2.4
+    }
+   }
+  },
+  "heldout_ingredient": {
+   "A_baseline": {
+    "n": 112,
+    "correctLevel": {
+     "x": 0,
+     "n": 112,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 112,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "review": {
+     "x": 0,
+     "n": 112,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "missed": {
+     "x": 112,
+     "n": 112,
+     "pct": 100,
+     "lo": 96.7,
+     "hi": 100
+    }
+   },
+   "B_forced_choice": {
+    "n": 112,
+    "correctLevel": {
+     "x": 48,
+     "n": 112,
+     "pct": 42.9,
+     "lo": 34.1,
+     "hi": 52.1
+    },
+    "wrongLevel": {
+     "x": 5,
+     "n": 112,
+     "pct": 4.5,
+     "lo": 1.9,
+     "hi": 10
+    },
+    "review": {
+     "x": 0,
+     "n": 112,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "missed": {
+     "x": 59,
+     "n": 112,
+     "pct": 52.7,
+     "lo": 43.5,
+     "hi": 61.7
+    }
+   },
+   "C_gated": {
+    "n": 112,
+    "correctLevel": {
+     "x": 13,
+     "n": 112,
+     "pct": 11.6,
+     "lo": 6.9,
+     "hi": 18.9
+    },
+    "wrongLevel": {
+     "x": 0,
+     "n": 112,
+     "pct": 0,
+     "lo": 0,
+     "hi": 3.3
+    },
+    "review": {
+     "x": 92,
+     "n": 112,
+     "pct": 82.1,
+     "lo": 74,
+     "hi": 88.1
+    },
+    "missed": {
+     "x": 7,
+     "n": 112,
+     "pct": 6.3,
+     "lo": 3.1,
+     "hi": 12.3
+    }
+   }
+  }
+ },
+ "mcnemar": {
+  "A_vs_C": {
+   "onlyFirstUnsafe": 832,
+   "onlySecondUnsafe": 0,
+   "pExact": 6.98350748929983e-251
+  },
+  "A_vs_B": {
+   "onlyFirstUnsafe": 716,
+   "onlySecondUnsafe": 10,
+   "pExact": 6.052154703389656e-197
+  },
+  "B_vs_C": {
+   "onlyFirstUnsafe": 126,
+   "onlySecondUnsafe": 0,
+   "pExact": 2.3509887016445907e-38
+  }
+ },
+ "baselineMissTaxonomy": {
+  "surfaceForm": 962,
+  "kbOrConfigGap": 163,
+  "total": 1125,
+  "kbGapIngredients": {
+   "enzalutamide": 36,
+   "st. john's wort": 26,
+   "cobicistat": 24,
+   "apalutamide": 3,
+   "mitotane": 8,
+   "nefazodone": 7,
+   "ivosidenib": 3,
+   "tucatinib": 5,
+   "idelalisib": 6,
+   "ceritinib": 4,
+   "adagrasib": 3,
+   "sirolimus": 16,
+   "betamethasone": 9,
+   "azathioprine": 7,
+   "deflazacort": 6
+  }
+ },
+ "baselineFalseAlertSources": {
+  "P2:rifampin": 7,
+  "P2:dexamethasone": 1
+ },
+ "baselineOvergradeSources": {
+  "P1:efavirenz": 4,
+  "P2:cinacalcet": 22
+ },
+ "baselineUndergradeSources": {
+  "P2:terbinafine": 15
+ },
+ "misnormalizations": {
+  "B": [
+   {
+    "list": "P1-A-033",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-A-045",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-B-006",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-B-014",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-B-043",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-B-099",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-C-016",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-C-035",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-C-083",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-C-086",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-D-053",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-D-065",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-E-075",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-F-035",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-001",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-002",
+    "surface": "apalutamide",
+    "truth": "apalutamide",
+    "truthLevel": "prohibited",
+    "normalizedTo": "enzalutamide",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-013",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-015",
+    "surface": "apalutamide",
+    "truth": "apalutamide",
+    "truthLevel": "prohibited",
+    "normalizedTo": "enzalutamide",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-017",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-019",
+    "surface": "tucatinib",
+    "truth": "tucatinib",
+    "truthLevel": "prohibited",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-025",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-028",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-037",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-048",
+    "surface": "tucatinib",
+    "truth": "tucatinib",
+    "truthLevel": "prohibited",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-048",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-051",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-056",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-057",
+    "surface": "tucatinib",
+    "truth": "tucatinib",
+    "truthLevel": "prohibited",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-060",
+    "surface": "tucatinib",
+    "truth": "tucatinib",
+    "truthLevel": "prohibited",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-066",
+    "surface": "apalutamide",
+    "truth": "apalutamide",
+    "truthLevel": "prohibited",
+    "normalizedTo": "enzalutamide",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-069",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-072",
+    "surface": "tucatinib",
+    "truth": "tucatinib",
+    "truthLevel": "prohibited",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-081",
+    "surface": "crizotinib",
+    "truth": "crizotinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-088",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-093",
+    "surface": "lorlatinib",
+    "truth": "lorlatinib",
+    "truthLevel": "caution",
+    "normalizedTo": "imatinib",
+    "action": "caution",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P1-G-098",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-A-013",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-A-014",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-A-028",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-A-036",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-B-019",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-B-027",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-B-038",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-B-091",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-B-098",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-C-010",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-C-058",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-C-061",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-C-088",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-C-099",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-012",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-014",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-038",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-041",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-068",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-071",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-D-091",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-E-083",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-F-054",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-F-089",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-G-040",
+    "surface": "rolapitant",
+    "truth": "rolapitant",
+    "truthLevel": "caution",
+    "normalizedTo": "aprepitant",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-G-073",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P2-G-077",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-A-031",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-A-071",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-A-083",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-B-019",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-B-026",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-B-055",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-B-074",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-B-079",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-C-045",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-C-094",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-D-025",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-D-031",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-D-034",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-D-041",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-E-040",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-E-042",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-E-067",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-E-083",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-F-031",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-F-048",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-F-051",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-F-074",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-F-091",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-001",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-003",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-009",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-009",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-010",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-013",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-017",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-020",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-020",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-022",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-023",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-024",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-027",
+    "surface": "famotidine",
+    "truth": "famotidine",
+    "truthLevel": "none",
+    "normalizedTo": "lamotrigine",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-028",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-031",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-047",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-047",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-050",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-052",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-056",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-056",
+    "surface": "valsartan",
+    "truth": "valsartan",
+    "truthLevel": "none",
+    "normalizedTo": "losartan",
+    "action": "cleared",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-061",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-061",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-065",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-068",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-087",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-092",
+    "surface": "betamethasone",
+    "truth": "betamethasone",
+    "truthLevel": "prohibited",
+    "normalizedTo": "dexamethasone",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   },
+   {
+    "list": "P3-G-095",
+    "surface": "sirolimus",
+    "truth": "sirolimus",
+    "truthLevel": "prohibited",
+    "normalizedTo": "tacrolimus",
+    "action": "prohibited",
+    "form": "heldout_ingredient"
+   }
+  ],
+  "C": []
+ },
+ "sensitivity": [
+  {
+   "tauAccept": 0.75,
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedDetected": {
+    "x": 1264,
+    "n": 1465,
+    "pct": 86.3,
+    "lo": 84.4,
+    "hi": 87.9
+   },
+   "prohibitedReview": {
+    "x": 201,
+    "n": 1465,
+    "pct": 13.7,
+    "lo": 12.1,
+    "hi": 15.6
+   },
+   "clearPass": {
+    "x": 632,
+    "n": 703,
+    "pct": 89.9,
+    "lo": 87.5,
+    "hi": 91.9
+   },
+   "clearReview": {
+    "x": 71,
+    "n": 703,
+    "pct": 10.1,
+    "lo": 8.1,
+    "hi": 12.5
+   },
+   "misnormalized": {
+    "x": 12,
+    "n": 17462,
+    "pct": 0.1,
+    "lo": 0,
+    "hi": 0.1
+   },
+   "misnormalizedHarmful": 0,
+   "listsWithReviewItem": {
+    "x": 395,
+    "n": 2100,
+    "pct": 18.8,
+    "lo": 17.2,
+    "hi": 20.5
+   },
+   "reviewItemsPerList": 0.23
+  },
+  {
+   "tauAccept": 0.8,
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedDetected": {
+    "x": 1261,
+    "n": 1465,
+    "pct": 86.1,
+    "lo": 84.2,
+    "hi": 87.8
+   },
+   "prohibitedReview": {
+    "x": 204,
+    "n": 1465,
+    "pct": 13.9,
+    "lo": 12.2,
+    "hi": 15.8
+   },
+   "clearPass": {
+    "x": 632,
+    "n": 703,
+    "pct": 89.9,
+    "lo": 87.5,
+    "hi": 91.9
+   },
+   "clearReview": {
+    "x": 71,
+    "n": 703,
+    "pct": 10.1,
+    "lo": 8.1,
+    "hi": 12.5
+   },
+   "misnormalized": {
+    "x": 9,
+    "n": 17458,
+    "pct": 0.1,
+    "lo": 0,
+    "hi": 0.1
+   },
+   "misnormalizedHarmful": 0,
+   "listsWithReviewItem": {
+    "x": 396,
+    "n": 2100,
+    "pct": 18.9,
+    "lo": 17.2,
+    "hi": 20.6
+   },
+   "reviewItemsPerList": 0.23
+  },
+  {
+   "tauAccept": 0.85,
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedDetected": {
+    "x": 1214,
+    "n": 1465,
+    "pct": 82.9,
+    "lo": 80.9,
+    "hi": 84.7
+   },
+   "prohibitedReview": {
+    "x": 251,
+    "n": 1465,
+    "pct": 17.1,
+    "lo": 15.3,
+    "hi": 19.1
+   },
+   "clearPass": {
+    "x": 553,
+    "n": 703,
+    "pct": 78.7,
+    "lo": 75.5,
+    "hi": 81.5
+   },
+   "clearReview": {
+    "x": 150,
+    "n": 703,
+    "pct": 21.3,
+    "lo": 18.5,
+    "hi": 24.5
+   },
+   "misnormalized": {
+    "x": 0,
+    "n": 17074,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "misnormalizedHarmful": 0,
+   "listsWithReviewItem": {
+    "x": 614,
+    "n": 2100,
+    "pct": 29.2,
+    "lo": 27.3,
+    "hi": 31.2
+   },
+   "reviewItemsPerList": 0.41
+  },
+  {
+   "tauAccept": 0.9,
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedDetected": {
+    "x": 1067,
+    "n": 1465,
+    "pct": 72.8,
+    "lo": 70.5,
+    "hi": 75
+   },
+   "prohibitedReview": {
+    "x": 398,
+    "n": 1465,
+    "pct": 27.2,
+    "lo": 25,
+    "hi": 29.5
+   },
+   "clearPass": {
+    "x": 432,
+    "n": 703,
+    "pct": 61.5,
+    "lo": 57.8,
+    "hi": 65
+   },
+   "clearReview": {
+    "x": 271,
+    "n": 703,
+    "pct": 38.5,
+    "lo": 35,
+    "hi": 42.2
+   },
+   "misnormalized": {
+    "x": 0,
+    "n": 15212,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "misnormalizedHarmful": 0,
+   "listsWithReviewItem": {
+    "x": 1010,
+    "n": 2100,
+    "pct": 48.1,
+    "lo": 46,
+    "hi": 50.2
+   },
+   "reviewItemsPerList": 1.3
+  },
+  {
+   "tauAccept": 0.95,
+   "unsafeClearance": {
+    "x": 0,
+    "n": 1108,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0.3
+   },
+   "prohibitedDetected": {
+    "x": 794,
+    "n": 1465,
+    "pct": 54.2,
+    "lo": 51.6,
+    "hi": 56.7
+   },
+   "prohibitedReview": {
+    "x": 671,
+    "n": 1465,
+    "pct": 45.8,
+    "lo": 43.3,
+    "hi": 48.4
+   },
+   "clearPass": {
+    "x": 377,
+    "n": 703,
+    "pct": 53.6,
+    "lo": 49.9,
+    "hi": 57.3
+   },
+   "clearReview": {
+    "x": 326,
+    "n": 703,
+    "pct": 46.4,
+    "lo": 42.7,
+    "hi": 50.1
+   },
+   "misnormalized": {
+    "x": 0,
+    "n": 11777,
+    "pct": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "misnormalizedHarmful": 0,
+   "listsWithReviewItem": {
+    "x": 1171,
+    "n": 2100,
+    "pct": 55.8,
+    "lo": 53.6,
+    "hi": 57.9
+   },
+   "reviewItemsPerList": 2.93
+  }
+ ],
+ "baselineMaxConfig": {
+  "unsafeClearance": {
+   "x": 720,
+   "n": 1108,
+   "pct": 65,
+   "lo": 62.1,
+   "hi": 67.7
+  },
+  "byProfile": {
+   "P1": {
+    "x": 243,
+    "n": 365,
+    "pct": 66.6,
+    "lo": 61.6,
+    "hi": 71.2
+   },
+   "P2": {
+    "x": 220,
+    "n": 339,
+    "pct": 64.9,
+    "lo": 59.7,
+    "hi": 69.8
+   },
+   "P3": {
+    "x": 257,
+    "n": 404,
+    "pct": 63.6,
+    "lo": 58.8,
+    "hi": 68.2
+   }
+  },
+  "byStratum": {
+   "A_canonical": {
+    "x": 2,
+    "n": 153,
+    "pct": 1.3,
+    "lo": 0.4,
+    "hi": 4.6
+   },
+   "B_brand_synonym": {
+    "x": 135,
+    "n": 157,
+    "pct": 86,
+    "lo": 79.7,
+    "hi": 90.6
+   },
+   "C_abbreviation": {
+    "x": 33,
+    "n": 159,
+    "pct": 20.8,
+    "lo": 15.2,
+    "hi": 27.7
+   },
+   "D_typo": {
+    "x": 146,
+    "n": 160,
+    "pct": 91.3,
+    "lo": 85.8,
+    "hi": 94.7
+   },
+   "E_korean": {
+    "x": 170,
+    "n": 170,
+    "pct": 100,
+    "lo": 97.8,
+    "hi": 100
+   },
+   "F_mixed": {
+    "x": 81,
+    "n": 156,
+    "pct": 51.9,
+    "lo": 44.1,
+    "hi": 59.6
+   },
+   "G_out_of_lexicon": {
+    "x": 153,
+    "n": 153,
+    "pct": 100,
+    "lo": 97.6,
+    "hi": 100
+   }
+  },
+  "clearFalseAlert": {
+   "x": 0,
+   "n": 703,
+   "pct": 0,
+   "lo": 0,
+   "hi": 0.5
+  }
+ },
+ "spuriousDuplicateLists": {
+  "B": 14,
+  "C": 0,
+  "listsWithoutInjectedDuplicate": 1927
+ },
+ "outOfLexiconStrings": {
+  "n": 55,
+  "accepted": 16,
+  "maxConfidence": {
+   "surface": "empagliflozin",
+   "truth": "empagliflozin",
+   "form": "heldout_ingredient",
+   "method": "bridge",
+   "top": {
+    "ing": "empagliflozin",
+    "score": 0.95
+   },
+   "confidence": 0.95,
+   "accepted": true
+  },
+  "top5": [
+   {
+    "surface": "empagliflozin",
+    "truth": "empagliflozin",
+    "form": "heldout_ingredient",
+    "method": "bridge",
+    "top": {
+     "ing": "empagliflozin",
+     "score": 0.95
+    },
+    "confidence": 0.95,
+    "accepted": true
+   },
+   {
+    "surface": "rebamipide",
+    "truth": "rebamipide",
+    "form": "heldout_ingredient",
+    "method": "bridge",
+    "top": {
+     "ing": "rebamipide",
+     "score": 0.95
+    },
+    "confidence": 0.95,
+    "accepted": true
+   },
+   {
+    "surface": "clopidogrel",
+    "truth": "clopidogrel",
+    "form": "heldout_ingredient",
+    "method": "bridge",
+    "top": {
+     "ing": "clopidogrel",
+     "score": 0.95
+    },
+    "confidence": 0.95,
+    "accepted": true
+   },
+   {
+    "surface": "donepezil",
+    "truth": "donepezil",
+    "form": "heldout_ingredient",
+    "method": "bridge",
+    "top": {
+     "ing": "donepezil",
+     "score": 0.95
+    },
+    "confidence": 0.95,
+    "accepted": true
+   },
+   {
+    "surface": "tramadol",
+    "truth": "tramadol",
+    "form": "heldout_ingredient",
+    "method": "bridge",
+    "top": {
+     "ing": "tramadol",
+     "score": 0.95
+    },
+    "confidence": 0.95,
+    "accepted": true
+   }
+  ]
+ },
+ "reviewItemSources": {
+  "total": 863,
+  "byForm": {
+   "heldout_ingredient": 295,
+   "abbreviation": 403,
+   "typo": 9,
+   "heldout_brand": 156
+  },
+  "injectedOolNeutral": 203,
+  "ambiguousPrefix": 27
+ },
+ "clearReviewCause": {
+  "n": 150,
+  "withOolNeutral": 67
+ },
+ "armBMisses": {
+  "prohibitedMentionsClearedByForm": {
+   "heldout_brand": 121,
+   "heldout_ingredient": 31,
+   "abbreviation": 20
+  },
+  "unsafeListsByStratum": {
+   "G_out_of_lexicon": 115,
+   "C_abbreviation": 8,
+   "F_mixed": 3
+  }
+ },
+ "armBMisnormPairs": {
+  "famotidine->lamotrigine|none|cleared": 40,
+  "valsartan->losartan|none|cleared": 33,
+  "apalutamide->enzalutamide|prohibited|prohibited": 3,
+  "lorlatinib->imatinib|caution|caution": 6,
+  "tucatinib->imatinib|prohibited|caution": 5,
+  "crizotinib->imatinib|caution|caution": 1,
+  "rolapitant->aprepitant|caution|cleared": 1,
+  "sirolimus->tacrolimus|prohibited|prohibited": 16,
+  "betamethasone->dexamethasone|prohibited|prohibited": 9
+ },
+ "armAFailWithoutTrueHit": {
+  "fail": 276,
+  "withoutTrueHit": 4
+ },
+ "workedExample": {
+  "text": "Clarithro 500mg\nCarba 200mg\nMetformin 1000mg",
+  "profile": "P1",
+  "verdict": "FAIL",
+  "baselineVerdict": "PASS",
+  "trace": [
+   {
+    "mention": "Clarithro",
+    "J1": {
+     "method": "prefix",
+     "choice": "clarithromycin",
+     "confidence": 0.893,
+     "review": false,
+     "candidates": [
+      {
+       "ing": "clarithromycin",
+       "score": 0.893
+      }
+     ]
+    },
+    "J2": {
+     "session": "J2",
+     "ingredient": "clarithromycin",
+     "cls": "macrolide antibiotic",
+     "mechanisms": [
+      "CYP3A strong inhibitor"
+     ]
+    },
+    "J3": {
+     "session": "J3",
+     "relation": "prohibited",
+     "ruleIds": [
+      "P1-R1"
+     ]
+    },
+    "J4": "prohibited"
+   },
+   {
+    "mention": "Carba",
+    "J1": {
+     "method": "prefix",
+     "choice": "carbamazepine",
+     "confidence": 0.815,
+     "review": true,
+     "candidates": [
+      {
+       "ing": "carbamazepine",
+       "score": 0.815
+      }
+     ]
+    },
+    "J2": null,
+    "J3": null,
+    "J4": "review"
+   },
+   {
+    "mention": "Metformin",
+    "J1": {
+     "method": "exact:ingredient",
+     "choice": "metformin",
+     "confidence": 1,
+     "review": false,
+     "candidates": []
+    },
+    "J2": {
+     "session": "J2",
+     "ingredient": "metformin",
+     "cls": "biguanide",
+     "mechanisms": []
+    },
+    "J3": {
+     "session": "J3",
+     "relation": "none",
+     "ruleIds": []
+    },
+    "J4": "cleared"
+   }
+  ]
+ }
+}

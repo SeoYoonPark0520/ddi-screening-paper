@@ -29,6 +29,8 @@
   - `results/llm_arm_pinned/` — LLM arm (claude-sonnet-5-5, 2026-10-25, 813종×3회 + 적대적 70종×3회)
   - 표 번호와의 대응은 해당 원고 최종본을 기준으로 확인한다. 여기에 표 번호를 적어 두지 않는 이유는 국문판과 영문판의 번호가 다르기 때문이다.
 
+- v1.1의 기준 구현은 `code/platform/ddi-engine.js`이고 결과는 `results/v1.1/`이다. `code/pipeline.js`는 v1.0 재현용으로 남긴다. v1.1 재현은 `node run_v11.js`(출력 `code/out_v11/`) 뒤 `node summarize_v11.js`.
+
 ## 4. 코드 규칙
 
 - Node.js ≥ 18, **외부 패키지 0개**. `package.json`을 추가하지 않는다. 재현성의 핵심 조건이다.
